@@ -1,9 +1,10 @@
 {
+  "uuid": "b4d49bce-44d3-4749-990f-ca3e8f148687",
   "id": "black",
   "name": "Black",
   "color_hex": "#444444",
   "traits": {
-    "contains_glass_fiber": true,
-    "abrasive": true
+    "abrasive": true,
+    "contains_glass_fiber": true
   }
 }

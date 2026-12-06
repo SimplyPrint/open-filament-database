@@ -1,4 +1,5 @@
 {
+  "uuid": "ce16a120-e91b-43e1-946a-d07290a9dcc0",
   "id": "tpu_glow",
   "name": "TPU Glow",
   "diameter_tolerance": 0.02,
