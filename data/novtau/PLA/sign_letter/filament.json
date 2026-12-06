@@ -1,0 +1,6 @@
+{
+  "id": "sign_letter",
+  "name": "Sign Letter",
+  "diameter_tolerance": 0.02,
+  "density": 1.24
+}

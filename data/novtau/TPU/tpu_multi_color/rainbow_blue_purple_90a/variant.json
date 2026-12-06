@@ -1,0 +1,12 @@
+{
+  "id": "rainbow_blue_purple_90a",
+  "name": "Rainbow Blue-Purple 90A",
+  "color_hex": [
+    "#66B8EA",
+    "#A999E8",
+    "#D9A0ED"
+  ],
+  "traits": {
+    "coextruded": true
+  }
+}

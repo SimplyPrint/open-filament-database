@@ -1,0 +1,13 @@
+{
+  "id": "aurora",
+  "name": "Aurora",
+  "color_hex": [
+    "#36C543",
+    "#B6D032",
+    "#CBA11F",
+    "#A74A2A"
+  ],
+  "traits": {
+    "coextruded": true
+  }
+}

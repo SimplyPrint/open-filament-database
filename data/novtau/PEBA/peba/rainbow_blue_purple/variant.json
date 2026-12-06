@@ -1,0 +1,12 @@
+{
+  "id": "rainbow_blue_purple",
+  "name": "Rainbow Blue-Purple",
+  "color_hex": [
+    "#55BDE7",
+    "#A590E1",
+    "#DB71BD"
+  ],
+  "traits": {
+    "gradual_color_change": true
+  }
+}
