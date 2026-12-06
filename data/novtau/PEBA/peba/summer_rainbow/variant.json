@@ -1,5 +1,14 @@
 {
   "id": "summer_rainbow",
   "name": "Summer Rainbow",
-  "color_hex": "#F7D754"
+  "color_hex": [
+    "#26A6DA",
+    "#4CCE70",
+    "#DDB233",
+    "#EC6D46",
+    "#E74D6D"
+  ],
+  "traits": {
+    "gradual_color_change": true
+  }
 }

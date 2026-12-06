@@ -1,8 +1,13 @@
 {
   "id": "glow_rainbow_earth",
   "name": "Glow Rainbow Earth",
-  "color_hex": "#B8A87B",
+  "color_hex": [
+    "#7D8A5D",
+    "#998858",
+    "#B8A87B"
+  ],
   "traits": {
-    "glow": true
+    "glow": true,
+    "gradual_color_change": true
   }
 }

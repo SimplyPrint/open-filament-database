@@ -1,8 +1,14 @@
 {
   "id": "glow_rainbow_spectrum",
   "name": "Glow Rainbow Spectrum",
-  "color_hex": "#B5F4B5",
+  "color_hex": [
+    "#0FA7DF",
+    "#36DDB7",
+    "#E0C573",
+    "#E76ABF"
+  ],
   "traits": {
-    "glow": true
+    "glow": true,
+    "gradual_color_change": true
   }
 }

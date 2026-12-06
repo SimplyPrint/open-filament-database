@@ -1,5 +1,8 @@
 {
   "id": "translucent_pink",
   "name": "Translucent Pink",
-  "color_hex": "#EE75B8"
+  "color_hex": "#EE75B8",
+  "traits": {
+    "translucent": true
+  }
 }

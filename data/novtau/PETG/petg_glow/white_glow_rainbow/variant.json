@@ -1,8 +1,16 @@
 {
   "id": "white_glow_rainbow",
   "name": "White Glow Rainbow",
-  "color_hex": "#E6E3D2",
+  "color_hex": [
+    "#E6E3D2",
+    "#5AF691",
+    "#1BD1F3",
+    "#F270C9",
+    "#5E34F4"
+  ],
   "traits": {
-    "glow": true
+    "glow": true,
+    "gradual_color_change": true,
+    "illuminescent_color_change": true
   }
 }
