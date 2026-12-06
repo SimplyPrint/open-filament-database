@@ -1,0 +1,13 @@
+{
+  "id": "sea_glass",
+  "name": "Sea Glass",
+  "color_hex": [
+    "#3EB05F",
+    "#239776",
+    "#2A7E95",
+    "#5E489D"
+  ],
+  "traits": {
+    "coextruded": true
+  }
+}

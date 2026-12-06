@@ -1,0 +1,8 @@
+{
+  "id": "matte_black",
+  "name": "Matte Black",
+  "color_hex": "#3C3C3B",
+  "traits": {
+    "matte": true
+  }
+}
