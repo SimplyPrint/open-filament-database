@@ -6,7 +6,7 @@
   "density": 1.33,
   "min_print_temperature": 300,
   "max_print_temperature": 330,
-  "min_bed_temperature": 100,
+  "min_bed_temperature": 90,
   "max_bed_temperature": 120,
   "min_fan_speed": 0,
   "max_fan_speed": 10,
