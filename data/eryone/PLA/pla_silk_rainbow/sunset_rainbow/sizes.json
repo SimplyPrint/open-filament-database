@@ -3,10 +3,11 @@
     "uuid": "40805e66-a855-43db-80bc-24b72070efcb",
     "filament_weight": 1000,
     "diameter": 1.75,
+    "article_number": "B0103048",
     "purchase_links": [
       {
         "store_id": "eryone",
-        "url": "https://eryone3d.com/collections/pla-silk-rainbow/products/macaron-rainbow-pla-filament"
+        "url": "https://eryone3d.com/products/macaron-rainbow-pla-filament?variant=44357747212522"
       }
     ]
   }
