@@ -79,6 +79,9 @@
                 },
                 "kirimoto": {
                     "$ref": "#/definitions/specific_slicer_settings"
+                },
+                "qidistudio": {
+                    "$ref": "#/definitions/specific_slicer_settings"
                 }
             },
             "additionalProperties": false
