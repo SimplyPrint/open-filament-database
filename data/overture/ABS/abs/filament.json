@@ -24,6 +24,10 @@
             "generic_id": "GFB99",
             "id": "GFB99",
             "profile_name": "Overture ABS"
+        },
+        "qidistudio": {
+            "profile_name": "Overture ABS",
+            "id": "QFL62"
         }
     }
 }

@@ -29,6 +29,10 @@
             "generic_id": "GFB99",
             "id": "GFB99",
             "profile_name": "HATCHBOX ABS"
+        },
+        "qidistudio": {
+            "profile_name": "HATCHBOX ABS",
+            "id": "QFL12"
         }
     }
 }

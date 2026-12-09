@@ -27,7 +27,7 @@
         },
         "elegooslicer": {
             "generic_id": "GFB99",
-            "id": "GFB99",
+            "id": "OGFB60",
             "profile_name": "PolyLite ABS"
         },
         "crealityprint": {
@@ -37,8 +37,12 @@
         },
         "anycubicslicer": {
             "generic_id": "GFB99",
-            "id": "GFB99",
+            "id": "GFB60",
             "profile_name": "PolyLite ABS"
+        },
+        "qidistudio": {
+            "profile_name": "PolyLite ABS",
+            "id": "QFL22"
         }
     }
 }
