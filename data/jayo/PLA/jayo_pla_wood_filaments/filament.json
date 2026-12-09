@@ -6,6 +6,6 @@
   "min_print_temperature": 195,
   "max_print_temperature": 215,
   "min_bed_temperature": 50,
-  "max_bed_temperature": 60,
+  "max_bed_temperature": 65,
   "discontinued": false
 }
