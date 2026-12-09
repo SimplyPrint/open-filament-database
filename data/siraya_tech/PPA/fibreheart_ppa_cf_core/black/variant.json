@@ -5,6 +5,7 @@
   "color_hex": "#000000",
   "traits": {
     "abrasive": true,
+    "core_shell": true,
     "contains_carbon_fiber": true
   }
 }

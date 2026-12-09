@@ -281,6 +281,7 @@ export interface VariantTraits {
 	self_extinguishing?: boolean;
 	high_temperature?: boolean;
 	high_flow?: boolean;
+	core_shell?: boolean;
 	low_outgassing?: boolean;
 	water_soluble?: boolean;
 	ipa_soluble?: boolean;

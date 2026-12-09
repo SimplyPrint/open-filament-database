@@ -305,6 +305,12 @@
                     "x-category": "properties",
                     "x-label": "High Flow"
                 },
+                "core_shell": {
+                    "type": "boolean",
+                    "description": "Fibre-reinforced filament with a core-shell structure: the fibre is concentrated in the core of the strand, surrounded by a fibre-free shell of the same base polymer",
+                    "x-category": "properties",
+                    "x-label": "Core-Shell"
+                },
                 "low_outgassing": {
                     "type": "boolean",
                     "description": "Releases only minimal gas when placed in a vacuum",
