@@ -83,6 +83,11 @@
                     "x-label": "Kirimoto",
                     "x-description": "Settings for Kirimoto. Compatible with Kirimoto FDM printers."
                 },
+                "qidistudio": {
+                    "$ref": "#/definitions/specific_slicer_settings",
+                    "x-label": "QIDI Studio",
+                    "x-description": "Settings for QIDI Studio. Compatible with QIDI FDM printers."
+                },
                 "generic": {
                     "type": "object",
                     "x-label": "Generic",
