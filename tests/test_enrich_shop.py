@@ -178,7 +178,7 @@ def test_a_barcode_on_different_variants_is_dropped_but_regions_are_one_variant(
     }
 
 
-def test_a_spool_with_two_barcodes_in_the_shop_gets_neither(tmp_path):
+def test_a_spool_with_two_barcodes_gets_the_current_one(tmp_path):
     root = tree(tmp_path)
     fetcher = serve(
         product(
@@ -191,8 +191,25 @@ def test_a_spool_with_two_barcodes_in_the_shop_gets_neither(tmp_path):
         )
     )
     report = run(root, fetcher)
-    assert "gtin" not in sizes(root, "black")[0]
-    assert len(report["conflicts"]) == 2
+    assert sizes(root, "black")[0]["gtin"] == OTHER
+    assert [(o["gtin"], o["kept"]) for o in report["other_gtins"]] == [(BLACK, OTHER)]
+
+
+def test_a_spool_with_a_barcode_per_region_gets_the_first_listed(tmp_path):
+    root = tree(tmp_path)
+    fetcher = serve(
+        product(
+            "pla-basic",
+            "Acme PLA Basic",
+            [
+                variant(1, ["Ship to USA", "Black", "1kg"], OTHER),
+                variant(2, ["Ship to Europe", "Black", "1kg"], BLACK),
+            ],
+        )
+    )
+    report = run(root, fetcher)
+    assert sizes(root, "black")[0]["gtin"] == OTHER
+    assert [o["gtin"] for o in report["other_gtins"]] == [BLACK]
 
 
 def test_existing_gtins_are_confirmed_or_left_alone(tmp_path):
@@ -219,10 +236,9 @@ def test_existing_gtins_are_confirmed_or_left_alone(tmp_path):
     assert [c["spool"] for c in report["confirmed"]] == ["data/acme/PLA/basic/black/sizes.json#/0"]
     assert sizes(root, "white")[0]["gtin"] == OTHER
     assert "gtin" not in sizes(root, "grey")[0]
-    assert {c["reason"].split(" on ")[0] for c in report["conflicts"]} == {
-        f"the spool already has {OTHER}",
-        "OFD already has it",
-    }
+    # White's shop barcode is another one for that spool, kept for later.
+    assert [(o["gtin"], o["kept"]) for o in report["other_gtins"]] == [(WHITE, OTHER)]
+    assert [c["reason"].split(" on ")[0] for c in report["conflicts"]] == ["OFD already has it"]
 
 
 def test_an_invalid_check_digit_is_rejected(tmp_path):

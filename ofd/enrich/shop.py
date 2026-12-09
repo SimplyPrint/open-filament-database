@@ -45,6 +45,8 @@ FILLER = {
 _TRADEMARKS = re.compile(r"[™®©]")
 _WEIGHT = re.compile(r"(\d+(?:[.,]\d+)?)\s*(kg|g)\b", re.I)
 _DIAMETER = re.compile(r"\b(1[.,]75|2[.,]85|3[.,]00?)\s*mm\b", re.I)
+# A variant the shop marks as the superseded version of a spool.
+_OLD = re.compile(r"\b(?:old|legacy|previous|former)\b", re.I)
 # Options that only say where a variant ships; the same spool is listed once per region.
 _REGION = re.compile(
     r"\bship(?:s|ping)?\b|\bwarehouse\b|\b(?:eu|us|usa|uk|au|ca|cn|de|jp)\b|europe|america|"
@@ -329,6 +331,7 @@ def harvest(
         "rejected": [],
         "unmatched": [],
         "unverified": [],
+        "other_gtins": [],
         "remaining_products": [],
         "failed_products": 0,
         "error": None,
@@ -434,6 +437,9 @@ def harvest(
             if spool.gtin:
                 if spool.gtin.zfill(14) == code.zfill(14):
                     report["confirmed"].append({**label, "spool": here})
+                elif gtin_valid(code) and code.zfill(14) not in known:
+                    # Another barcode for a spool OFD already has one for: kept for later.
+                    report["other_gtins"].append({**label, "spool": here, "kept": spool.gtin})
                 else:
                     report["conflicts"].append(
                         {**label, "spool": here, "reason": f"the spool already has {spool.gtin}"}
@@ -451,28 +457,27 @@ def harvest(
                 )
             )
 
-    # Two shop variants for one spool, with different barcodes: neither is trusted.
-    per_spool: dict[tuple, set] = {}
-    for c in candidates:
-        per_spool.setdefault((c.spool.path, c.spool.index), set()).add(c.code)
-    clashing = {k for k, codes in per_spool.items() if len(codes) > 1}
-    seen: set[tuple] = set()
+    # A spool the shop sells under several barcodes (one per region, old and new
+    # packaging or formula) gets one: the current one, else the first the shop lists.
+    # The rest are reported as `other_gtins`, until sizes.json can hold more than one.
+    by_spool: dict[tuple, list[Candidate]] = {}
+    for c in candidates:  # in shop order
+        by_spool.setdefault((c.spool.path, c.spool.index), []).append(c)
     kept: list[Candidate] = []
-    for c in candidates:
-        key = (c.spool.path, c.spool.index)
-        if key in clashing:
-            report["conflicts"].append(
-                {
-                    "product": c.product,
-                    "variant": c.variant_title,
-                    "gtin": c.code,
-                    "spool": f"{c.spool.path}#/{c.spool.index}",
-                    "reason": "the shop has several barcodes for this spool",
-                }
-            )
-        elif key not in seen:
-            seen.add(key)
-            kept.append(c)
+    for group in by_spool.values():
+        current = [c for c in group if not _OLD.search(c.variant_title or "")] or group
+        kept.append(current[0])
+        for c in group:
+            if c.code != current[0].code:
+                report["other_gtins"].append(
+                    {
+                        "product": c.product,
+                        "variant": c.variant_title,
+                        "gtin": c.code,
+                        "spool": f"{c.spool.path}#/{c.spool.index}",
+                        "kept": current[0].code,
+                    }
+                )
 
     # One PR's worth of products, the ones with the most barcodes first.
     counts: dict[str, int] = {}
@@ -556,6 +561,14 @@ def pr_body(report: dict) -> str:
         f"- {len(report['confirmed'])} already in OFD and confirmed by the shop",
         f"- {len(report['conflicts'])} conflicts and {len(report['rejected'])} rejected barcodes left out (listed below)",
         f"- {len(report['remaining_products'])} more products with barcodes, for the next PR",
+        *(
+            [
+                f"- {len(report['other_gtins'])} more barcodes for spools that got one "
+                "(another region, older packaging or formula), left for when sizes.json can hold several"
+            ]
+            if report["other_gtins"]
+            else []
+        ),
         *(
             [f"- {report['failed_products']} products did not load and were skipped"]
             if report["failed_products"]
