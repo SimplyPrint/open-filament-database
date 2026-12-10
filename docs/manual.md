@@ -68,11 +68,12 @@ When data is merged or moved, one entity's `uuid` can be retired in favour of an
    **Required fields:**
    - `id` — must match the folder name
    - `name` — display name as shown by the manufacturer
-   - `website` — the manufacturer's official site. If it also publishes on other domains, such as a separate shop or blog, use a list with the main site first: `["https://prusament.com/", "https://www.prusa3d.com/"]`. Sources on any of them count as the brand's own.
    - `logo` — the logo filename (must be `logo.png`, `logo.jpg`, or `logo.svg`)
    - `origin` — ISO 3166-1 alpha-2 country code (e.g. `US`, `DE`, `CN`), optionally with a region suffix like `US-CA`, **or** the literal string `"Unknown"`. An empty string is **not** valid.
 
-   **Optional:** `source` — free-text note describing where the data came from (e.g. another database).
+   **Optional:**
+   - `website` — the manufacturer's official site. If it also publishes on other domains, such as a separate shop or blog, use a list with the main site first: `["https://prusament.com/", "https://www.prusa3d.com/"]`. Sources on any of them count as the brand's own. Leave it out when the brand has no site of its own (Amazon-only brands with no brand store, or a site that's gone); never fill it with a search page or a dead or hijacked domain.
+   - `source` — free-text note describing where the data came from (e.g. another database).
 
 ## 🧪 Adding a Material Type
 1. Inside the brand folder, create a folder named after the material type (e.g. `PLA`, `PETG`, `ABS`)
@@ -326,12 +327,11 @@ Stores are referenced by `purchase_links[].store_id` and live under `/stores`.
    **Required:**
    - `id` — must match the folder name
    - `name` — display name
-   - `storefront_url` — homepage URL
    - `logo` — `logo.png`, `logo.jpg`, or `logo.svg`
    - `ships_from` — country code string or array of country codes (e.g. `"US"` or `["US", "CA"]`). Use an empty array `[]` if unknown.
    - `ships_to` — same shape as `ships_from`. Use `[]` if unknown.
 
-   **Optional:** `source` — free-text data-source note.
+   **Optional:** `storefront_url` — homepage URL (leave it out when the store has no site of its own); `source` — free-text data-source note.
 
    > **Note:** there is no `storefront_affiliate_link` field in the store schema.
 

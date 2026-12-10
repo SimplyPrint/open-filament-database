@@ -341,7 +341,7 @@ workflow, or a job to one, add that gate.**
 
 ### Adding New Brand Data
 1. Create brand folder with consistent naming (no illegal characters)
-2. Add `brand.json` with required fields: brand, logo, website, origin
+2. Add `brand.json` with required fields: id, name, logo, origin (`website` is optional)
 3. Add logo image file
 4. **Always validate**: `python -m ofd validate --folder-names --json-files`
 

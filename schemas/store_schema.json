@@ -49,9 +49,10 @@
         "storefront_url": {
             "type": "string",
             "title": "Storefront URL",
-            "description": "A link to the storefront of this store",
+            "description": "A link to the storefront of this store. Leave it out when the store has no site of its own.",
             "x-placeholder": "https://example.com/...",
-            "$ref": "#/definitions/string_limit"
+            "minLength": 1,
+            "maxLength": 1000
         },
         "logo": {
             "type": "string",
@@ -96,7 +97,6 @@
     "required": [
         "id",
         "name",
-        "storefront_url",
         "logo",
         "ships_from",
         "ships_to"

@@ -52,9 +52,9 @@ is wrong. In short:
 - A TDS (or SDS) beats a product or store page: when they disagree, the TDS value is
   the right one. Don't ask which to use.
 - A datasheet with the maker's own typo in it (an ABS sheet headed "ASA"), a page
-  title that omits a finish word ("HIPS" for the Matte HIPS line), or a distributor
-  page used as `website` because the brand has no site of its own is not a reason to
-  hold a PR.
+  title that omits a finish word ("HIPS" for the Matte HIPS line), a brand with no
+  `website` (it's optional), or a distributor page used as `website` because the brand
+  has no site of its own is not a reason to hold a PR.
 - A value that differs from what the PR body says is not a finding when the value
   itself is reasonable.
 - Tracking parameters in links are stripped automatically when the PR merges. Never
@@ -140,7 +140,7 @@ first. Check every changed file against it.
     than `profile_name`, `overrides`, `id`, `generic_id`.
 14. **Datasheet links.** `data_sheet_url` / `safety_sheet_url` must be actual TDS / SDS
     documents, not shop listings, and not the same link twice. A brand's `website` is
-    its homepage, not a product page.
+    its homepage, not a product page; it's optional, so leave it out over a weak one.
 15. **Brands.** Must be a filament producer, not a retailer. Check sub-brand vs product
     line placement against the existing tree. Logo must be a real, square logo.
 
