@@ -17,7 +17,3 @@ Open gaps in `ofd/review/` and `ofd/automerge/`. `python -m ofd review run --pr 
 - **The model attempts few proofs** (52 of 596 values in the dry run), so auto-merge of *changes* is rare; additions need none.
 - **Proofs are re-fetched at merge time**, so a page that changed or started blocking bots makes the PR ineligible (fail-closed).
 - **First-time contributors' checks wait for maintainer approval**, so their PRs can't qualify until then.
-
-## Data problems
-
-Tracked as issues: #1009 (precision_3d_filament website), #1010 (altana), #1011 (dead or marketplace websites), #1012 (unconfirmed websites and origins).
