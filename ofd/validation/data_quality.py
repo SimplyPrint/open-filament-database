@@ -55,6 +55,8 @@ from ofd_validator import ValidationError, ValidationLevel
 
 from ofd.merge import spools_compatible
 from ofd.scripts.apply_fiber_traits import CODE_TRAITS, detect_codes
+from ofd.traits import effective_traits
+from ofd.traits import has_trait as has_trait_effective
 
 CATEGORY = "data_quality"
 
@@ -505,21 +507,21 @@ def _check_name_leading_case(data, file_path: Path, base: Path) -> list[Validati
 
 
 def _check_fiber_traits(
-    data: dict, text: str, file_path: Path, base: Path
+    data: dict, text: str, file_path: Path, base: Path, filament: dict | None = None
 ) -> list[ValidationError]:
     """A variant whose name announces CF/GF/HF but carries none of the traits.
 
     ``apply_fiber_traits.py`` has detected this since #405, but only to *suggest*.
     #450 still merged four variants named "carbon fiber <colour>" with no
     ``contains_carbon_fiber`` or ``abrasive``, so they were invisible to every
-    downstream abrasive-material filter.
+    downstream abrasive-material filter. A trait set on the filament counts: every
+    colour inherits it unless it turns it off.
     """
     codes = detect_codes(text)
     if not codes:
         return []
 
-    traits = data.get("traits")
-    traits = traits if isinstance(traits, dict) else {}
+    traits = effective_traits(filament, data)
 
     missing: list[str] = []
     for code in sorted(codes):
@@ -849,6 +851,9 @@ def _check_recycled_trait(
 ) -> list[ValidationError]:
     """``recycled_content`` and ``traits.recycled`` must agree on each variant.
 
+    The trait is the colour's effective one, so ``recycled`` on the filament covers
+    every colour that doesn't turn it off.
+
     A variant's ``sustainability`` overrides the filament's per field, so the effective
     ``recycled_content`` is the variant's if it sets one, otherwise the filament's.
     A positive percentage without the trait is an ERROR. The trait without any recycled
@@ -862,14 +867,14 @@ def _check_recycled_trait(
 
     content = variant_sus.get("recycled_content", filament_sus.get("recycled_content"))
     pct = content.get("pct") if isinstance(content, dict) else None
-    traits = variant_data.get("traits")
-    has_trait = isinstance(traits, dict) and traits.get("recycled") is True
+    has_trait = has_trait_effective(filament_data, variant_data, "recycled")
 
     if isinstance(pct, (int, float)) and pct > 0 and not has_trait:
         return [
             _err(
                 ValidationLevel.Error,
-                f"recycled_content.pct is {pct} but traits.recycled is not set on this variant.",
+                f"recycled_content.pct is {pct} but traits.recycled is not set on this variant "
+                "or its filament.",
                 _rel(file_path, base),
             )
         ]
@@ -1070,7 +1075,11 @@ def check_data_quality(data_dir) -> list[ValidationError]:
                         )
                         if part
                     )
-                    errors.extend(_check_fiber_traits(variant_data, fiber_text, variant_file, base))
+                    errors.extend(
+                        _check_fiber_traits(
+                            variant_data, fiber_text, variant_file, base, filament_data
+                        )
+                    )
                     errors.extend(_check_sustainability(variant_data, variant_file, base))
                     errors.extend(
                         _check_recycled_trait(filament_data, variant_data, variant_file, base)

@@ -3,7 +3,7 @@ Apply Fiber / High-Flow Traits Script.
 
 Detects carbon-fiber (CF), glass-fiber (GF) and high-flow / high-speed (HF)
 filaments from their material/filament/variant names and ensures each matching
-variant carries the correct traits:
+variant carries the correct traits (on its own, or inherited from its filament):
 
     CF  ->  contains_carbon_fiber = true, abrasive = true
     GF  ->  contains_glass_fiber  = true, abrasive = true
@@ -40,6 +40,7 @@ from pathlib import Path
 from typing import Any
 
 from ofd.base import BaseScript, ScriptResult, register_script
+from ofd.traits import own_traits, trait_keys
 
 
 def load_json(path: Path) -> Any | None:
@@ -56,9 +57,8 @@ def load_json(path: Path) -> Any | None:
 # ``fiber_trait_missing`` validator and the webui's suggestion panel
 # (``webui/src/lib/utils/traitSuggestions.ts``) all read one table instead of
 # three hand-synced copies. It is its own file rather than an extension of
-# variant_schema.json because a rule maps a name to trait keys and says nothing
-# about which entity carries them — it stays correct if traits move up to the
-# filament.
+# traits_schema.json because a rule maps a name to trait keys and says nothing
+# about which entity carries them (filament or variant).
 #
 # Text is lowercased and the pieces are joined with a non-letter separator
 # before matching, so tokens can only match within a single name component.
@@ -210,12 +210,8 @@ class Stats:
 
 
 def _trait_order(schemas_dir: Path) -> list[str]:
-    """Read the trait property order from the variant schema (best effort)."""
-    schema = load_json(schemas_dir / "variant_schema.json")
-    try:
-        return list(schema["properties"]["traits"]["properties"].keys())
-    except (TypeError, KeyError):
-        return []
+    """Read the trait property order from the traits schema (best effort)."""
+    return trait_keys(schemas_dir)
 
 
 def _variant_order(schemas_dir: Path) -> list[str]:
@@ -304,6 +300,7 @@ class ApplyFiberTraitsScript(BaseScript):
                             variant_dir,
                             filament_codes,
                             filament_text,
+                            fil,
                             trait_order,
                             variant_order,
                             dry_run,
@@ -354,6 +351,7 @@ class ApplyFiberTraitsScript(BaseScript):
         variant_dir: Path,
         filament_codes: set[str],
         filament_text: str,
+        filament: dict,
         trait_order: list[str],
         variant_order: list[str],
         dry_run: bool,
@@ -388,14 +386,20 @@ class ApplyFiberTraitsScript(BaseScript):
         if not isinstance(traits, dict):
             traits = {}
 
+        # A trait the filament already sets is inherited, so it needs nothing here
+        # unless this colour turned it off with an explicit false.
+        inherited = own_traits(filament)
         added: list[str] = []
         for key in wanted:
-            if traits.get(key) is not True:
-                if traits.get(key) is False:
-                    stats.flipped_from_false += 1
-                traits[key] = True
-                added.append(key)
-                stats.add_trait(key)
+            if traits.get(key) is True:
+                continue
+            if traits.get(key) is False:
+                stats.flipped_from_false += 1
+            elif inherited.get(key) is True:
+                continue
+            traits[key] = True
+            added.append(key)
+            stats.add_trait(key)
 
         if not added:
             return
