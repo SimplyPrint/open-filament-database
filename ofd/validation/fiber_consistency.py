@@ -7,8 +7,8 @@ neither — never a mix. It is therefore invalid for a filament to carry
 carries ``contains_glass_fiber``.
 
 This is the authoritative, server-side enforcement of that rule; the webui mirrors
-it in ``webui/src/lib/utils/fiberConflict.ts``. It reads the committed ``traits``
-of each variant (not names — name-based *suggestion* lives in
+it in ``webui/src/lib/utils/fiberConflict.ts``. It reads each variant's effective
+``traits`` (the filament's, overridden by the variant's own; not names — name-based *suggestion* lives in
 ``ofd/scripts/apply_fiber_traits.py``) and reports a hard ERROR per offending
 filament so a mixed filament can never merge.
 """
@@ -17,6 +17,8 @@ import json
 from pathlib import Path
 
 from ofd_validator import ValidationError, ValidationLevel
+
+from ofd.traits import effective_traits
 
 CARBON_FIBER_TRAIT = "contains_carbon_fiber"
 GLASS_FIBER_TRAIT = "contains_glass_fiber"
@@ -75,6 +77,7 @@ def check_fiber_consistency(data_dir) -> list[ValidationError]:
                 if not filament_dir.is_dir():
                     continue
 
+                filament_data = _load_json(filament_dir / "filament.json")
                 carbon_only: list[str] = []
                 glass_only: list[str] = []
                 both: list[str] = []
@@ -89,7 +92,7 @@ def check_fiber_consistency(data_dir) -> list[ValidationError]:
                     if not isinstance(data, dict):
                         continue
 
-                    fibers = _variant_fibers(data.get("traits"))
+                    fibers = _variant_fibers(effective_traits(filament_data, data))
                     if not fibers:
                         continue
                     name = str(data.get("name") or data.get("id") or variant_dir.name)

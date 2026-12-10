@@ -348,6 +348,11 @@
             "title": "Discontinued",
             "description": "Mark if this filament has been discontinued by the manufacturer"
         },
+        "traits": {
+            "$ref": "./traits_schema.json",
+            "title": "Traits",
+            "description": "Traits every colour of this filament has. A colour can override any of them in its own traits (false turns one off)."
+        },
         "sustainability": {
             "$ref": "./sustainability_schema.json",
             "title": "Sustainability",

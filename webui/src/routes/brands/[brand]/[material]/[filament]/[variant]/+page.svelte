@@ -19,7 +19,7 @@
 	import { prepareDuplicateData } from '$lib/services/clipboardService';
 	import { formDrafts } from '$lib/stores/formDrafts';
 	import { collectSiblingFibers, checkFiberConflict, fibersFromTraits } from '$lib/utils/fiberConflict';
-	import { trueTraitKeys } from '$lib/utils/traitSuggestions';
+	import { effectiveTraits, traitEntries, trueKeys, ownTraits } from '$lib/utils/traits';
 	import { findSharedPurchaseLinks, containerMaterialOf } from '$lib/utils/dataQuality';
 	import { colorHexList, colorSwatchStyle, formatColorHex } from '$lib/utils/colorHex';
 
@@ -33,8 +33,10 @@
 	let variant: Variant | null = $state(null);
 	let originalVariant: Variant | null = $state(null);
 	let siblingVariants: Variant[] = $state([]);
-	/** Parent filament, for the sustainability data a variant inherits or overrides. */
+	/** Parent filament, for the sustainability data and traits a variant inherits or overrides. */
 	let parentFilament: Filament | null = $state(null);
+	/** Resolves once the parent filament has loaded (or failed), so saves can wait for it. */
+	let parentFilamentLoad: Promise<Filament | null> = Promise.resolve(null);
 	let stores: Store[] = $state([]);
 	let loading: boolean = $state(true);
 	let error: string | null = $state(null);
@@ -46,8 +48,12 @@
 	// to stop the filament mixing CF and GF. Editing excludes this variant itself; a
 	// new (duplicate/paste) variant counts every existing sibling. Siblings are loaded
 	// lazily (only when a create/edit modal opens), not on every page view.
-	let editSiblingFibers = $derived(collectSiblingFibers(siblingVariants, variantSlug));
-	let newVariantSiblingFibers = $derived(collectSiblingFibers(siblingVariants));
+	let editSiblingFibers = $derived(
+		collectSiblingFibers(siblingVariants, variantSlug, parentFilament)
+	);
+	let newVariantSiblingFibers = $derived(
+		collectSiblingFibers(siblingVariants, null, parentFilament)
+	);
 
 	// Sibling display names, for the Title Case nudge. Same split as the fiber sets: an
 	// edit compares against every OTHER variant, a new one against all of them.
@@ -56,12 +62,13 @@
 	);
 	let newVariantSiblingNames = $derived(siblingVariants.map((v) => v.name));
 
-	// Traits carried by each sibling, for the "every other colour has this" suggestion.
-	// Same edit/new split again.
+	// Traits each sibling effectively carries (its own plus the filament's), for the
+	// "every other colour has this" suggestion. Same edit/new split again.
+	const siblingTraitKeys = (v: Variant) => trueKeys(effectiveTraits(parentFilament, v));
 	let editSiblingTraits = $derived(
-		siblingVariants.filter((v) => (v.slug ?? v.id) !== variantSlug).map(trueTraitKeys)
+		siblingVariants.filter((v) => (v.slug ?? v.id) !== variantSlug).map(siblingTraitKeys)
 	);
-	let newVariantSiblingTraits = $derived(siblingVariants.map(trueTraitKeys));
+	let newVariantSiblingTraits = $derived(siblingVariants.map(siblingTraitKeys));
 
 	// Purchase links this filament reuses across three or more colours, mapped to the
 	// OTHER colours using each one. Same detector the filament page's banner uses, so
@@ -159,11 +166,13 @@
 				stores = storesData;
 
 				// Non-fatal: without it the page shows only the variant's own data.
-				db.getFilament(params.brandId, params.materialType, params.filamentId)
+				parentFilamentLoad = db
+					.getFilament(params.brandId, params.materialType, params.filamentId)
 					.then((f) => {
 						if (gen === loadGeneration) parentFilament = f;
+						return f;
 					})
-					.catch(() => {});
+					.catch(() => null);
 			} catch (e) {
 				if (gen !== loadGeneration) return;
 				error = e instanceof Error ? e.message : 'Failed to load variant';
@@ -187,9 +196,11 @@
 			// A filament can't mix carbon fiber and glass fiber across its variants.
 			// Ensure siblings are loaded first (they load lazily on modal open).
 			await ensureSiblingsLoaded();
+			// Inherited traits count, so wait for the filament if it is still loading.
+			const filamentForTraits = parentFilament ?? (await parentFilamentLoad);
 			const fiberConflict = checkFiberConflict(
-				fibersFromTraits(data.traits),
-				collectSiblingFibers(siblingVariants, existingSlug)
+				fibersFromTraits(effectiveTraits(filamentForTraits, data)),
+				collectSiblingFibers(siblingVariants, existingSlug, filamentForTraits)
 			);
 			if (fiberConflict) {
 				messageHandler.showError(fiberConflict.message);
@@ -261,7 +272,11 @@
 			}
 			// A filament can't mix carbon fiber and glass fiber across its variants.
 			await ensureSiblingsLoaded();
-			const fiberConflict = checkFiberConflict(fibersFromTraits(data.traits), collectSiblingFibers(siblingVariants));
+			const filamentForTraits = parentFilament ?? (await parentFilamentLoad);
+			const fiberConflict = checkFiberConflict(
+				fibersFromTraits(effectiveTraits(filamentForTraits, data)),
+				collectSiblingFibers(siblingVariants, null, filamentForTraits)
+			);
 			if (fiberConflict) {
 				duplicateVariantError = fiberConflict.message;
 				entityState.creating = false;
@@ -285,11 +300,9 @@
 		}
 	}
 
-	function getActiveTraits(traits: Record<string, boolean> | undefined): string[] {
-		if (!traits) return [];
-		return Object.entries(traits)
-			.filter(([_, value]) => value === true)
-			.map(([key]) => key);
+	/** This colour's traits for display: its own, inherited from the filament, turned off. */
+	function displayTraits(v: Variant) {
+		return traitEntries(ownTraits(v), ownTraits(parentFilament));
 	}
 </script>
 
@@ -387,17 +400,38 @@
 							{variantData.discontinued ? 'Discontinued' : 'Active'}
 						</dd>
 					</div>
-					{#if getActiveTraits(variantData.traits).length > 0}
-						{@const activeTraits = getActiveTraits(variantData.traits)}
+					{#if displayTraits(variantData).length > 0}
+						{@const entries = displayTraits(variantData)}
 						<div>
 							<dt class="text-sm font-medium text-muted-foreground mb-2">Traits</dt>
 							<dd class="flex flex-wrap gap-1.5">
-								{#each activeTraits as trait}
-									<span class="px-2 py-1 bg-primary/10 text-primary rounded-full text-sm">
-										{getTraitLabel(trait)}
-									</span>
+								{#each entries as { key, origin } (key)}
+									{#if origin === 'own'}
+										<span class="px-2 py-1 bg-primary/10 text-primary rounded-full text-sm">
+											{getTraitLabel(key)}
+										</span>
+									{:else if origin === 'inherited'}
+										<span
+											class="px-2 py-1 border border-dashed border-border text-muted-foreground rounded-full text-sm"
+											title="From the filament"
+										>
+											{getTraitLabel(key)}
+										</span>
+									{:else}
+										<span
+											class="px-2 py-1 border border-dashed border-border text-muted-foreground line-through opacity-60 rounded-full text-sm"
+											title="The filament has this, but this colour turns it off"
+										>
+											{getTraitLabel(key)}
+										</span>
+									{/if}
 								{/each}
 							</dd>
+							{#if entries.some((e) => e.origin !== 'own')}
+								<p class="mt-1.5 text-xs text-muted-foreground">
+									Greyed traits come from the filament; struck-through ones are turned off for this colour.
+								</p>
+							{/if}
 						</div>
 					{/if}
 					{#if (variantData as any).color_standards && Object.values((variantData as any).color_standards as Record<string, string>).some(v => v)}
@@ -501,7 +535,7 @@
 <Modal show={entityState.showEditModal} title="Edit Variant" onClose={entityState.closeEdit} maxWidth="5xl">
 	{#if variant}
 		<div class="h-[70vh]">
-			<VariantForm {variant} draftKey={variantEditDraftKey} filamentName={filamentId} {materialType} siblingFibers={[...editSiblingFibers]} siblingNames={editSiblingNames} siblingTraits={editSiblingTraits} sharedLinkOwners={editSharedLinkOwners} filamentSustainability={parentFilament?.sustainability} onSubmit={handleSubmit} saving={entityState.saving} />
+			<VariantForm {variant} draftKey={variantEditDraftKey} filamentName={filamentId} {materialType} siblingFibers={[...editSiblingFibers]} siblingNames={editSiblingNames} siblingTraits={editSiblingTraits} sharedLinkOwners={editSharedLinkOwners} filamentSustainability={parentFilament?.sustainability} filamentTraits={ownTraits(parentFilament)} onSubmit={handleSubmit} saving={entityState.saving} />
 		</div>
 	{/if}
 </Modal>
@@ -525,7 +559,7 @@
 	{/if}
 	{#if entityState.duplicateData}
 		<div class="h-[70vh]">
-			<VariantForm variant={entityState.duplicateData} draftKey={variantCreateDraftKey} filamentName={filamentId} {materialType} siblingFibers={[...newVariantSiblingFibers]} siblingNames={newVariantSiblingNames} siblingTraits={newVariantSiblingTraits} sharedLinkOwners={newVariantSharedLinkOwners} filamentSustainability={parentFilament?.sustainability} onSubmit={handleDuplicateVariantSubmit} saving={entityState.creating} />
+			<VariantForm variant={entityState.duplicateData} draftKey={variantCreateDraftKey} filamentName={filamentId} {materialType} siblingFibers={[...newVariantSiblingFibers]} siblingNames={newVariantSiblingNames} siblingTraits={newVariantSiblingTraits} sharedLinkOwners={newVariantSharedLinkOwners} filamentSustainability={parentFilament?.sustainability} filamentTraits={ownTraits(parentFilament)} onSubmit={handleDuplicateVariantSubmit} saving={entityState.creating} />
 		</div>
 	{/if}
 </Modal>
@@ -537,7 +571,7 @@
 	{/if}
 	{#if entityState.pasteData}
 		<div class="h-[70vh]">
-			<VariantForm variant={entityState.pasteData} draftKey={variantCreateDraftKey} filamentName={filamentId} {materialType} siblingFibers={[...newVariantSiblingFibers]} siblingNames={newVariantSiblingNames} siblingTraits={newVariantSiblingTraits} sharedLinkOwners={newVariantSharedLinkOwners} filamentSustainability={parentFilament?.sustainability} onSubmit={handleDuplicateVariantSubmit} saving={entityState.creating} />
+			<VariantForm variant={entityState.pasteData} draftKey={variantCreateDraftKey} filamentName={filamentId} {materialType} siblingFibers={[...newVariantSiblingFibers]} siblingNames={newVariantSiblingNames} siblingTraits={newVariantSiblingTraits} sharedLinkOwners={newVariantSharedLinkOwners} filamentSustainability={parentFilament?.sustainability} filamentTraits={ownTraits(parentFilament)} onSubmit={handleDuplicateVariantSubmit} saving={entityState.creating} />
 		</div>
 	{/if}
 </Modal>

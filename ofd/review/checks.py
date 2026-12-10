@@ -20,6 +20,7 @@ from urllib.parse import urlsplit
 
 from ofd.review.gitdata import ChangedFile, TreeReader
 from ofd.scripts.apply_fiber_traits import SUGGEST, TRAIT_RULES, VALIDATE
+from ofd.traits import effective_traits, own_traits, true_traits
 
 # A temperature combination this many brands share for one material is a copied
 # default, not a datasheet value: 68 PLA brands carry exactly 190-230 / 50-70.
@@ -270,6 +271,51 @@ def check_filament(change: ChangedFile, stats: MaterialStats) -> list[Finding]:
     return findings
 
 
+def _hinted_traits(text: str, traits: dict) -> list[str]:
+    """Suggest-only name rules (rules that also VALIDATE are reported by ``ofd validate``)
+    whose traits ``traits`` doesn't carry."""
+    hinted: list[str] = []
+    for rule in TRAIT_RULES:
+        if (
+            SUGGEST in rule.applies_to
+            and VALIDATE not in rule.applies_to
+            and rule.regex.search(text)
+        ):
+            hinted.extend(t for t in rule.traits if traits.get(t) is not True and t not in hinted)
+    return hinted
+
+
+def check_filament_traits(change: ChangedFile, head: TreeReader) -> list[Finding]:
+    """Name hints for a filament's own traits, which every colour inherits.
+
+    Only for a new filament: an existing one's colours already got the hint. A trait
+    every colour already carries on its own isn't missing either.
+    """
+    data = change.after
+    if change.kind != "filament" or not isinstance(data, dict) or change.status != "A":
+        return []
+    filament_dir = PurePosixPath(change.path).parent
+    text = " / ".join(
+        str(p).lower() for p in (filament_dir.parent.name, filament_dir.name, data.get("name")) if p
+    )
+    hinted = _hinted_traits(text, own_traits(data))
+    colours = _sibling_variants(head, f"{filament_dir}/-/variant.json")
+    if colours:
+        hinted = [t for t in hinted if not all(true_traits(data, v) >= {t} for v in colours)]
+    if not hinted:
+        return []
+    return [
+        Finding(
+            "trait_from_name",
+            HINT,
+            change.path,
+            f"the name suggests these traits, which are not set on the filament "
+            f"(every colour would inherit them): {', '.join(hinted)}",
+            "/traits",
+        )
+    ]
+
+
 # --- variant ------------------------------------------------------------------
 
 
@@ -308,19 +354,14 @@ def check_variant(change: ChangedFile, head: TreeReader) -> list[Finding]:
     if change.kind != "variant" or not isinstance(data, dict):
         return []
     findings: list[Finding] = []
-    traits = data.get("traits") if isinstance(data.get("traits"), dict) else {}
+    filament = head.json(f"{PurePosixPath(change.path).parent.parent}/filament.json")
+    # The colour's effective traits: inherited from the filament unless it overrides them.
+    traits = effective_traits(filament, data)
+    turned_off = {k for k, v in own_traits(data).items() if v is False}
     name = str(data.get("name") or "")
 
-    # Rules that also VALIDATE are already reported by `ofd validate`.
     text = _name_text(head, change.path, data)
-    hinted: list[str] = []
-    for rule in TRAIT_RULES:
-        if (
-            SUGGEST in rule.applies_to
-            and VALIDATE not in rule.applies_to
-            and rule.regex.search(text)
-        ):
-            hinted.extend(t for t in rule.traits if traits.get(t) is not True and t not in hinted)
+    hinted = [t for t in _hinted_traits(text, traits) if t not in turned_off]
     if hinted:
         findings.append(
             Finding(
@@ -334,10 +375,12 @@ def check_variant(change: ChangedFile, head: TreeReader) -> list[Finding]:
 
     siblings = _sibling_variants(head, change.path)
     if len(siblings) >= 3:
-        shared = set.intersection(
-            *({k for k, v in (s.get("traits") or {}).items() if v is True} for s in siblings)
+        shared = set.intersection(*(true_traits(filament, s) for s in siblings))
+        missing = sorted(
+            t
+            for t in shared
+            if traits.get(t) is not True and t not in hinted and t not in turned_off
         )
-        missing = sorted(t for t in shared if traits.get(t) is not True and t not in hinted)
         if missing and change.status == "A":
             findings.append(
                 Finding(
@@ -474,6 +517,7 @@ def run_checks(changes: list[ChangedFile], base: TreeReader, head: TreeReader) -
         if change.status == "D":
             continue
         findings.extend(check_filament(change, stats))
+        findings.extend(check_filament_traits(change, head))
         findings.extend(check_variant(change, head))
         findings.extend(check_sizes(change, head))
     return findings

@@ -14,6 +14,8 @@
  * explaining an absence — confusing, and for a case almost no contributor hits.
  */
 
+import { effectiveTraits } from '$lib/utils/traits';
+
 export const CARBON_FIBER_TRAIT = 'contains_carbon_fiber';
 export const GLASS_FIBER_TRAIT = 'contains_glass_fiber';
 
@@ -38,7 +40,7 @@ const TRAIT_TO_KIND: Record<string, FiberKind> = {
 
 /**
  * Fiber kinds present in a variant `traits` object (only `true` counts).
- * Accepts `unknown` so callers can pass the typed `VariantTraits` interface (a
+ * Accepts `unknown` so callers can pass the typed `Traits` interface (a
  * closed type with no index signature) or raw form data without a cast.
  */
 export function fibersFromTraits(traits: unknown): Set<FiberKind> {
@@ -73,10 +75,13 @@ interface VariantLike {
  * @param variants   Sibling variants of the filament.
  * @param excludeKey slug/id of a variant to ignore (the one being edited), so a
  *                   variant is never counted as conflicting with itself.
+ * @param filament   The filament, whose traits every variant inherits unless it
+ *                   turns them off.
  */
 export function collectSiblingFibers(
 	variants: readonly VariantLike[] | null | undefined,
-	excludeKey?: string | null
+	excludeKey?: string | null,
+	filament?: { traits?: unknown } | null
 ): Set<FiberKind> {
 	const out = new Set<FiberKind>();
 	if (!variants) return out;
@@ -84,7 +89,7 @@ export function collectSiblingFibers(
 	for (const v of variants) {
 		const key = (v.slug ?? v.id ?? '').toLowerCase();
 		if (exclude && key === exclude) continue;
-		for (const fiber of fibersFromTraits(v.traits)) out.add(fiber);
+		for (const fiber of fibersFromTraits(effectiveTraits(filament, v))) out.add(fiber);
 	}
 	return out;
 }
@@ -137,4 +142,24 @@ export function checkFiberConflict(
 		return { kind: 'glass', conflictsWith: 'carbon', sameVariant: false, message: conflictMessage('glass', 'carbon', false) };
 	}
 	return null;
+}
+
+/**
+ * Whether saving a filament with `newTraits` makes it mix carbon and glass fiber. Every
+ * colour inherits the filament's traits, so a fiber trait on the filament can clash
+ * with the colours' own. Only a mix the edit creates is reported: one the colours
+ * already had is theirs to fix. Returns the message to show, or null.
+ */
+export function checkFilamentFiberConflict(
+	oldTraits: unknown,
+	newTraits: unknown,
+	variants: readonly VariantLike[] | null | undefined
+): string | null {
+	const mixes = (traits: unknown) => {
+		const fibers = fibersFromTraits(traits);
+		for (const fiber of collectSiblingFibers(variants, null, { traits })) fibers.add(fiber);
+		return fibers.has('carbon') && fibers.has('glass');
+	};
+	if (!mixes(newTraits) || mixes(oldTraits)) return null;
+	return "With these traits the filament would mix carbon fiber and glass fiber: every colour inherits the filament's traits, so remove the fiber trait that doesn't match its colours.";
 }
