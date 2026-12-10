@@ -1,38 +1,38 @@
 {
-  "uuid": "af578d51-6a86-4e47-8534-a335d65c9c36",
-  "id": "pla",
-  "name": "PLA",
-  "diameter_tolerance": 0.03,
-  "density": 1.27,
-  "min_print_temperature": 180,
-  "max_print_temperature": 220,
-  "min_bed_temperature": 0,
-  "max_bed_temperature": 60,
-  "slicer_settings": {
-    "prusaslicer": {
-      "profile_name": "Hatchbox PLA"
-    },
-    "orcaslicer": {
-      "generic_id": "OFDSrzZ8",
-      "id": "OFeelsSM",
-      "profile_name": "HATCHBOX PLA"
-    },
-    "superslicer": {
-      "profile_name": "Hatchbox PLA"
-    },
-    "elegooslicer": {
-      "generic_id": "GFL99",
-      "id": "GFL99",
-      "profile_name": "HATCHBOX PLA"
-    },
-    "anycubicslicer": {
-      "generic_id": "GFL99",
-      "id": "GFL99",
-      "profile_name": "HATCHBOX PLA"
-    },
-    "qidistudio": {
-      "id": "QFL10",
-      "profile_name": "HATCHBOX PLA"
+    "uuid": "af578d51-6a86-4e47-8534-a335d65c9c36",
+    "id": "pla",
+    "name": "PLA",
+    "diameter_tolerance": 0.03,
+    "density": 1.27,
+    "min_print_temperature": 180,
+    "max_print_temperature": 220,
+    "min_bed_temperature": 0,
+    "max_bed_temperature": 60,
+    "slicer_settings": {
+        "prusaslicer": {
+            "profile_name": "Hatchbox PLA"
+        },
+        "orcaslicer": {
+            "generic_id": "OFDSrzZ8",
+            "id": "OFeelsSM",
+            "profile_name": "HATCHBOX PLA"
+        },
+        "superslicer": {
+            "profile_name": "Hatchbox PLA"
+        },
+        "elegooslicer": {
+            "generic_id": "GFL99",
+            "id": "GFL99",
+            "profile_name": "HATCHBOX PLA"
+        },
+        "anycubicslicer": {
+            "generic_id": "GFL99",
+            "id": "GFL99",
+            "profile_name": "HATCHBOX PLA"
+        },
+        "qidistudio": {
+            "id": "GFL99",
+            "profile_name": "HATCHBOX PLA"
+        }
     }
-  }
 }

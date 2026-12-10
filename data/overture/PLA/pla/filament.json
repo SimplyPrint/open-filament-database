@@ -1,49 +1,49 @@
 {
-  "uuid": "8dbc78d7-39b4-4690-b669-c773350f14bf",
-  "id": "pla",
-  "name": "PLA",
-  "diameter_tolerance": 0.02,
-  "density": 1.21,
-  "min_print_temperature": 190,
-  "max_print_temperature": 220,
-  "min_bed_temperature": 25,
-  "max_bed_temperature": 60,
-  "data_sheet_url": "https://overture3d.com/cdn/shop/files/OVERTURE_PLA_TDS_EN_V5.1_a4102671-a3b0-416f-9191-7e6feb681e3e.pdf",
-  "slicer_settings": {
-    "prusaslicer": {
-      "profile_name": "Overture PLA"
-    },
-    "bambustudio": {
-      "generic_id": "GFL99",
-      "id": "GFL04",
-      "profile_name": "Overture PLA"
-    },
-    "orcaslicer": {
-      "generic_id": "OFDSrzZ8",
-      "id": "OFc3xdm9",
-      "profile_name": "Overture PLA"
-    },
-    "superslicer": {
-      "profile_name": "Overture PLA"
-    },
-    "elegooslicer": {
-      "generic_id": "GFL99",
-      "id": "OGFL04",
-      "profile_name": "Overture PLA"
-    },
-    "crealityprint": {
-      "generic_id": "GFL99",
-      "id": "GFL04",
-      "profile_name": "Overture PLA"
-    },
-    "anycubicslicer": {
-      "generic_id": "GFL99",
-      "id": "GFL04",
-      "profile_name": "Overture PLA"
-    },
-    "qidistudio": {
-      "id": "QFL60",
-      "profile_name": "Overture PLA"
+    "uuid": "8dbc78d7-39b4-4690-b669-c773350f14bf",
+    "id": "pla",
+    "name": "PLA",
+    "diameter_tolerance": 0.02,
+    "density": 1.21,
+    "min_print_temperature": 190,
+    "max_print_temperature": 220,
+    "min_bed_temperature": 25,
+    "max_bed_temperature": 60,
+    "data_sheet_url": "https://overture3d.com/cdn/shop/files/OVERTURE_PLA_TDS_EN_V5.1_a4102671-a3b0-416f-9191-7e6feb681e3e.pdf",
+    "slicer_settings": {
+        "prusaslicer": {
+            "profile_name": "Overture PLA"
+        },
+        "bambustudio": {
+            "generic_id": "GFL99",
+            "id": "GFL04",
+            "profile_name": "Overture PLA"
+        },
+        "orcaslicer": {
+            "generic_id": "OFDSrzZ8",
+            "id": "OFc3xdm9",
+            "profile_name": "Overture PLA"
+        },
+        "superslicer": {
+            "profile_name": "Overture PLA"
+        },
+        "elegooslicer": {
+            "generic_id": "GFL99",
+            "id": "GFL99",
+            "profile_name": "Overture PLA"
+        },
+        "crealityprint": {
+            "generic_id": "GFL99",
+            "id": "GFL04",
+            "profile_name": "Overture PLA"
+        },
+        "anycubicslicer": {
+            "generic_id": "GFL99",
+            "id": "GFB99",
+            "profile_name": "Overture PLA"
+        },
+        "qidistudio": {
+            "id": "GFL99",
+            "profile_name": "Overture PLA"
+        }
     }
-  }
 }
