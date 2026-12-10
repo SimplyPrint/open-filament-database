@@ -119,6 +119,7 @@ A filament represents a **product line** (e.g. "Silk PLA", "Glow PLA"), **not a 
    - Hardware: `min_nozzle_diameter`
    - Documents: `data_sheet_url`, `safety_sheet_url`
    - Lifecycle: `discontinued` (boolean)
+   - Traits: `traits` — the traits every colour of this filament has (e.g. `"silk": true` on a Silk PLA line). Each colour inherits them; see [traits on a variant](#variantjson) for overriding one.
    - Slicer integration: `slicer_ids` (PrusaSlicer / BambuStudio / OrcaSlicer / Cura native IDs) and `slicer_settings` (per-slicer profile names, IDs, and temperature overrides)
    - Sustainability: `sustainability` — sourced recycled / bio-based content, carbon footprints and relative claims. See [🌱 Sustainability data](#-sustainability-data); every figure needs a source.
    - Mechanical data: `mechanical` — sourced tensile, flexural, impact and heat deflection values from the data sheet, per print direction. See [🔩 Mechanical data](#-mechanical-data); every value needs a source.
@@ -151,7 +152,7 @@ Inside the filament folder, create a folder named with the variant `id` (e.g. `l
 - `transmission_distance` — number, mm; the transmission distance (TD) used for HueForge prints and lithophanes. Use the manufacturer's published value where available
 - `color_standards` — object with any of `ral`, `ncs`, `pantone`, `bs`, `munsell`
 - `sustainability` — overrides the filament's `sustainability` **per field** (see [🌱 Sustainability data](#-sustainability-data))
-- `traits` — **an object** mapping trait names to booleans, **not** an array of strings. Available traits include `silk`, `matte`, `glow`, `translucent`, `transparent`, `recycled`, `biodegradable`, `abrasive`, `glitter`, `iridescent`, `temperature_color_change`, `gradual_color_change`, `coextruded`, the `contains_*` family (carbon, glass, wood, metal, …), the `imitates_*` family, `esd_safe`, `self_extinguishing`, and many more. See the schema for the complete enumeration.
+- `traits` — **an object** mapping trait names to booleans, **not** an array of strings. It overrides the filament's `traits`: a colour inherits every trait its filament sets, `true` adds one just for this colour, and `false` turns off one the filament sets (e.g. `"matte": false` for the one glossy colour of a matte line). Put a trait every colour shares on the filament instead of repeating it here. Available traits (full list in [`schemas/traits_schema.json`](../schemas/traits_schema.json)) include `silk`, `matte`, `glow`, `translucent`, `transparent`, `recycled`, `biodegradable`, `abrasive`, `glitter`, `iridescent`, `temperature_color_change`, `gradual_color_change`, `coextruded`, the `contains_*` family (carbon, glass, wood, metal, …), the `imitates_*` family, `esd_safe`, `self_extinguishing`, and many more.
 
 ### sizes.json
 A JSON **array** of one or more size objects. At minimum:
@@ -188,7 +189,7 @@ Sustainability figures are used to calculate the CO₂ footprint of prints, and 
 3. **Primary sources first**: the brand's own site, PDF, blog or declaration. A retailer or press copy of the brand's text is allowed only when the original can't be reached; mark it `source_type: "secondary"`.
 4. **Never store** offsets or tree planting, "carbon neutral" / "climate neutral" / "CO₂ neutral", "eco-friendly", "most sustainable", or biodegradability marketing. The EU Empowering Consumers Directive bans offset-based and generic green claims, and these fields end up in consumer marketing. The schema has nowhere to put them on purpose.
 5. **No estimates in `data/`.** Generic per-material defaults are a different kind of data and live in [`reference/`](../reference), never in a brand's filament.
-6. **Recycled content needs the trait.** `recycled_content.pct > 0` requires `traits.recycled: true` on the affected variants (an error otherwise). The reverse only warns, and only once the filament or variant has a `sustainability` block.
+6. **Recycled content needs the trait.** `recycled_content.pct > 0` requires `traits.recycled: true` on the affected variants or their filament (an error otherwise). The reverse only warns, and only once the filament or variant has a `sustainability` block.
 
 `ofd validate` enforces rules 2, 6 and the number-in-quote part of rule 1, and rejects percentages outside 0–100 and dates in the future.
 
