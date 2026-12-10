@@ -419,7 +419,7 @@ def test_a_label_failure_never_fails_the_evaluation(label_gh, capsys):
 
 def snapshot_with(labels=()):
     pr = {"head": {"sha": SHA}, "labels": [{"name": n} for n in labels]}
-    return type("S", (), {"pr": pr})()
+    return type("S", (), {"pr": pr, "checks": {}})()
 
 
 def test_evaluate_pr_labels_right_after_recording(monkeypatch):
@@ -548,3 +548,104 @@ def test_the_review_reads_the_same_auto_merge_settings_as_the_check():
     assert posts
     for step in posts:
         assert settings(step) == wanted, step["name"]
+
+
+# --- contribution terms warning ---------------------------------------------------
+
+
+def test_checks_only_pending_ignores_the_contribution_terms_check():
+    assert merge.checks_only_pending({"a": "pending", "Contribution terms": "failure"})
+    assert not merge.checks_only_pending({"Contribution terms": "pending"})
+
+
+def test_a_cancelled_check_counts_as_failed(monkeypatch):
+    runs = {
+        "check_runs": [
+            {"name": "a", "status": "completed", "conclusion": "cancelled"},
+            {"name": "b", "status": "completed", "conclusion": "skipped"},
+            {"name": "c", "status": "completed", "conclusion": "neutral"},
+        ]
+    }
+    monkeypatch.setattr(
+        merge.github, "api", lambda path, *a, **k: runs if "check-runs" in path else {}
+    )
+    assert merge.check_states("o/r", SHA) == {"a": "failure", "b": "skipped", "c": "neutral"}
+
+
+def held_by(*ids):
+    return Eligibility(False, SHA, [Item("E1", True, "on")] + [Item(i, False, "no") for i in ids])
+
+
+@pytest.fixture
+def terms_gh(monkeypatch):
+    """``evaluate_pr`` with GitHub mocked; returns (set_outcome, comments posted)."""
+    state = {"result": held_by("E23"), "checks": {}, "mode": "on"}
+    comments = []
+    monkeypatch.setattr(merge, "settings", lambda: {"mode": state["mode"], "app_id": APP})
+
+    def collect(*a, **k):
+        snapshot = snapshot_with()
+        snapshot.checks = state["checks"]
+        return snapshot, {}
+
+    monkeypatch.setattr(merge, "collect", collect)
+    monkeypatch.setattr(merge, "evaluate", lambda *a, **k: state["result"])
+    monkeypatch.setattr(merge.github, "pull_request", lambda *a: {"head": {"sha": SHA}})
+    monkeypatch.setattr(record, "latest", lambda *a: None)
+    monkeypatch.setattr(record, "write", lambda *a, **k: None)
+    monkeypatch.setattr(merge, "sync_label", lambda *a: None)
+    monkeypatch.setattr(
+        merge.github,
+        "find_marker_comment",
+        lambda repo, number, marker: next((c for c in comments if marker in c["body"]), None),
+    )
+
+    def api(path, method="GET", payload=None, **_):
+        assert (path, method) == ("repos/o/r/issues/7/comments", "POST")
+        comments.append(payload)
+
+    monkeypatch.setattr(merge.github, "api", api)
+    return state, comments
+
+
+def test_terms_as_the_last_blocker_are_asked_for_once(terms_gh):
+    state, comments = terms_gh
+    merge.evaluate_pr("o/r", ROOT, 7, None, post=True)
+    merge.evaluate_pr("o/r", ROOT, 7, None, post=True)
+    assert len(comments) == 1
+    assert comments[0]["body"].startswith(merge.TERMS_MARKER)
+    assert "- [x] I agree to the [contribution terms](" in comments[0]["body"]
+
+
+def test_checks_still_running_dont_stop_the_terms_warning(terms_gh):
+    state, comments = terms_gh
+    state["result"] = held_by("E16", "E23")
+    state["checks"] = {"Validate data - uuids": "pending"}
+    merge.evaluate_pr("o/r", ROOT, 7, None, post=True)
+    assert len(comments) == 1
+
+
+@pytest.mark.parametrize(
+    ("mode", "held", "checks", "post"),
+    [
+        ("shadow", ("E23",), {}, True),  # shadow mode stays quiet
+        ("on", ("E12", "E23"), {}, True),  # something else needs a maintainer anyway
+        ("on", ("E16", "E23"), {"Validate data - uuids": "failure"}, True),
+        ("on", ("E4",), {}, True),  # terms accepted
+        ("on", ("E23",), {}, False),  # not posting at all
+    ],
+)
+def test_no_terms_warning_unless_the_terms_are_the_last_blocker(terms_gh, mode, held, checks, post):
+    state, comments = terms_gh
+    state.update(mode=mode, result=held_by(*held), checks=checks)
+    merge.evaluate_pr("o/r", ROOT, 7, None, post=post)
+    assert comments == []
+
+
+def test_a_terms_warning_that_fails_never_fails_the_evaluation(terms_gh, monkeypatch, capsys):
+    def refuse(*a, **k):
+        raise merge.github.GitHubError("403")
+
+    monkeypatch.setattr(merge.github, "api", refuse)
+    assert not merge.evaluate_pr("o/r", ROOT, 7, None, post=True).eligible
+    assert "couldn't post the contribution terms warning" in capsys.readouterr().err

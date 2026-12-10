@@ -20,9 +20,13 @@ name: Auto-merge
 #   - deletions, renames, removed values, changed ids, uuids or slicer_ids, and any
 #     moved_from (even in a new file) never auto-merge, nor does sustainability data;
 #   - no proven contradiction, no check finding or flip-flop, every
-#     required check green, brand not claimed (ofd/brand_claims.json), no sustainability
+#     check green or grey (skipped/neutral; cancelled, failed or running holds it),
+#     brand not claimed (ofd/brand_claims.json), no sustainability
 #     data, no changes requested;
-#   - the author accepted the contribution terms (CONTRIBUTING.md);
+#   - the author accepted the contribution terms (CONTRIBUTING.md), read from the
+#     description (E23), not from the `Contribution terms` check, which lags behind
+#     description edits. When they are all that is missing, the PR gets one comment
+#     asking for them (mode `on` only);
 #   - it stayed eligible at the same commit for an hour. A `hold` label, a push, or
 #     marking the PR as a draft stops the clock.
 #

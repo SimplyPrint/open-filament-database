@@ -3,7 +3,8 @@ name: Contribution terms
 # Every pull request must show that its author accepted the contribution terms
 # (CONTRIBUTING.md): the ticked checkbox from the pull request template, or the line the
 # web editor adds after the user ticked its box. Bots are exempt. Auto-merge checks the
-# same thing (E23 in ofd/automerge/eligibility.py).
+# same thing by reading the description itself (E23 in ofd/automerge/eligibility.py)
+# and ignores this check's state, which lags behind a description edit.
 #
 # Runs as pull_request_target, like brand_signoff.yaml: the workflow file and the script
 # both come from the base branch, so a PR can't edit the check to pass, and first-time
