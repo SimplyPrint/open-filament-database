@@ -8,6 +8,7 @@
 	import { LABEL_CLASSES, REQUIRED_INDICATOR } from '$lib/styles/formStyles';
 	import { removeIdFromSchema } from '$lib/utils/schemaUtils';
 	import { initializeFormData, buildSubmitData } from './schemaFormUtils';
+	import { stripTrackersDeep } from '$lib/utils/urlSanitizer';
 	import type { SchemaFormConfig } from './schemaFormTypes';
 	import { LOGO_REQUIRED_ERROR, LOGO_UPDATE_SUCCESS } from '$lib/config/messages';
 	import { FixHint } from '$lib/components/ui';
@@ -112,8 +113,13 @@
 
 		logoError = null;
 		const submitData = buildSubmitData(preparedSchema, data, config.hiddenFields, undefined, config.transforms);
-		const others = (data.additional_websites ?? []).filter((url: string) => url && url !== submitData.website);
-		if (others.length) submitData.website = [submitData.website, ...others];
+		// Main site first; website is optional, so an empty main site promotes the next one.
+		const sites = stripTrackersDeep({ website: [submitData.website, ...(data.additional_websites ?? [])] }).website.filter(
+			(url: unknown, i: number, all: unknown[]) => typeof url === 'string' && url !== '' && all.indexOf(url) === i
+		);
+		if (sites.length > 1) submitData.website = sites;
+		else if (sites.length === 1) submitData.website = sites[0];
+		else delete submitData.website;
 		// Preserve the canonical UUID on edit; left empty on create for CI to assign.
 		if (brand?.uuid) submitData.uuid = brand.uuid;
 		// Preserve former UUIDs so old references still resolve after a move/merge.

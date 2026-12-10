@@ -9,7 +9,7 @@
 	} from '$lib/components/form-fields';
 	import { ownTraits, type TraitMap } from '$lib/utils/traits';
 	import {
-		SLICER_KEYS,
+		slicerKeysFor,
 		initializeSlicerForm,
 		buildSlicerSettings,
 		initializeSlicerEnabled,
@@ -353,10 +353,10 @@
 	);
 
 	// Slicer settings forms
-	let slicerForms = $state<Record<SlicerKey, any>>(initializeSlicerForms());
+	let slicerForms = $state<Record<SlicerKey, any>>(initializeSlicerForms(slicerEnabled));
 	{
 		const initialSlicerSettings = initialDraft?.slicerData ?? filament?.slicer_settings;
-		for (const key of SLICER_KEYS) {
+		for (const key of slicerKeysFor(Object.keys(slicerEnabled))) {
 			if (slicerEnabled[key]) {
 				slicerForms[key] = initializeSlicerForm(key, initialSlicerSettings?.[key] ?? {});
 			}
@@ -390,9 +390,9 @@
 			mechanical = editableCopy(filament?.mechanical, []);
 			traits = { ...ownTraits(filament) };
 			slicerEnabled = initializeSlicerEnabled(filament?.slicer_settings);
-			slicerForms = initializeSlicerForms();
+			slicerForms = initializeSlicerForms(slicerEnabled);
 			// Pre-create forms for already-enabled slicers
-			for (const key of SLICER_KEYS) {
+			for (const key of slicerKeysFor(Object.keys(slicerEnabled))) {
 				if (slicerEnabled[key]) {
 					const initialValue = filament?.slicer_settings?.[key] || {};
 					slicerForms[key] = initializeSlicerForm(key, initialValue);

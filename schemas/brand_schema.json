@@ -52,11 +52,13 @@
                 "array"
             ],
             "title": "Website",
-            "description": "The manufacturer's official website. If it also publishes on other domains, such as a separate shop or blog, a list with the main site first.",
+            "description": "The manufacturer's official website. If it also publishes on other domains, such as a separate shop or blog, a list with the main site first. Leave it out when the brand has no site of its own, or its site is gone.",
             "x-placeholder": "https://example.com/...",
+            "minLength": 1,
             "maxLength": 1000,
             "items": {
                 "type": "string",
+                "minLength": 1,
                 "maxLength": 1000
             },
             "minItems": 1,
@@ -103,7 +105,6 @@
         "id",
         "name",
         "logo",
-        "website",
         "origin"
     ],
     "additionalProperties": false

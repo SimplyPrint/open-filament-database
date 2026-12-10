@@ -6,7 +6,7 @@ export interface Store {
 	moved_from?: string[];
 	slug?: string;
 	name: string;
-	storefront_url: string;
+	storefront_url?: string;
 	logo: string;
 	ships_from: string[] | string;
 	ships_to: string[] | string;
@@ -20,8 +20,8 @@ export interface Brand {
 	moved_from?: string[];
 	slug?: string;
 	name: string;
-	/** One URL, or a list with the main site first. */
-	website: string | string[];
+	/** One URL, or a list with the main site first. Absent when the brand has no site. */
+	website?: string | string[];
 	/** The full list, in the built dataset, when a brand has more than one site. */
 	websites?: string[];
 	logo: string;
