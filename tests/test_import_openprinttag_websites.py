@@ -27,12 +27,13 @@ def _import(script: ImportOpenPrintTagScript, slug: str) -> dict:
 
 
 def test_new_brand_gets_a_discovered_website(tmp_path):
-    brand = _import(_script(tmp_path, "acme.com"), "acme")
+    # _discover_domain returns a full URL already; store it as is, never re-prefixed.
+    brand = _import(_script(tmp_path, "https://acme.com"), "acme")
     assert brand["website"] == "https://acme.com"
 
 
 def test_existing_brand_without_website_is_not_rediscovered(tmp_path):
-    script = _script(tmp_path, "hijacked.com")
+    script = _script(tmp_path, "https://hijacked.com")
     brand_dir = script.data_dir / "acme"
     brand_dir.mkdir()
     (brand_dir / "brand.json").write_text(
@@ -49,7 +50,7 @@ def test_no_empty_website_is_written(tmp_path):
 
 
 def test_unreadable_brand_json_is_skipped_not_overwritten(tmp_path):
-    script = _script(tmp_path, "hijacked.com")
+    script = _script(tmp_path, "https://hijacked.com")
     brand_json = script.data_dir / "acme" / "brand.json"
     brand_json.parent.mkdir()
     brand_json.write_text('{"id": "acme",}', encoding="utf-8")
@@ -59,7 +60,7 @@ def test_unreadable_brand_json_is_skipped_not_overwritten(tmp_path):
 
 
 def test_output_dir_import_does_not_rediscover_a_known_brand(tmp_path):
-    script = _script(tmp_path, "hijacked.com")
+    script = _script(tmp_path, "https://hijacked.com")
     (script.data_dir / "acme").mkdir()
     (script.data_dir / "acme" / "brand.json").write_text(
         json.dumps({"id": "acme", "name": "Acme", "logo": "logo.png", "origin": "US"}),

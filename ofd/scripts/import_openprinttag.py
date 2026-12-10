@@ -872,7 +872,7 @@ class ImportOpenPrintTagScript(BaseScript):
             domain = self._discover_domain(merged_brand["name"])
             if domain:
                 if need_website:
-                    merged_brand["website"] = f"https://{domain}"
+                    merged_brand["website"] = domain
                 if need_logo and not dry_run:
                     logo_ext = self._download_logo(domain, brand_dir)
                     if logo_ext:
