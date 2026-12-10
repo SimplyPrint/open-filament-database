@@ -7,6 +7,9 @@ on:
 
 jobs:
   check-changes:
+    # Scheduled runs are opt-in per repo (repo variable OFD_SCHEDULED_JOBS=on), so forks skip them.
+    # `build` needs this job, so it skips too.
+    if: github.event_name != 'schedule' || vars.OFD_SCHEDULED_JOBS == 'on'
     runs-on: ubuntu-24.04
     outputs:
       has_changes: ${{ steps.check.outputs.has_changes }}

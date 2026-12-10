@@ -297,6 +297,22 @@ The repository runs these workflows:
 6. **Ruff** (`ruff.yml`):
    - Lints and format-checks the Python code with `ruff`
 
+### Scheduled workflows are opt-in
+
+A `schedule:` trigger only does work in a repository whose repo variable
+`OFD_SCHEDULED_JOBS` is `on`. Repo variables are not copied to forks, so a fork's
+crons (Build Dataset, Profile Updates, the Brand sign-off and auto-merge sweeps) all
+skip unless its owner sets the variable. Manual dispatch, push and PR triggers are
+never gated. Every job in a workflow with a `schedule:` trigger carries:
+
+```yaml
+if: github.event_name != 'schedule' || vars.OFD_SCHEDULED_JOBS == 'on'
+```
+
+(ANDed into any condition it already has), or `needs` a job that does.
+`tests/test_scheduled_workflows.py` fails otherwise. **When you add a scheduled
+workflow, or a job to one, add that gate.**
+
 ## Common Development Workflows
 
 ### Adding New Brand Data
