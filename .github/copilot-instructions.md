@@ -66,6 +66,11 @@ WebUI architecture rules are in `webui/AGENTS.md`.
 
 - **`style_data.yaml`** commits styled data back to `main`. It is serialised and skips
   runs on a stale tip; keep styling whole-tree and idempotent.
+- **Scheduled workflows are opt-in.** Every job in a workflow with a `schedule:` trigger
+  (or the job its `needs` chain starts from) carries
+  `if: github.event_name != 'schedule' || vars.OFD_SCHEDULED_JOBS == 'on'`, ANDed into
+  any existing `if:`, so forks' crons skip. `tests/test_scheduled_workflows.py` enforces
+  it: **add the gate to any new scheduled workflow or job.**
 - **`update_profiles.yaml`** (daily) refreshes slicer-profile mappings with the external
   [`slicer-profiles-db`](https://github.com/SimplyPrint/slicer-profiles-db) tool
   (`slicer-profiles-db ofd-map`). There is no in-repo `load_profiles` script.

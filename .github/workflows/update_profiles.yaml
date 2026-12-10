@@ -7,8 +7,8 @@ on:
 
 jobs:
     update_slicer_profiles:
-        # Accept the old name too, so the job keeps running if this lands before the org transfer.
-        if: contains(fromJSON('["SimplyPrint/open-filament-database", "OpenFilamentCollective/open-filament-database"]'), github.repository)
+        # Scheduled runs are opt-in per repo (repo variable OFD_SCHEDULED_JOBS=on), so forks skip them.
+        if: github.event_name != 'schedule' || vars.OFD_SCHEDULED_JOBS == 'on'
         runs-on: ubuntu-24.04
         permissions:
             contents: write
