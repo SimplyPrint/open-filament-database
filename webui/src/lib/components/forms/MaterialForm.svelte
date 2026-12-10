@@ -3,7 +3,7 @@
 	import { SchemaForm, SlicerConfigPanel } from '$lib/components/forms';
 	import { FormSection } from '$lib/components/form-fields';
 	import {
-		SLICER_KEYS,
+		slicerKeysFor,
 		initializeSlicerForm,
 		buildSlicerSettings,
 		initializeSlicerEnabled,
@@ -70,8 +70,8 @@
 	);
 
 	// Slicer settings forms — pre-create forms for already-enabled slicers
-	let slicerForms = $state<Record<SlicerKey, any>>(initializeSlicerForms());
-	for (const key of SLICER_KEYS) {
+	let slicerForms = $state<Record<SlicerKey, any>>(initializeSlicerForms(slicerEnabled));
+	for (const key of slicerKeysFor(Object.keys(slicerEnabled))) {
 		if (slicerEnabled[key]) {
 			slicerForms[key] = initializeSlicerForm(key, initialSlicerSettings?.[key] ?? {});
 		}
@@ -86,9 +86,9 @@
 			lastEntity = entity;
 			formData = initializeFormData(preparedSchema, entity, mergedConfig.hiddenFields);
 			slicerEnabled = initializeSlicerEnabled(entity?.default_slicer_settings);
-			slicerForms = initializeSlicerForms();
+			slicerForms = initializeSlicerForms(slicerEnabled);
 			// Pre-create forms for already-enabled slicers
-			for (const key of SLICER_KEYS) {
+			for (const key of slicerKeysFor(Object.keys(slicerEnabled))) {
 				if (slicerEnabled[key]) {
 					const initialValue = entity?.default_slicer_settings?.[key] || {};
 					slicerForms[key] = initializeSlicerForm(key, initialValue);

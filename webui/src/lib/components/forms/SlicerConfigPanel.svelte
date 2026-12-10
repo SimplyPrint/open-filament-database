@@ -2,9 +2,9 @@
 	import { BasicForm } from '@sjsf/form';
 	import { ToggleField } from '$lib/components/form-fields';
 	import {
-		SLICER_KEYS,
-		SLICER_LABELS,
 		SLICER_DESCRIPTIONS,
+		slicerKeysFor,
+		slicerLabel,
 		type SlicerKey
 	} from '$lib/config/slicerConfig';
 	import { CARD_CLASSES, CARD_HEADER_CLASSES, DOT_INDICATOR } from '$lib/styles/formStyles';
@@ -34,7 +34,9 @@
 		emptyMessage = 'Enable a slicer toggle on the left to configure its settings here.'
 	}: Props = $props();
 
-	let hasAnyEnabled = $derived(SLICER_KEYS.some((key) => slicerEnabled[key]));
+	// This form's slicers: the schema's, plus any key only this entity's data has.
+	let slicerKeys = $derived(slicerKeysFor(Object.keys(slicerEnabled)));
+	let hasAnyEnabled = $derived(slicerKeys.some((key) => slicerEnabled[key]));
 </script>
 
 {#snippet defaultEmptyIcon()}
@@ -63,10 +65,10 @@
 <!-- Toggles section -->
 {#if !panelOnly}
 	<div class="flex flex-wrap gap-3">
-		{#each SLICER_KEYS as key}
+		{#each slicerKeys as key}
 			<ToggleField
 				checked={slicerEnabled[key]}
-				label={SLICER_LABELS[key]}
+				label={slicerLabel(key)}
 				tooltip={SLICER_DESCRIPTIONS[key]}
 				onchange={() => onToggle(key)}
 			/>
@@ -83,12 +85,12 @@
 	<h3 class="text-sm font-medium text-foreground mb-3 shrink-0">Slicer Configuration</h3>
 	<div class="flex-1 overflow-y-auto space-y-4 pr-1 min-h-0">
 		{#if hasAnyEnabled}
-			{#each SLICER_KEYS as key}
+			{#each slicerKeys as key}
 				{#if slicerEnabled[key]}
 					<div class={CARD_CLASSES}>
 						<h4 class={CARD_HEADER_CLASSES}>
 							<span class={DOT_INDICATOR}></span>
-							<span class="truncate">{SLICER_LABELS[key]}</span>
+							<span class="truncate">{slicerLabel(key)}</span>
 						</h4>
 						{#if slicerForms[key]}
 							<div class="text-sm">

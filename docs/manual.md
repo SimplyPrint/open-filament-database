@@ -119,7 +119,7 @@ A filament represents a **product line** (e.g. "Silk PLA", "Glow PLA"), **not a 
    - Hardware: `min_nozzle_diameter`
    - Documents: `data_sheet_url`, `safety_sheet_url`
    - Lifecycle: `discontinued` (boolean)
-   - Slicer integration: `slicer_ids` (PrusaSlicer / BambuStudio / OrcaSlicer / Cura native IDs) and `slicer_settings` (per-slicer profile names, IDs, and temperature overrides)
+   - Slicer integration: `slicer_settings` (per-slicer profile names, IDs, and temperature overrides, plus cross-slicer temperatures under `generic`). Keys are slicer names such as `orcaslicer` or `prusaslicer`; the accepted list is `definitions.slicer_key` in [`schemas/filament_schema.json`](../schemas/filament_schema.json), synced daily from [slicer-profiles-db](https://github.com/SimplyPrint/slicer-profiles-db). `slicer_ids` (slicer-native IDs keyed the same way) is legacy; use `slicer_settings.<slicer>.id` instead.
    - Sustainability: `sustainability` — sourced recycled / bio-based content, carbon footprints and relative claims. See [🌱 Sustainability data](#-sustainability-data); every figure needs a source.
    - Mechanical data: `mechanical` — sourced tensile, flexural, impact and heat deflection values from the data sheet, per print direction. See [🔩 Mechanical data](#-mechanical-data); every value needs a source.
 

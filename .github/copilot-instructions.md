@@ -262,7 +262,27 @@ Slicer-profile mappings are refreshed automatically by the `update_profiles.yaml
 workflow, which clones the external
 [`SimplyPrint/slicer-profiles-db`](https://github.com/SimplyPrint/slicer-profiles-db)
 tool and runs `slicer-profiles-db ofd-map --ofd-path data --store
-slicer-profiles-db/profiles`. There is no in-repo `load_profiles` script.
+slicer-profiles-db/profiles`. There is no in-repo `load_profiles` script. The result
+goes to a pull request from `bot/slicer-mappings`, opened as the repo bot, not straight
+to main. When the mapping differs from the open PR's, the run rebuilds that branch from
+main and force-pushes, so hand edits to it are lost. When it is the same, the run pushes
+nothing and only refreshes the description, so approvals survive. A run with nothing
+left to change closes the PR. If the PR cannot be opened or updated, the run commits to
+main directly as it used to (`[skip ci]`, plain push, refused if main moved). If the repo variable
+`OFD_MAINTAINER` holds GitHub logins or `org/team` names, the PR body mentions them.
+
+The slicers that `slicer_settings` / `default_slicer_settings` / `slicer_ids` accept are
+the `definitions.slicer_key.enum` in `filament_schema.json`, `material_schema.json` and
+`material_aio_schema.json`, plus `generic`. **Do not edit the enum by hand.** Before
+`ofd-map`, the same workflow runs `ofd script sync_slicer_keys --engines
+slicer-profiles-db/engines.lock.json`. That appends any slicer slicer-profiles-db has
+added, never removes one, and lands in the same commit as the data that first uses it.
+Display names for the web editor live next to the enum in `slicer_key.x-labels` and are
+hand-written; a slicer without one shows its key. `ofd script sync_slicer_keys --check`
+(run by `tests/test_slicer_keys.py`) fails if the three schemas disagree.
+The web editor's slicer forms hide each entry's `id` and `generic_id` on purpose, because the
+mapping run owns them. The forms keep them unchanged on save (see `createSlicerSettingsSchema`
+in `webui/src/lib/config/slicerConfig.ts`).
 
 ## GitHub Actions & CI/CD
 
@@ -293,6 +313,10 @@ The repository runs these workflows:
 5. **Profile Updates** (`update_profiles.yaml`):
    - Scheduled daily at midnight UTC
    - Pulls in slicer-profile mappings from `slicer-profiles-db`
+   - Adds new slicers from its `engines.lock.json` to the schemas' `slicer_key` enum
+     first (`ofd script sync_slicer_keys`), then opens or refreshes one PR with `data/`
+     and `schemas/` from `bot/slicer-mappings`; mentions `OFD_MAINTAINER` if set; falls
+     back to committing to main if the PR cannot be opened
 
 6. **Ruff** (`ruff.yml`):
    - Lints and format-checks the Python code with `ruff`

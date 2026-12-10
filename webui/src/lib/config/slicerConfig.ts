@@ -1,7 +1,12 @@
 /**
  * Shared slicer configuration derived from the filament JSON schema via API.
- * Slicer keys, labels, and descriptions are extracted from
- * definitions.slicer_settings.properties (x-label, x-description fields).
+ *
+ * Slicer keys come from definitions.slicer_key.enum, which
+ * `ofd script sync_slicer_keys` keeps in step with SimplyPrint/slicer-profiles-db.
+ * Labels and descriptions come from definitions.slicer_key['x-labels'] and fall
+ * back to the key. "generic" (cross-slicer options) is the one key defined in
+ * definitions.slicer_settings.properties. Schemas from before slicer_key listed
+ * every slicer there with x-label / x-description; that shape is still read.
  */
 
 import { createForm, getValueSnapshot } from '@sjsf/form';
@@ -27,19 +32,50 @@ export function buildSlicerConfig(schema: any): {
 	labels: Record<string, string>;
 	descriptions: Record<string, string>;
 } {
-	const slicerProps = schema?.definitions?.slicer_settings?.properties || {};
+	const definitions = schema?.definitions ?? {};
+	const slicerKey = definitions.slicer_key ?? {};
+	const enumKeys: string[] = Array.isArray(slicerKey.enum) ? slicerKey.enum : [];
+	const metadata: Record<string, any> = slicerKey['x-labels'] ?? {};
+	const slicerProps: Record<string, any> = definitions.slicer_settings?.properties ?? {};
+
 	const keys: string[] = [];
 	const labels: Record<string, string> = {};
 	const descriptions: Record<string, string> = {};
 
-	for (const [key, value] of Object.entries(slicerProps)) {
-		const prop = value as any;
+	// Enum slicers first, then whatever slicer_settings.properties defines
+	// ("generic" today; every slicer in the older schema shape).
+	for (const key of [...enumKeys, ...Object.keys(slicerProps)]) {
+		if (keys.includes(key)) continue;
+		const prop = slicerProps[key] ?? {};
+		const meta = metadata[key] ?? {};
 		keys.push(key);
-		labels[key] = prop['x-label'] || key;
-		descriptions[key] = prop['x-description'] || prop.description || '';
+		labels[key] = meta.label || prop['x-label'] || key;
+		descriptions[key] = meta.description || prop['x-description'] || prop.description || '';
 	}
 
 	return { keys, labels, descriptions };
+}
+
+/**
+ * The slicer keys one form works with: the schema's slicers, plus any other key in
+ * `extra` (the entity's own slicer settings), with "generic" last where the schema
+ * puts it. A key in data the loaded schema does not list (data newer than the
+ * schema the editor fetched) gets a toggle and is saved back instead of silently
+ * dropped. It is per form: nothing is added to the shared list, so another entity's
+ * form does not offer that key.
+ */
+export function slicerKeysFor(extra: Iterable<string> = []): string[] {
+	const keys = _slicerKeys.filter((key) => key !== 'generic');
+	for (const key of extra) {
+		if (key !== 'generic' && !keys.includes(key)) keys.push(key);
+	}
+	if (_slicerKeys.includes('generic') || [...extra].includes('generic')) keys.push('generic');
+	return keys;
+}
+
+/** Display label for a slicer key; a key the schema does not label shows as itself. */
+export function slicerLabel(key: string): string {
+	return _slicerLabels[key] || key;
 }
 
 /**
@@ -132,6 +168,12 @@ export const SLICER_DESCRIPTIONS: Record<string, string> = new Proxy({} as Recor
 /**
  * Create schema for slicer settings
  * @param isGeneric - If true, creates a simpler schema without profile_name
+ *
+ * `id` and `generic_id` are left out on purpose. slicer-profiles-db's daily mapping
+ * run (.github/workflows/update_profiles.yaml) writes them, and editors should not
+ * change them by hand. They are not lost on save: the form keeps every field of the
+ * entry it was given, shown or not, so they round-trip untouched (see the
+ * "round-trips every field" test in __tests__/slicerConfig.test.ts).
  */
 export function createSlicerSettingsSchema(isGeneric: boolean) {
 	const baseProperties: Record<string, any> = {
@@ -206,7 +248,7 @@ export function buildSlicerSettings(
 ): Record<string, any> {
 	const settings: Record<string, any> = {};
 
-	for (const key of _slicerKeys) {
+	for (const key of slicerKeysFor(Object.keys(slicerEnabled))) {
 		if (!slicerEnabled[key] || !slicerForms[key]) continue;
 
 		const data = getSlicerData(slicerForms[key]);
@@ -224,9 +266,11 @@ export function buildSlicerSettings(
 /**
  * Initialize slicer enabled state from existing data
  */
-export function initializeSlicerEnabled(existingSettings?: Record<string, any>): Record<SlicerKey, boolean> {
+export function initializeSlicerEnabled(
+	existingSettings?: Record<string, any>
+): Record<SlicerKey, boolean> {
 	const enabled: Record<string, boolean> = {};
-	for (const key of _slicerKeys) {
+	for (const key of slicerKeysFor(Object.keys(existingSettings ?? {}))) {
 		enabled[key] = !!existingSettings?.[key];
 	}
 	return enabled;
@@ -235,9 +279,11 @@ export function initializeSlicerEnabled(existingSettings?: Record<string, any>):
 /**
  * Initialize empty slicer forms record
  */
-export function initializeSlicerForms(): Record<SlicerKey, any> {
+export function initializeSlicerForms(
+	slicerEnabled: Record<SlicerKey, boolean> = {}
+): Record<SlicerKey, any> {
 	const forms: Record<string, any> = {};
-	for (const key of _slicerKeys) {
+	for (const key of slicerKeysFor(Object.keys(slicerEnabled))) {
 		forms[key] = null;
 	}
 	return forms;
