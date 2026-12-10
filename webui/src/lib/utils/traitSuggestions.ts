@@ -6,9 +6,9 @@
  * by `ofd script apply_fiber_traits` (see `ofd/scripts/apply_fiber_traits.py`), so
  * the detection logic exists once rather than in three hand-synced copies.
  *
- * It is its own file rather than an extension of the variant schema because a rule
- * maps a name to trait keys and says nothing about which entity carries them — it
- * stays correct if traits move up to the filament.
+ * It is its own file rather than an extension of the traits schema because a rule
+ * maps a name to trait keys and says nothing about which entity carries them
+ * (filament or variant).
  *
  * Each rule names the traits a matching name implies, e.g.
  *

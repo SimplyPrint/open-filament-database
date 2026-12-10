@@ -9,7 +9,7 @@ import { buildTraitRules, detectSuggestedTraits } from '../traitSuggestions';
 // also parse in Python — do what the notes on them claim.
 const schemasDir = join(process.cwd(), '..', 'schemas');
 const traitRulesDoc = JSON.parse(readFileSync(join(schemasDir, 'trait_rules.json'), 'utf-8'));
-const variantSchema = JSON.parse(readFileSync(join(schemasDir, 'variant_schema.json'), 'utf-8'));
+const traitsSchema = JSON.parse(readFileSync(join(schemasDir, 'traits_schema.json'), 'utf-8'));
 const rules = buildTraitRules(traitRulesDoc);
 const detect = (...parts: Array<string | null | undefined>) =>
 	detectSuggestedTraits(rules, ...parts);
@@ -28,7 +28,7 @@ describe('buildTraitRules', () => {
 	// The table is deliberately decoupled from the schema that defines traits, so this
 	// cross-check is what keeps a typo'd key from silently suggesting nothing.
 	it('every suggested trait key exists in the schema that defines traits', () => {
-		const known = new Set(Object.keys(variantSchema.properties.traits.properties));
+		const known = new Set(Object.keys(traitsSchema.properties));
 		for (const rule of rules) {
 			for (const key of rule.traits) expect(known).toContain(key);
 		}
