@@ -163,7 +163,7 @@ A JSON **array** of one or more size objects. At minimum:
 
 **Required per entry:**
 - `filament_weight` — number, grams (default 1000)
-- `diameter` — number, mm (typically `1.75` or `2.85`)
+- `diameter` — number, mm, above 0 (typically `1.75` or `2.85`)
 
 **Optional per entry:**
 - Spool geometry: `empty_spool_weight`, `spool_core_diameter`, `container_width`, `container_outer_diameter`, `container_hole_diameter`
@@ -174,7 +174,7 @@ A JSON **array** of one or more size objects. At minimum:
 - `discontinued` — boolean
 - `purchase_links` — array of purchase entries:
   - `store_id` — required; must match a folder under `/stores`
-  - `url` — required; product page URL
+  - `url` — required; the full product page URL, starting with `http://` or `https://`
   - `ships_from` / `ships_to` — optional per-link override (string or array of country codes)
 
 > **Note:** there is no `is_affiliate` field on purchase links. Affiliate handling is implicit in the store entry and the URL itself.
