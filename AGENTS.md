@@ -5,6 +5,18 @@ full guide to the repository (layout, commands, validation, CI, and the "Reviewe
 Myths") is [`.github/copilot-instructions.md`](.github/copilot-instructions.md): read it
 before changing anything.
 
+## Scheduled workflows
+
+A workflow with a `schedule:` trigger must gate every job (or every job a `needs` chain
+starts from) so its crons only run where the repo opts in, never in forks:
+
+```yaml
+if: github.event_name != 'schedule' || vars.OFD_SCHEDULED_JOBS == 'on'
+```
+
+AND it into any `if:` the job already has. `tests/test_scheduled_workflows.py`
+enforces this; see "Scheduled workflows are opt-in" in the guide.
+
 ## Pull request descriptions
 
 Every pull request must show that its author accepted the

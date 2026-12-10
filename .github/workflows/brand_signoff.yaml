@@ -50,6 +50,9 @@ concurrency:
 
 jobs:
   brand_signoff:
+    # Scheduled runs are opt-in per repo (repo variable OFD_SCHEDULED_JOBS=on), so forks skip them.
+    # Only the hourly sweep is affected: PR, relay and dispatch runs always evaluate.
+    if: github.event_name != 'schedule' || vars.OFD_SCHEDULED_JOBS == 'on'
     runs-on: ubuntu-24.04
     # Not "Brand sign-off": that is the required commit status, and this job's own check
     # run passes even while the status it posts is pending.

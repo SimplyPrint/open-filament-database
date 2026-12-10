@@ -91,11 +91,13 @@ jobs:
     # Without the repo bot's credentials there is nothing to post with: skip, not fail.
     # The bot's own `auto-merge` label is not a reason to re-evaluate. Filtered here as
     # well as in the first step: a job that starts would join the concurrency group
-    # below and cancel the evaluation that just set the label.
+    # below and cancel the evaluation that just set the label. The OFD_SCHEDULED_JOBS
+    # term is a no-op here (this job never runs on schedule); it keeps the rule uniform.
     if: >-
       (vars.OFD_AUTOMERGE == 'shadow' || vars.OFD_AUTOMERGE == 'on') &&
       vars.OFD_REPO_BOT_APP_ID != '' &&
-      github.event.label.name != 'auto-merge'
+      github.event.label.name != 'auto-merge' &&
+      (github.event_name != 'schedule' || vars.OFD_SCHEDULED_JOBS == 'on')
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions:
@@ -179,9 +181,11 @@ jobs:
 
   sweep:
     name: Merge sweep
+    # Scheduled runs are opt-in per repo (repo variable OFD_SCHEDULED_JOBS=on), so forks skip them.
     if: >-
       (vars.OFD_AUTOMERGE == 'shadow' || vars.OFD_AUTOMERGE == 'on') &&
       vars.OFD_REPO_BOT_APP_ID != '' &&
+      (github.event_name != 'schedule' || vars.OFD_SCHEDULED_JOBS == 'on') &&
       (github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.pr == ''))
     runs-on: ubuntu-24.04
     timeout-minutes: 45
