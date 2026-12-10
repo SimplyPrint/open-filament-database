@@ -333,7 +333,9 @@ def automerge_line(result: dict) -> list[str]:
     """One line: whether auto-merge can take this PR, from ``review_items`` (#835).
 
     ``result["automerge"]`` leaves out what only the Auto-merge check can judge (the
-    other checks, mergeability, the hour), so this never promises more than it does.
+    other checks, mergeability, the hour) and the contribution terms, which are ticked by
+    editing the description and so would go stale here; the Auto-merge check judges
+    them and asks for them once in a comment.
     """
     status = result.get("automerge")
     if not status or not result.get("has_data"):

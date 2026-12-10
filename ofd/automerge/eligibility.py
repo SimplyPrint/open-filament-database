@@ -69,10 +69,21 @@ SELF_CONTEXT = "Auto-merge"
 # evaluation runs inside "Evaluate", whose check run on the PR head is still pending
 # while it judges E16, so counting it made every such evaluation hold the PR.
 IGNORED_CONTEXTS = ("relay", "Evaluate", "Merge sweep")
+# The "Contribution terms" check only re-reads the PR description, which E23 reads
+# itself. Ticking the box is an edit, and the evaluation that edit starts runs while
+# the check is still re-running (or still shows its old failure), so counting the
+# check would hold a PR whose terms are accepted. E23 alone decides.
+TERMS_CONTEXT = "Contribution terms"
+# Green or grey: what a check may conclude without holding a PR. Cancelled, pending
+# and failed checks hold it.
+PASSING = ("success", "neutral", "skipped")
 # Judged only by the Auto-merge check: the other checks are still running when the
 # review comment is posted, GitHub computes mergeability lazily, and E19/E20 are
-# merge-time only. The comment's auto-merge line shows every other condition.
-LATER = ("E16", "E18", "E19", "E20")
+# merge-time only. E23 (contribution terms) is ticked by editing the description,
+# which re-runs the Auto-merge and Contribution terms checks but not the AI review,
+# so the comment would keep showing it as missing. The comment's auto-merge line
+# shows every other condition.
+LATER = ("E16", "E18", "E19", "E20", "E23")
 
 
 @dataclass
@@ -189,15 +200,9 @@ def evaluate(s: Snapshot, at_merge: bool = False) -> Eligibility:
         gate_green=s.checks.get("Sustainability sources") == "success",
         has_changes=bool(s.leaves or paths),
     )
-    required = sorted(set(s.ruleset_contexts) | set(REQUIRED_CONTEXTS))
+    required = sorted((set(s.ruleset_contexts) | set(REQUIRED_CONTEXTS)) - {TERMS_CONTEXT})
     not_green = [c for c in required if s.checks.get(c) != "success"]
-    others = [
-        c
-        for c, state in s.checks.items()
-        if c != SELF_CONTEXT
-        and c not in IGNORED_CONTEXTS
-        and state not in ("success", "neutral", "skipped")
-    ]
+    others = [c for c, state in counted_checks(s.checks).items() if state not in PASSING]
     bad = sorted(set(not_green) | set(others))
     check("E16", not bad, "all checks green" if not bad else f"not green: {', '.join(bad[:4])}")
     blockers = _changes_requested(s.reviews)
@@ -248,6 +253,15 @@ def evaluate(s: Snapshot, at_merge: bool = False) -> Eligibility:
 
     items.sort(key=lambda i: int(i.id[1:]))
     return Eligibility(all(i.ok for i in items), head, items)
+
+
+def counted_checks(checks: dict[str, str]) -> dict[str, str]:
+    """The checks E16 judges: all but Auto-merge's own, the ignored ones and the terms."""
+    return {
+        name: state
+        for name, state in checks.items()
+        if name != SELF_CONTEXT and name not in IGNORED_CONTEXTS and name != TERMS_CONTEXT
+    }
 
 
 def review_items(s: Snapshot) -> list[Item]:

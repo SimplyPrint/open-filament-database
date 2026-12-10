@@ -28,10 +28,10 @@ from ofd.automerge.eligibility import (
     AUTOMERGE_LABEL_COLOR,
     AUTOMERGE_LABEL_DESCRIPTION,
     DELAY_MINUTES,
-    IGNORED_CONTEXTS,
-    SELF_CONTEXT,
+    PASSING,
     Eligibility,
     Snapshot,
+    counted_checks,
     evaluate,
 )
 from ofd.automerge.proof import (
@@ -46,6 +46,7 @@ from ofd.automerge.proof import (
     verify_finding,
 )
 from ofd.brand_claims import CLAIMS_FILE, brands_touched, load_claims
+from ofd.contribution_terms import TERMS_PATH
 from ofd.enrich.verify import Fetcher
 from ofd.review import github
 from ofd.review.gitdata import TreeReader, changed_files, raw_diff
@@ -59,6 +60,18 @@ LGTM_MESSAGE = (
     "00:00 Danish time :D"
 )
 REVIEW_ARTIFACT = "ai-review-{pr}"
+# Posted once per PR, when unticked contribution terms (E23) are all that keeps it from
+# auto-merging. Found again by the marker, which stays after the box is ticked.
+TERMS_MARKER = "<!-- ofd-automerge:contribution-terms -->"
+TERMS_WARNING = (
+    f"{TERMS_MARKER}\n"
+    "This pull request could merge on its own, but the contribution terms haven't been "
+    "accepted, so auto-merge skips it. Please add this line to the description and "
+    "tick it:\n\n"
+    "- [x] I agree to the [contribution terms](https://github.com/SimplyPrint/"
+    f"open-filament-database/blob/main/{TERMS_PATH})\n\n"
+    "Auto-merge looks again when you edit the description."
+)
 # GitHub computes ``mergeable`` lazily and starts over after every push to main: the
 # first read after one is null for a few seconds. Ask again before judging E18.
 MERGEABLE_TRIES = 6
@@ -390,6 +403,31 @@ def sync_label(
         log(f"#{number}: couldn't {action} the `{AUTOMERGE_LABEL}` label: {exc}")
 
 
+def terms_last_blocker(result: Eligibility, checks: dict[str, str]) -> bool:
+    """True when only the contribution terms (E23) keep ``result`` from being eligible.
+
+    Checks that are merely still running don't count: nothing re-evaluates an idle PR
+    once they finish, so waiting for them would mean never warning.
+    """
+    failed = {i.id for i in result.failures}
+    if checks_only_pending(checks):
+        failed.discard("E16")
+    return failed == {"E23"}
+
+
+def warn_terms_once(repo: str, number: int) -> None:
+    """Ask for the contribution terms in a comment, unless this PR already has one.
+
+    Like the label, a convenience: a failure is logged and never fails the evaluation.
+    """
+    try:
+        if github.find_marker_comment(repo, number, TERMS_MARKER):
+            return
+        github.api(f"repos/{repo}/issues/{number}/comments", "POST", {"body": TERMS_WARNING})
+    except Exception as exc:
+        log(f"#{number}: couldn't post the contribution terms warning: {exc}")
+
+
 # --- entry points -----------------------------------------------------------------
 
 
@@ -414,6 +452,12 @@ def evaluate_pr(
         record.write(repo, result, previous, cfg["mode"])
         labelled = AUTOMERGE_LABEL in {label.get("name") for label in fresh.get("labels", [])}
         sync_label(repo, number, result.eligible, cfg["mode"], labelled)
+        if (
+            cfg["mode"] == "on"
+            and not result.eligible
+            and terms_last_blocker(result, snapshot.checks)
+        ):
+            warn_terms_once(repo, number)
     for item in result.items:
         log(f"#{number}: {'ok ' if item.ok else 'NO '} {item.id} {item.detail}")
     return result
@@ -440,14 +484,8 @@ def _merge_reason(snapshot: Snapshot, repo_dir: Path) -> str:
 
 
 def checks_only_pending(checks: dict[str, str]) -> bool:
-    """True when every check that isn't green is merely still running."""
-    not_green = [
-        state
-        for name, state in checks.items()
-        if name != SELF_CONTEXT
-        and name not in IGNORED_CONTEXTS
-        and state not in ("success", "neutral", "skipped")
-    ]
+    """True when every check that isn't green or grey is merely still running."""
+    not_green = [state for state in counted_checks(checks).values() if state not in PASSING]
     return bool(not_green) and all(state == "pending" for state in not_green)
 
 
