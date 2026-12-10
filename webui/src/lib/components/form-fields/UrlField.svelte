@@ -77,7 +77,9 @@
 	}
 
 	function updateValue() {
-		value = urlBody ? protocol + urlBody : '';
+		// URLs never hold whitespace; a stray space would fail the schema's URL pattern.
+		const body = urlBody.trim();
+		value = body ? protocol + body : '';
 	}
 
 	function handlePaste(e: ClipboardEvent) {
