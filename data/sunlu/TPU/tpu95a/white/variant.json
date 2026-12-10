@@ -2,5 +2,6 @@
   "uuid": "bfccfbcd-1ed1-495d-854d-33030148adf4",
   "id": "white",
   "name": "White",
-  "color_hex": "#000000"
+  "color_hex": "#FFFFFF",
+  "discontinued": false
 }
