@@ -100,6 +100,20 @@ describe('slicer keys found in data', () => {
 	});
 });
 
+describe('slicerKeysFor', () => {
+	it('reads a one-shot iterable once, keeping generic', async () => {
+		const mod = await freshModule();
+		served = { definitions: { slicer_key: { enum: ['orcaslicer'] } } };
+		await mod.loadSlicerConfig();
+		function* keys() {
+			yield 'futureslicer';
+			yield 'generic';
+		}
+		expect(mod.slicerKeysFor(keys())).toEqual(['orcaslicer', 'futureslicer', 'generic']);
+		served = filamentSchema;
+	});
+});
+
 describe('slicer form', () => {
 	it('hides the profile IDs slicer-profiles-db writes, so editors cannot change them', async () => {
 		const { createSlicerSettingsSchema } = await freshModule();

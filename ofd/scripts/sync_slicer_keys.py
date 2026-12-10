@@ -35,6 +35,11 @@ ENGINES_URL = (
     "https://raw.githubusercontent.com/SimplyPrint/slicer-profiles-db/main/engines.lock.json"
 )
 
+# engines.lock.json formats this script has been checked against. A new version may
+# change the shape of `engines`, so it fails the run until someone checks it and adds
+# it here, rather than being read on the assumption that it still means the same.
+SUPPORTED_SCHEMA_VERSIONS = (4,)
+
 # Schemas that define `slicer_key`. Paths are relative to the schemas directory.
 SCHEMA_FILES = ("filament_schema.json", "material_schema.json", "material_aio_schema.json")
 
@@ -51,8 +56,13 @@ def parse_engines(lock: Any) -> list[str]:
     """
     if not isinstance(lock, dict):
         raise EnginesError("engines.lock.json is not a JSON object")
-    if not isinstance(lock.get("schema_version"), int):
-        raise EnginesError("engines.lock.json has no integer schema_version")
+    version = lock.get("schema_version")
+    if type(version) is not int or version not in SUPPORTED_SCHEMA_VERSIONS:
+        raise EnginesError(
+            f"engines.lock.json has schema_version {version!r}; this script supports "
+            f"{list(SUPPORTED_SCHEMA_VERSIONS)}. Check the new format, then add it to "
+            "SUPPORTED_SCHEMA_VERSIONS in ofd/scripts/sync_slicer_keys.py"
+        )
     engines = lock.get("engines")
     if not isinstance(engines, dict) or not engines:
         raise EnginesError("engines.lock.json has no non-empty 'engines' object")
@@ -161,19 +171,39 @@ class SyncSlicerKeysScript(BaseScript):
         except (OSError, json.JSONDecodeError, EnginesError) as e:
             return ScriptResult(success=False, message=f"Could not read {args.engines}: {e}")
 
-        # Merge into every schema's own list, so a schema that drifted is repaired
-        # rather than overwritten with another schema's order.
+        # Labels are hand-written, so when the schemas disagree there is no telling
+        # which one is right: stop before writing anything.
+        labels = [
+            path.name
+            for path in paths[1:]
+            if defs[path].get("x-labels") != defs[first].get("x-labels")
+        ]
+        if labels:
+            return ScriptResult(
+                success=False,
+                message=(
+                    f"slicer_key.x-labels in {', '.join(labels)} differs from {first.name}; "
+                    "make them the same by hand, then run this again"
+                ),
+            )
+
+        # One list for every schema: the first schema's order, then any key only
+        # another schema has (so a drifted schema loses nothing), then new upstream
+        # keys. Writing the same list everywhere is what repairs drift.
+        known = current
+        for path in paths[1:]:
+            known = merge_keys(known, list(defs[path].get("enum", [])))
+        canonical = merge_keys(known, upstream)
+
         changed = []
         for path, (data, keep_unicode) in schemas.items():
-            enum = list(defs[path].get("enum", []))
-            merged = merge_keys(merge_keys(enum, current), upstream)
-            if merged != enum:
-                defs[path]["enum"] = merged
+            if defs[path].get("enum") != canonical:
+                defs[path]["enum"] = canonical
                 _write(path, data, keep_unicode)
                 changed.append(path.name)
 
-        added = [k for k in upstream if k not in current]
-        missing = [k for k in current if k not in upstream]
+        added = [k for k in upstream if k not in known]
+        missing = [k for k in known if k not in upstream]
         message = f"Added slicers: {added}" if added else "No new slicers"
         if changed:
             message += f"; wrote {', '.join(changed)}"

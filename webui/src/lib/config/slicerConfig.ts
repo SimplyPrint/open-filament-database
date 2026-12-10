@@ -65,11 +65,13 @@ export function buildSlicerConfig(schema: any): {
  * form does not offer that key.
  */
 export function slicerKeysFor(extra: Iterable<string> = []): string[] {
+	// Read `extra` once: it may be a one-shot iterable such as a generator.
+	const extraKeys = [...extra];
 	const keys = _slicerKeys.filter((key) => key !== 'generic');
-	for (const key of extra) {
+	for (const key of extraKeys) {
 		if (key !== 'generic' && !keys.includes(key)) keys.push(key);
 	}
-	if (_slicerKeys.includes('generic') || [...extra].includes('generic')) keys.push('generic');
+	if (_slicerKeys.includes('generic') || extraKeys.includes('generic')) keys.push('generic');
 	return keys;
 }
 

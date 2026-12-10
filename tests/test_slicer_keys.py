@@ -137,6 +137,8 @@ def test_parse_engines_returns_sorted_keys():
         {"schema_version": 4},
         {"schema_version": 4, "engines": {}},
         {"schema_version": 4, "engines": ["cura"]},
+        lock("cura", schema_version=5),  # unchecked future format
+        lock("cura", schema_version=True),
         lock("Cura"),
         lock("snap-maker"),
         lock("generic"),
@@ -263,3 +265,36 @@ def test_style_orders_slicer_ids_by_the_enum():
 
     assert list(styled) == ["prusaslicer", "orcaslicer"]
     assert not extra
+
+
+def test_sync_writes_one_list_to_every_schema_when_they_drifted(project, tmp_path):
+    path = project / "schemas" / "material_schema.json"
+    doc = json.loads(path.read_text())
+    doc["definitions"]["slicer_key"]["enum"] = [*reversed(SLICER_KEYS), "onlymaterial"]
+    path.write_text(json.dumps(doc), encoding="utf-8")
+
+    result = run_sync(project, lock(*SLICER_KEYS, "newslicer"), tmp_path)
+    assert result.success, result.message
+    assert result.data["added"] == ["newslicer"]
+
+    expected = [*SLICER_KEYS, "onlymaterial", "newslicer"]
+    for name in SCHEMA_FILES:
+        enum = json.loads((project / "schemas" / name).read_text())["definitions"]["slicer_key"][
+            "enum"
+        ]
+        assert enum == expected, name
+    check = SyncSlicerKeysScript(project).run(argparse.Namespace(check=True, engines=None))
+    assert check.success, check.message
+
+
+def test_sync_refuses_to_guess_between_differing_labels(project, tmp_path):
+    path = project / "schemas" / "material_schema.json"
+    doc = json.loads(path.read_text())
+    doc["definitions"]["slicer_key"]["x-labels"]["cura"]["label"] = "Something else"
+    path.write_text(json.dumps(doc), encoding="utf-8")
+    before = {n: (project / "schemas" / n).read_bytes() for n in SCHEMA_FILES}
+
+    result = run_sync(project, lock(*SLICER_KEYS, "newslicer"), tmp_path)
+    assert not result.success
+    assert "material_schema.json" in result.message
+    assert {n: (project / "schemas" / n).read_bytes() for n in SCHEMA_FILES} == before
