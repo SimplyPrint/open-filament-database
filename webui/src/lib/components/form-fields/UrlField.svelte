@@ -77,8 +77,9 @@
 	}
 
 	function updateValue() {
-		// URLs never hold whitespace; a stray space would fail the schema's URL pattern.
-		const body = urlBody.trim();
+		// URLs never hold raw whitespace (the schema's URL pattern rejects it): trim the
+		// ends and percent-encode any left inside, as a browser would.
+		const body = urlBody.trim().replace(/\s+/g, '%20');
 		value = body ? protocol + body : '';
 	}
 
