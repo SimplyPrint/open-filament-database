@@ -52,9 +52,11 @@
 	import {
 		collectSiblingFibers,
 		checkFiberConflict,
-		fibersFromTraits
+		fibersFromTraits,
+		checkFilamentFiberConflict
 	} from '$lib/utils/fiberConflict';
-	import { trueTraitKeys } from '$lib/utils/traitSuggestions';
+	import { effectiveTraits, overridesAgainst, ownTraits, trueKeys } from '$lib/utils/traits';
+	import { getTraitLabel } from '$lib/config/traitConfig';
 	import { findSharedPurchaseLinks } from '$lib/utils/dataQuality';
 	import { orcaProfileUrl } from '$lib/utils/orcaLinks';
 	import { fetchEntitySchema } from '$lib/services/schemaService';
@@ -138,22 +140,20 @@
 			const fields = [v.name, v.id, v.slug, v.color_hex].filter(Boolean);
 			if (fields.some((f) => String(f).toLowerCase().includes(q))) return true;
 			if (v.discontinued && 'discontinued'.includes(q)) return true;
-			if (v.traits) {
-				const activeTraits = Object.entries(v.traits)
-					.filter(([, val]) => val === true)
-					.map(([key]) => key.replace(/_/g, ' '));
-				if (activeTraits.some((t) => t.includes(q))) return true;
-			}
+			const activeTraits = trueKeys(effectiveTraits(filament, v)).map((key) =>
+				key.replace(/_/g, ' ')
+			);
+			if (activeTraits.some((t) => t.includes(q))) return true;
 			return false;
 		});
 	});
 
 	// Fibers (carbon / glass) established by this filament's existing variants. A new
 	// variant can't take the opposite fiber — a filament never mixes CF and GF.
-	let filamentFibers = $derived(collectSiblingFibers(variants));
-	// Traits each existing colour carries, for the "every other colour has this"
-	// suggestion on a newly created variant.
-	let variantTraits = $derived(variants.map(trueTraitKeys));
+	let filamentFibers = $derived(collectSiblingFibers(variants, null, filament));
+	// Traits each existing colour effectively carries (its own plus the filament's), for
+	// the "every other colour has this" suggestion on a newly created variant.
+	let variantTraits = $derived(variants.map((v) => trueKeys(effectiveTraits(filament, v))));
 
 	const messageHandler = createMessageHandler();
 
@@ -187,7 +187,13 @@
 		(data) => {
 			createError = null;
 			formDrafts.clear(variantCreateDraftKey);
-			prefillVariantData = data as Variant;
+			// A copied colour carries its resolved traits; keep only what differs from
+			// this filament, so it neither loses traits nor repeats inherited ones.
+			const traits = overridesAgainst(ownTraits(data), ownTraits(filament));
+			prefillVariantData = {
+				...data,
+				traits: Object.keys(traits).length > 0 ? traits : undefined
+			} as Variant;
 			entityState.openCreate();
 		},
 		(data) => {
@@ -244,10 +250,16 @@
 		})();
 	});
 
+	/** Shown in the edit modal: the page's own banner sits behind it. */
+	let editFiberError: string | null = $state(null);
+
 	async function handleSubmit(data: any) {
 		if (!filament) return;
-		entityState.saving = true;
 		messageHandler.clear();
+		// Colours inherit filament traits, so a fiber trait here can clash with theirs.
+		editFiberError = checkFilamentFiberConflict(filament.traits, data.traits, variants);
+		if (editFiberError) return;
+		entityState.saving = true;
 		try {
 			const existingId = filament.slug || filament.id;
 			const updatedFilament = {
@@ -307,8 +319,8 @@
 			}
 			// A filament can't mix carbon fiber and glass fiber across its variants.
 			const fiberConflict = checkFiberConflict(
-				fibersFromTraits(data.traits),
-				collectSiblingFibers(variants)
+				fibersFromTraits(effectiveTraits(filament, data)),
+				collectSiblingFibers(variants, null, filament)
 			);
 			if (fiberConflict) {
 				createError = fiberConflict.message;
@@ -402,6 +414,18 @@
 	}
 </script>
 
+{#snippet traitsRender(traits: Record<string, boolean>)}
+	<div class="flex flex-wrap gap-1.5">
+		{#each trueKeys(traits) as key (key)}
+			<span class="px-2 py-1 bg-primary/10 text-primary rounded-full text-sm">
+				{getTraitLabel(key)}
+			</span>
+		{/each}
+	</div>
+	<p class="mt-1.5 text-xs text-muted-foreground">
+		Every colour of this filament has these, unless a colour turns one off.
+	</p>
+{/snippet}
 {#snippet sustainabilityRender(sustainability: Sustainability)}
 	<SustainabilityDisplay {sustainability} />
 {/snippet}
@@ -534,6 +558,13 @@
 							fullWidth: true
 						},
 						{
+							key: 'traits',
+							label: 'Traits',
+							hide: (v) => trueKeys(v).length === 0,
+							customRender: traitsRender,
+							fullWidth: true
+						},
+						{
 							key: 'sustainability',
 							label: 'Sustainability',
 							hide: (v) => !v || Object.keys(v).length === 0,
@@ -653,7 +684,11 @@
 							submittedChangeType={changeProps.submittedChangeType}
 							submittedPrNumber={changeProps.submittedPrNumber}
 							entityType="variant"
-							onCopy={() => variantCopy.request(variant, variantPath)}
+							onCopy={() =>
+								variantCopy.request(
+									{ ...variant, traits: effectiveTraits(filament, variant) },
+									variantPath
+								)}
 							onDuplicate={() => variantDuplicate.request(variant)}
 							onPaste={variantPaste}
 							onDelete={changeProps.localChangeType === 'delete' ||
@@ -671,9 +706,13 @@
 <Modal
 	show={entityState.showEditModal}
 	title="Edit Filament"
-	onClose={entityState.closeEdit}
+	onClose={() => {
+		editFiberError = null;
+		entityState.closeEdit();
+	}}
 	maxWidth="5xl"
 >
+	{#if editFiberError}<MessageBanner type="error" message={editFiberError} />{/if}
 	{#if filament}
 		<div class="h-[70vh]">
 			<FilamentForm
@@ -792,6 +831,7 @@
 		siblingTraits={variantTraits}
 		{sharedLinkOwners}
 		filamentSustainability={filament?.sustainability}
+		filamentTraits={ownTraits(filament)}
 		onSubmit={handleCreateVariant}
 		saving={entityState.creating}
 	/>

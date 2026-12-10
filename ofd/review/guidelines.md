@@ -19,8 +19,8 @@ is the JSON object described at the end.
 ```
 data/<brand>/brand.json
 data/<brand>/<MATERIAL>/material.json                    PLA, PETG, ABS, PA12, TPU ...
-data/<brand>/<MATERIAL>/<filament>/filament.json         a product line: temps, density, datasheets
-data/<brand>/<MATERIAL>/<filament>/<variant>/variant.json   one colour: name, color_hex, traits
+data/<brand>/<MATERIAL>/<filament>/filament.json         a product line: temps, density, datasheets, traits every colour has
+data/<brand>/<MATERIAL>/<filament>/<variant>/variant.json   one colour: name, color_hex, trait overrides
 data/<brand>/<MATERIAL>/<filament>/<variant>/sizes.json     spools: weight, diameter, GTIN, purchase links
 stores/<store>/store.json
 ```
@@ -85,7 +85,9 @@ changed file against it.
    `contains_carbon_fiber` / `contains_glass_fiber` plus `abrasive`; silk, matte, glow,
    marble, wood → the matching trait; dual/tri-colour → `coextruded`; gradient or
    rainbow → `gradual_color_change`; colourless clear → `transparent`, not
-   `translucent`. A new colour usually carries the traits all its siblings have.
+   `translucent`. A new colour usually carries the traits all its siblings have. A
+   colour inherits its filament's `traits`; its own override them, and `false` turns
+   an inherited one off. A trait on the filament is not missing from the colour.
    Propose traits in `enrichments` (`/traits/silk` = `true`) with the quote that
    shows them.
 4. **Purchase links.** Must reach the specific product and colour, not a front page or
@@ -174,7 +176,8 @@ Rules (field meanings such as `boundary` are in the descriptions in
    "eco-friendly", "most sustainable", biodegradability marketing. An offset-adjusted
    figure is not a footprint.
 5. **No estimates in `data/`.** Generic defaults belong in `reference/`.
-6. `recycled_content.pct > 0` needs `traits.recycled: true` on the affected variants.
+6. `recycled_content.pct > 0` needs `traits.recycled: true` on the affected variants
+   or their filament.
 7. Qualifiers match the quote: "up to 89%" is `pct_qualifier: up_to`; "90-100%" is
    `at_least` 90; post-industrial vs post-consumer as the source says (`unknown` when
    sources conflict, both quoted in `notes`). `evidence: iso_14021` only when the source

@@ -2,6 +2,7 @@ import { json } from '@sveltejs/kit';
 import { env } from '$env/dynamic/public';
 import { normalizeSizes } from '$lib/utils/legacySizes';
 import { foldCloudColorHexes } from '$lib/utils/colorHex';
+import { foldCloudTraits } from '$lib/utils/traits';
 
 export const IS_CLOUD = env.PUBLIC_APP_MODE === 'cloud';
 export const IS_LOCAL = env.PUBLIC_APP_MODE !== 'cloud';
@@ -151,7 +152,7 @@ function normalizeEntityId(entity: any): any {
 function normalizeCloudVariant(variant: any, storeMap: Map<string, string>): any {
 	if (!variant || typeof variant !== 'object') return variant;
 
-	const result = foldCloudColorHexes({ ...variant });
+	const result = foldCloudTraits(foldCloudColorHexes({ ...variant }));
 	// Align id with slug so downstream save logic doesn't persist the UUID.
 	if (result.slug) result.id = result.slug;
 
@@ -209,7 +210,9 @@ async function transformCloudResponse(data: any, localPath: string): Promise<any
 	if (variantsMatch && data && typeof data === 'object' && 'variants' in data) {
 		// The list feeds copy/duplicate, so multi-colour variants need their full
 		// `color_hex` here too.
-		return data.variants.map((variant: any) => foldCloudColorHexes(normalizeEntityId(variant)));
+		return data.variants.map((variant: any) =>
+			foldCloudTraits(foldCloudColorHexes(normalizeEntityId(variant)))
+		);
 	}
 
 	// Variant detail: strip cloud-only UUID fields from sizes/purchase_links and

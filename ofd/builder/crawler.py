@@ -8,6 +8,8 @@ computed fields (UUIDs, slugs, foreign keys) overlaid on top.
 import json
 from pathlib import Path
 
+from ofd.traits import effective_traits, own_traits
+
 from .errors import BuildResult
 from .models import Database
 from .utils import (
@@ -302,9 +304,11 @@ class DataCrawler:
             if variant_dir.name.startswith("."):
                 continue
 
-            self._process_variant_directory(variant_dir, filament_id)
+            self._process_variant_directory(variant_dir, filament_id, filament_data)
 
-    def _process_variant_directory(self, variant_dir: Path, filament_id: str):
+    def _process_variant_directory(
+        self, variant_dir: Path, filament_id: str, filament_data: dict | None = None
+    ):
         """Process a variant (color) directory."""
         # Load variant.json
         variant_json = variant_dir / "variant.json"
@@ -353,6 +357,17 @@ class DataCrawler:
             "color_hex": color_hex,
             "discontinued": variant_data.get("discontinued", False),
         }
+        # Exported traits are the colour's effective ones: the filament's, overridden by
+        # the variant's own, so consumers never have to look at the filament for them.
+        # `own_traits` keeps what variant.json itself says (maybe {}), so the web editor can
+        # edit the overrides instead of baking inherited traits in. Only the API's
+        # per-variant files publish it (see entity_to_dict).
+        traits = effective_traits(filament_data, variant_data)
+        if traits:
+            variant["traits"] = traits
+        else:
+            variant.pop("traits", None)
+        variant["own_traits"] = own_traits(variant_data)
         if hex_variants:
             variant["hex_variants"] = hex_variants
         if len(color_hexes) > 1:

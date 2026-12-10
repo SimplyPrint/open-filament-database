@@ -31,7 +31,7 @@ interface ValidationResult {
 // --- Schema cache ---
 
 const SCHEMA_NAMES = ['brand', 'material', 'filament', 'variant', 'store', 'sizes', 'material_types'] as const;
-type SubSchemaName = 'sustainability' | 'mechanical';
+type SubSchemaName = 'sustainability' | 'mechanical' | 'traits';
 type SchemaName = (typeof SCHEMA_NAMES)[number] | SubSchemaName;
 
 import { ENTITY_CONFIGS, SCHEMA_DIR } from './entityConfig';
@@ -151,7 +151,7 @@ function resolveExternalRefs(schema: unknown, refMap: Record<string, object>): u
 }
 
 /**
- * An optional sub-schema (sustainability, mechanical), never fatal: it is not prefetched,
+ * An optional sub-schema (sustainability, mechanical, traits), never fatal: it is not prefetched,
  * so a deployed API that predates it cannot block every submission. Falls back to the
  * checkout's copy, then to `permissive` (CI's ofd-validator still checks the data in full).
  */
@@ -172,15 +172,18 @@ async function compileValidator(entityType: SchemaName) {
 	const ajv = createAjvInstance();
 
 	// Inline external $refs so AJV never needs to resolve relative URIs
-	const [materialTypesSchema, sustainabilitySchema, mechanicalSchema] = await Promise.all([
-		fetchSchema('material_types'),
-		fetchSubSchema('sustainability', { type: 'object' }),
-		fetchSubSchema('mechanical', { type: 'array' })
-	]);
+	const [materialTypesSchema, sustainabilitySchema, mechanicalSchema, traitsSchema] =
+		await Promise.all([
+			fetchSchema('material_types'),
+			fetchSubSchema('sustainability', { type: 'object' }),
+			fetchSubSchema('mechanical', { type: 'array' }),
+			fetchSubSchema('traits', { type: 'object' })
+		]);
 	const refMap: Record<string, object> = {
 		'./material_types_schema.json': materialTypesSchema,
 		'./sustainability_schema.json': sustainabilitySchema,
-		'./mechanical_schema.json': mechanicalSchema
+		'./mechanical_schema.json': mechanicalSchema,
+		'./traits_schema.json': traitsSchema
 	};
 
 	const rawSchema = await fetchSchema(entityType);

@@ -624,8 +624,8 @@ def test_trait_rules_load_and_reference_real_traits():
     rules = load_trait_rules()
     assert rules, "trait_rules.json should load"
 
-    schema = json.loads((Path(SCHEMAS_DIR) / "variant_schema.json").read_text(encoding="utf-8"))
-    known = set(schema["properties"]["traits"]["properties"])
+    schema = json.loads((Path(SCHEMAS_DIR) / "traits_schema.json").read_text(encoding="utf-8"))
+    known = set(schema["properties"])
     for rule in rules:
         for trait in rule.traits:
             assert trait in known, f"rule {rule.id!r} names unknown trait {trait!r}"

@@ -79,6 +79,8 @@ export interface Filament {
 	discontinued?: boolean;
 	slicer_ids?: any;
 	slicer_settings?: any;
+	/** Traits every colour inherits unless it overrides them. */
+	traits?: Traits;
 	sustainability?: Sustainability;
 	mechanical?: MechanicalProperty[];
 	brandId?: string;
@@ -254,7 +256,11 @@ export interface VariantSize {
 
 export type ContainerMaterial = 'plastic' | 'cardboard' | 'mixed' | 'refill';
 
-export interface VariantTraits {
+/**
+ * Trait flags (schemas/traits_schema.json). On a filament they apply to every colour; on
+ * a variant they override the filament's: `true` adds one, `false` turns one off.
+ */
+export interface Traits {
 	translucent?: boolean;
 	transparent?: boolean;
 	matte?: boolean;
@@ -331,6 +337,9 @@ export interface VariantTraits {
 	lithophane?: boolean;
 }
 
+/** @deprecated Traits now live on filaments too; use `Traits`. */
+export type VariantTraits = Traits;
+
 export interface Variant {
 	id: string;
 	/** Canonical UUID (slug-independent); assigned by CI on merge, empty on create. */
@@ -345,7 +354,8 @@ export interface Variant {
 	/** Transmission distance (TD) in mm, for HueForge/lithophanes. */
 	transmission_distance?: number;
 	discontinued: boolean;
-	traits?: VariantTraits;
+	/** Overrides the filament's traits: `true` adds one, `false` turns an inherited one off. */
+	traits?: Traits;
 	/** Per-field override of the filament's sustainability data. */
 	sustainability?: Sustainability;
 	sizes?: VariantSize[];

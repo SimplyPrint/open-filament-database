@@ -29,8 +29,10 @@ def entity_to_dict(entity: Any, exclude_none: bool = True) -> dict | None:
 
     result = {}
     for key, value in entity.items():
-        # Skip internal-only field
-        if key == "directory_name":
+        # Skip internal-only fields. `own_traits` (a variant's traits as written, before
+        # the filament's are merged in) is only for the web editor: the API exporter adds
+        # it back to the per-variant files explicitly.
+        if key in ("directory_name", "own_traits"):
             continue
 
         # Rename logo -> logo_name for brands and stores

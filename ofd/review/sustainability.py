@@ -214,7 +214,8 @@ def find_touches(changes: list[ChangedFile], all_paths: list[str]) -> Touch:
             ):
                 touch.removed.append(Entry(change.path, pointer, section, data, "removed"))
 
-        if kind == "variant":
+        # Filament traits count too: every colour inherits them.
+        if kind in ("variant", "filament"):
             old, new = _traits(change.before), _traits(change.after)
             for trait in sorted(old.keys() | new.keys()):
                 if old.get(trait) != new.get(trait):

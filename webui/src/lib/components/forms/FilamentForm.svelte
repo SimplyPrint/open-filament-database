@@ -1,7 +1,13 @@
 <script lang="ts">
 	import { onMount, untrack } from 'svelte';
 	import { SchemaForm, SlicerConfigPanel } from '$lib/components/forms';
-	import { FormSection, SustainabilityEditor, MechanicalEditor } from '$lib/components/form-fields';
+	import {
+		FormSection,
+		SustainabilityEditor,
+		MechanicalEditor,
+		TraitPicker
+	} from '$lib/components/form-fields';
+	import { ownTraits, type TraitMap } from '$lib/utils/traits';
 	import {
 		slicerKeysFor,
 		initializeSlicerForm,
@@ -74,6 +80,7 @@
 		slicerData: Record<string, any>;
 		sustainability?: Sustainability;
 		mechanical?: Entry[];
+		traits?: TraitMap;
 	};
 
 	// Internal schema state (loaded if not provided externally)
@@ -113,7 +120,8 @@
 			'slicer_settings',
 			'slicer_ids',
 			'sustainability',
-			'mechanical'
+			'mechanical',
+			'traits'
 		],
 		fieldOrder: [
 			'name',
@@ -193,6 +201,9 @@
 	let mechanical = $state<Entry[]>(
 		initialDraft?.mechanical ?? editableCopy(filament?.mechanical, [])
 	);
+
+	// Traits every colour of this filament inherits (a colour can turn one off).
+	let traits = $state<TraitMap>(initialDraft?.traits ?? { ...ownTraits(filament) });
 
 	// Folder-id drift guard: an existing filament whose folder id carries extra trailing
 	// tokens beyond its name (e.g. name "Fluorescence PLA" but folder `fluorescence_pla_orange`
@@ -377,6 +388,7 @@
 			formData = initializeFormData(preparedSchema, filament, config.hiddenFields);
 			sustainability = editableCopy(filament?.sustainability, {});
 			mechanical = editableCopy(filament?.mechanical, []);
+			traits = { ...ownTraits(filament) };
 			slicerEnabled = initializeSlicerEnabled(filament?.slicer_settings);
 			slicerForms = initializeSlicerForms(slicerEnabled);
 			// Pre-create forms for already-enabled slicers
@@ -397,7 +409,8 @@
 			slicerEnabled,
 			slicerData: buildSlicerSettings(slicerEnabled, slicerForms),
 			sustainability: $state.snapshot(sustainability),
-			mechanical: $state.snapshot(mechanical)
+			mechanical: $state.snapshot(mechanical),
+			traits: $state.snapshot(traits)
 		});
 	});
 
@@ -441,6 +454,13 @@
 		} else if (filament?.mechanical) {
 			submitData.mechanical = filament.mechanical;
 		}
+
+		// Only `true` means anything on a filament. Undefined when empty so the spread in
+		// the parent page wipes removed traits.
+		const traitsData = Object.fromEntries(
+			Object.entries($state.snapshot(traits)).filter(([, v]) => v === true)
+		);
+		submitData.traits = Object.keys(traitsData).length > 0 ? traitsData : undefined;
 
 		// Preserve the canonical UUID on edit; left empty on create for CI to assign.
 		if (filament?.uuid) submitData.uuid = filament.uuid;
@@ -562,6 +582,12 @@
 	onSubmit={handleSubmit}
 >
 	{#snippet afterFields()}
+		<div class="border-t pt-4 mt-2">
+			<TraitPicker
+				bind:value={traits}
+				tooltip="Traits every colour of this filament has. A colour can still turn one off for itself."
+			/>
+		</div>
 		<FormSection
 			title="Slicer Settings"
 			tooltip={SLICER_TOOLTIP}

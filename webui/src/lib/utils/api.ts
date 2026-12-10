@@ -3,6 +3,7 @@ import { isLocalMode, apiBaseUrl, isCloudMode } from '$lib/stores/environment';
 import { apiCache, getTTLForPath, isCacheEnabled } from './cache';
 import { normalizeSizes } from '$lib/utils/legacySizes';
 import { foldCloudColorHexes } from './colorHex';
+import { foldCloudTraits } from './traits';
 
 /**
  * Build the appropriate API URL based on environment mode
@@ -182,12 +183,13 @@ async function getStoreIdToSlugMap(): Promise<Map<string, string>> {
  * synthetic UUIDs to each size and purchase link that aren't part of the local
  * JSON schema; leaving them in leaks UUIDs into saved change data and breaks
  * submission validation. Also folds the dataset's `color_hexes` back into
- * `color_hex`, so multi-colour variants keep every colour.
+ * `color_hex`, so multi-colour variants keep every colour, and `own_traits` back into
+ * `traits`, so the editor edits the overrides rather than the resolved traits.
  */
 function normalizeCloudVariant(variant: any, storeMap: Map<string, string>): any {
 	if (!variant || typeof variant !== 'object') return variant;
 
-	const result = foldCloudColorHexes({ ...variant });
+	const result = foldCloudTraits(foldCloudColorHexes({ ...variant }));
 	if (result.slug) result.id = result.slug;
 
 	if (Array.isArray(result.sizes)) {
@@ -264,7 +266,9 @@ async function transformCloudResponse(data: any, path: string): Promise<any> {
 	if (variantsMatch && data && typeof data === 'object' && 'variants' in data) {
 		// Extract variants array from filament object. The list feeds copy/duplicate,
 		// so multi-colour variants need their full `color_hex` here too.
-		return Array.isArray(data.variants) ? data.variants.map(foldCloudColorHexes) : data.variants;
+		return Array.isArray(data.variants)
+			? data.variants.map((v: any) => foldCloudTraits(foldCloudColorHexes(v)))
+			: data.variants;
 	}
 
 	// 6. Variant detail: strip cloud-only UUID fields and map store_id UUIDs to

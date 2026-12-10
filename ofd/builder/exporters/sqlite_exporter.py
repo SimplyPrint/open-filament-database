@@ -93,6 +93,7 @@ CREATE TABLE IF NOT EXISTS filament (
     data_sheet_url TEXT,
     safety_sheet_url TEXT,
     discontinued INTEGER NOT NULL DEFAULT 0,
+    traits TEXT,  -- JSON; traits every colour has (variant.traits is already resolved)
     slicer_settings TEXT,  -- JSON
     sustainability TEXT,  -- JSON (see schemas/sustainability_schema.json)
     mechanical TEXT  -- JSON (see schemas/mechanical_schema.json)
@@ -113,7 +114,7 @@ CREATE TABLE IF NOT EXISTS variant (
     hex_variants TEXT,  -- JSON array
     transmission_distance REAL,  -- mm
     color_standards TEXT,  -- JSON
-    traits TEXT,  -- JSON
+    traits TEXT,  -- JSON; effective: the filament's traits overridden by the colour's
     discontinued INTEGER NOT NULL DEFAULT 0,
     sustainability TEXT  -- JSON; per-field override of the filament's
 );
