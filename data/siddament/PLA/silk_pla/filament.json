@@ -23,9 +23,9 @@
       "profile_name": "Siddament PLA Silk"
     },
     "generic": {
-      "bed_temp": 60,
       "first_layer_bed_temp": 60,
       "first_layer_nozzle_temp": 225,
+      "bed_temp": 60,
       "nozzle_temp": 225
     }
   }

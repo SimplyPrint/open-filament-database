@@ -36,3 +36,6 @@ List pages pass `submittedStore` to `getChildChangeProps()` and `withDeletedStub
   New forms must check `?.id`, not the entity's truthiness.
 - Detail pages: action composables at the top, data loaded in a `$effect` on route
   params, `EntityDetails` + `ChildListPanel` in the template, modals at the bottom.
+- Slicer forms hide each entry's `id` and `generic_id` on purpose (the mapping run owns
+  them) and keep them unchanged on save (`createSlicerSettingsSchema` in
+  `src/lib/config/slicerConfig.ts`).

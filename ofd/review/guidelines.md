@@ -47,8 +47,9 @@ Each of these was asserted in a real review here and is wrong:
   clearly another colour (a grey "Camo Green").
 - **Sources.** A TDS (or SDS) beats a product or store page; don't ask which to use. A
   datasheet with the maker's own typo (an ABS sheet headed "ASA"), a page title that
-  omits a finish word, or a distributor page used as `website` because the brand has
-  no site of its own is not a reason to hold a PR.
+  omits a finish word, a brand with no `website` (it's optional), or a distributor
+  page used as `website` because the brand has no site of its own is not a reason to
+  hold a PR.
 - **The PR body.** A value that differs from what the body says is not a finding when
   the value itself is reasonable. A note that only repeats the body is noise.
 - **Tracking parameters** in links are stripped on merge; never mention them.
@@ -119,7 +120,7 @@ changed file against it.
     `profile_name`, `overrides`, `id`, `generic_id`.
 14. **Datasheet links.** `data_sheet_url` / `safety_sheet_url` must be actual TDS / SDS
     documents, not shop listings, and not the same link twice. A brand's `website` is
-    its homepage.
+    its homepage; it's optional, so leave it out over a weak one.
 15. **Brands.** Must be a filament producer, not a retailer. Check sub-brand vs product
     line against the existing tree. The logo must be a real, square logo.
 

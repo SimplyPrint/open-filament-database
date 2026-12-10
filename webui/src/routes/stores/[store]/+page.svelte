@@ -108,7 +108,7 @@
 			const updatedStore = mergeEntityData(store as unknown as Record<string, unknown>, { ...data, logo: logoFilename }, [
 				'id',
 				'slug'
-			]) as unknown as Store;
+			], ['storefront_url']) as unknown as Store;
 
 			const success = await db.saveStore(updatedStore, originalStore ?? store);
 

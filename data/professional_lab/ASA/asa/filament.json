@@ -29,9 +29,9 @@
       "profile_name": "ProfLab ASA"
     },
     "generic": {
-      "bed_temp": 100,
       "first_layer_bed_temp": 100,
       "first_layer_nozzle_temp": 240,
+      "bed_temp": 100,
       "nozzle_temp": 245
     }
   }
