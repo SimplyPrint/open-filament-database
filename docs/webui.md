@@ -108,6 +108,7 @@ The WebUI supports two modes, controlled by the `PUBLIC_APP_MODE` environment va
 - Submitting changes creates a GitHub pull request (authenticated via OAuth) or an anonymous submission (via a bot account).
 - In-process validation using AJV (no Python dependency).
 - Designed for the hosted instance where users cannot write to the filesystem.
+- To try it on a dev server without changing `.env`, run `localStorage.setItem('FORCE_CLOUD_MODE', 'true')` in the browser console and reload (dev builds only).
 
 ---
 
@@ -375,200 +376,26 @@ Returns the current authentication status.  If a token is present, fetches the G
 
 ---
 
-### Brands
+### Entities, logos and schemas
 
-#### GET `/api/brands`
+Plain CRUD over the data tree. Writes (PUT, POST, DELETE) are local mode only, and a DELETE removes the entity's children too. Logo uploads take `{ "<brandId|storeId>": "...", "imageData": "data:image/...;base64,..." }`. Variant reads merge in `sizes.json`.
 
-List all brands.
-
-- **Response**: Array of brand objects.
-
-#### GET `/api/brands/[id]`
-
-Get a single brand by ID.
-
-- **Response**: Brand object.
-
-#### PUT `/api/brands/[id]`
-
-Update a brand.  Local mode only.
-
-- **Request body**: Brand JSON.
-- **Response**: `{ "success": true }`
-
-#### DELETE `/api/brands/[id]`
-
-Delete a brand and all its children.  Local mode only.
-
-- **Response**: `{ "success": true }`
-
-#### POST `/api/brands/logo`
-
-Upload a brand logo.
-
-- **Request body**: `{ "brandId": "...", "imageData": "data:image/png;base64,..." }`
-- **Response**: `{ "success": true, "path": "..." }`
-
-#### DELETE `/api/brands/logo`
-
-Delete a brand logo.
-
-- **Request body**: `{ "brandId": "..." }`
-- **Response**: `{ "success": true }`
-
-#### GET `/api/brands/[id]/logo/[filename]`
-
-Serve a brand's logo image file.
+| Route | Methods |
+|---|---|
+| `/api/brands`, `/api/stores` | GET (list) |
+| `/api/brands/[id]`, `/api/stores/[id]` | GET, PUT, DELETE |
+| `/api/brands/logo`, `/api/stores/logo` | POST, DELETE |
+| `/api/brands/[id]/logo/[filename]`, `/api/stores/[id]/logo/[filename]` | GET (image) |
+| `/api/brands/[brandId]/materials` | GET (list), POST |
+| `…/materials/[materialType]` | GET, PUT, DELETE |
+| `…/materials/[materialType]/filaments` | GET (list), POST |
+| `…/filaments/[filamentId]` | GET, PUT, DELETE |
+| `…/filaments/[filamentId]/variants` | GET (list), POST |
+| `…/variants/[variantSlug]` | GET, PUT, DELETE |
+| `/api/schemas/{brand,material,filament,variant,sizes,store,mechanical,sustainability}` | GET (JSON schema) |
+| `/api/schemas/material_types` | GET (valid material types) |
 
 ---
-
-### Materials
-
-#### GET `/api/brands/[brandId]/materials`
-
-List all materials for a brand.
-
-#### POST `/api/brands/[brandId]/materials`
-
-Create a new material.  Local mode only.
-
-- **Request body**: `{ "material": "PLA", ... }`
-- **Response**: `{ "success": true, "material": { ... } }` (201)
-- **Note**: The `material` field is used as the directory name (uppercased).
-
-#### GET `/api/brands/[brandId]/materials/[materialType]`
-
-Get a single material.
-
-#### PUT `/api/brands/[brandId]/materials/[materialType]`
-
-Update a material.  Local mode only.
-
-#### DELETE `/api/brands/[brandId]/materials/[materialType]`
-
-Delete a material and all its children.  Local mode only.
-
----
-
-### Filaments
-
-#### GET `/api/brands/[brandId]/materials/[materialType]/filaments`
-
-List all filaments for a material.
-
-#### POST `/api/brands/[brandId]/materials/[materialType]/filaments`
-
-Create a new filament.  Local mode only.
-
-- **Request body**: `{ "name": "Basic", ... }`
-- **Response**: `{ "success": true, "filament": { ... } }` (201)
-
-#### GET `/api/brands/[brandId]/materials/[materialType]/filaments/[filamentId]`
-
-Get a single filament.
-
-#### PUT `/api/brands/[brandId]/materials/[materialType]/filaments/[filamentId]`
-
-Update a filament.  Local mode only.
-
-#### DELETE `/api/brands/[brandId]/materials/[materialType]/filaments/[filamentId]`
-
-Delete a filament and all its children.  Local mode only.
-
----
-
-### Variants
-
-#### GET `/api/brands/[brandId]/materials/[materialType]/filaments/[filamentId]/variants`
-
-List all variants for a filament.  Sizes are merged from a separate `sizes.json` file.
-
-#### POST `/api/brands/[brandId]/materials/[materialType]/filaments/[filamentId]/variants`
-
-Create a new variant.  Local mode only.
-
-- **Request body**: `{ "name": "Black", "color_hex": "#000000", "sizes": [...], ... }`
-- **Response**: `{ "success": true, "variant": { ... } }` (201)
-- **Note**: `sizes` is extracted and written to a separate `sizes.json` file.
-
-#### GET `/api/brands/[brandId]/materials/[materialType]/filaments/[filamentId]/variants/[variantSlug]`
-
-Get a single variant with sizes merged in.
-
-#### PUT `/api/brands/[brandId]/materials/[materialType]/filaments/[filamentId]/variants/[variantSlug]`
-
-Update a variant.  Local mode only.
-
-#### DELETE `/api/brands/[brandId]/materials/[materialType]/filaments/[filamentId]/variants/[variantSlug]`
-
-Delete a variant.  Local mode only.
-
----
-
-### Stores
-
-#### GET `/api/stores`
-
-List all stores.
-
-#### GET `/api/stores/[id]`
-
-Get a single store.
-
-#### PUT `/api/stores/[id]`
-
-Update a store.  Local mode only.
-
-#### DELETE `/api/stores/[id]`
-
-Delete a store.  Local mode only.
-
-#### POST `/api/stores/logo`
-
-Upload a store logo.
-
-- **Request body**: `{ "storeId": "...", "imageData": "data:image/png;base64,..." }`
-
-#### DELETE `/api/stores/logo`
-
-Delete a store logo.
-
-- **Request body**: `{ "storeId": "..." }`
-
-#### GET `/api/stores/[id]/logo/[filename]`
-
-Serve a store's logo image file.
-
----
-
-### Schemas
-
-#### GET `/api/schemas/brand`
-
-Returns the JSON schema for brand entities.
-
-#### GET `/api/schemas/material`
-
-Returns the JSON schema for material entities.
-
-#### GET `/api/schemas/filament`
-
-Returns the JSON schema for filament entities.
-
-#### GET `/api/schemas/variant`
-
-Returns the JSON schema for variant entities.
-
-#### GET `/api/schemas/store`
-
-Returns the JSON schema for store entities.
-
-#### GET `/api/schemas/material_types`
-
-Returns the list of valid material types.
-
----
-
 ### Validation
 
 #### POST `/api/validate`
