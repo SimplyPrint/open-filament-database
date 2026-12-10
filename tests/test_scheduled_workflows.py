@@ -13,7 +13,6 @@ import yaml
 
 WORKFLOWS = Path(__file__).resolve().parent.parent / ".github" / "workflows"
 GATE = "github.event_name != 'schedule' || vars.OFD_SCHEDULED_JOBS == 'on'"
-MARKER = "vars.OFD_SCHEDULED_JOBS == 'on'"
 # A job skipped because a job it needs was skipped still runs if its `if:` uses one of these.
 ESCAPES = ("always()", "failure()", "cancelled()")
 
@@ -26,6 +25,29 @@ def _triggers(workflow: dict):
     if isinstance(on, list):
         return set(on)
     return set(on or {})
+
+
+def _has_gate(cond: str) -> bool:
+    """True if `cond` is the gate, or the gate in parentheses ANDed with other terms.
+
+    Mentioning the variable is not enough: `vars.OFD_SCHEDULED_JOBS == 'on' ||
+    github.event_name == 'schedule'` still runs on every fork's schedule. So after
+    taking out the gate, nothing may be ORed with it at the top level.
+    """
+    cond = " ".join(cond.split())
+    if cond.startswith("${{") and cond.endswith("}}"):
+        cond = cond[3:-2].strip()
+    if cond == GATE:
+        return True
+    wrapped = f"({GATE})"
+    if wrapped not in cond:
+        return False
+    rest, depth = cond.replace(wrapped, "true", 1), 0
+    for i, ch in enumerate(rest):
+        depth += {"(": 1, ")": -1}.get(ch, 0)
+        if depth == 0 and rest.startswith("||", i):
+            return False
+    return True
 
 
 def _scheduled_workflows():
@@ -47,7 +69,7 @@ def _ungated_jobs(workflow: dict) -> list[str]:
         needs = job.get("needs") or []
         if isinstance(needs, str):
             needs = [needs]
-        result = MARKER in cond or (
+        result = _has_gate(cond) or (
             not any(e in cond for e in ESCAPES)
             and any(n in jobs and n not in seen and is_gated(n, seen | {name}) for n in needs)
         )
@@ -60,6 +82,24 @@ def _ungated_jobs(workflow: dict) -> list[str]:
 SCHEDULED = list(_scheduled_workflows())
 
 
+@pytest.mark.parametrize(
+    "cond,ok",
+    [
+        (GATE, True),
+        (f"${{{{ {GATE} }}}}", True),
+        (f"vars.X != '' && ({GATE})", True),
+        (f"(a || b) && ({GATE}) && c", True),
+        ("vars.OFD_SCHEDULED_JOBS == 'on'", False),
+        ("vars.OFD_SCHEDULED_JOBS == 'on' || github.event_name == 'schedule'", False),
+        (f"({GATE}) || always()", False),
+        (f"{GATE} && vars.X != ''", False),
+        ("", False),
+    ],
+)
+def test_has_gate(cond, ok):
+    assert _has_gate(cond) is ok
+
+
 def test_finds_scheduled_workflows():
     # Guards against the glob or the `on:` parsing silently matching nothing.
     assert SCHEDULED, f"no scheduled workflows found in {WORKFLOWS}"
@@ -70,7 +110,8 @@ def test_scheduled_jobs_are_opt_in(path, workflow):
     ungated = _ungated_jobs(workflow)
     assert not ungated, (
         f"{path.name} has a schedule: trigger, but job(s) {', '.join(ungated)} would run on "
-        f"schedule in every fork. Add to each (AND it into an existing condition):\n"
+        f"schedule in every fork. Add to each:\n"
         f"    if: {GATE}\n"
+        f"or, alongside an existing condition, `... && ({GATE})` (never ORed with it).\n"
         f"See 'Scheduled workflows are opt-in' in .github/copilot-instructions.md."
     )
