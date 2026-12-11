@@ -539,15 +539,24 @@ export async function getCheckSummary(
 	const combined = await statusResponse.json();
 
 	const summary: CheckSummary = { passed: 0, failed: [], pending: [], blocking: [] };
-	// The newest run of a name wins. A check can run again on the same commit (Contribution
-	// terms re-runs when the description is edited) and GitHub lists every run, newest
-	// first: go oldest first by id (ids only grow) so the re-run replaces the old result.
-	type Run = { id?: number; name: string; status: string; conclusion: string | null };
+	// The newest run of each check wins. GitHub's default filter=latest only drops older runs
+	// within one check suite, but every event starts a new suite: Contribution terms re-runs
+	// in a fresh suite when the description is edited, and its old failure still comes back.
+	// Go oldest first by id (ids only grow) so the re-run replaces it. The list is newest
+	// first, so reverse it before the stable sort: runs without an id then still end newest.
+	// Key on the app too, so another app's check with the same name can't hide a failure.
+	type Run = {
+		id?: number;
+		name: string;
+		status: string;
+		conclusion: string | null;
+		app?: { id?: number } | null;
+	};
 	const latest = new Map<string, Run>();
-	for (const run of [...((runs.check_runs ?? []) as Run[])].sort(
-		(a, b) => (a.id ?? 0) - (b.id ?? 0)
-	)) {
-		latest.set(run.name, run);
+	for (const run of [...((runs.check_runs ?? []) as Run[])]
+		.reverse()
+		.sort((a, b) => (a.id ?? 0) - (b.id ?? 0))) {
+		latest.set(`${run.app?.id ?? ''}:${run.name}`, run);
 	}
 	for (const run of latest.values()) {
 		if (run.status !== 'completed') summary.pending.push(run.name);
