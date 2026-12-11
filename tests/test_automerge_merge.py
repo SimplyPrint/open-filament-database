@@ -572,6 +572,86 @@ def test_a_cancelled_check_counts_as_failed(monkeypatch):
     assert merge.check_states("o/r", SHA) == {"a": "failure", "b": "skipped", "c": "neutral"}
 
 
+def test_the_newest_run_of_a_check_wins(monkeypatch):
+    """GitHub lists check runs newest first: a re-run's result must beat the old one."""
+    runs = {
+        "check_runs": [
+            {"id": 30, "name": "a", "status": "completed", "conclusion": "success"},
+            {"id": 21, "name": "b", "status": "in_progress", "conclusion": None},
+            {"id": 20, "name": "b", "status": "completed", "conclusion": "success"},
+            {"id": 10, "name": "a", "status": "completed", "conclusion": "failure"},
+        ]
+    }
+    monkeypatch.setattr(
+        merge.github, "api", lambda path, *a, **k: runs if "check-runs" in path else {}
+    )
+    assert merge.check_states("o/r", SHA) == {"a": "success", "b": "pending"}
+
+
+def _gh(monkeypatch, runs, statuses=()):
+    def api(path, *a, **k):
+        if "check-runs" in path:
+            return {"check_runs": runs}
+        if path.endswith("/status?per_page=100"):
+            return {"statuses": list(statuses)}
+        return {}
+
+    monkeypatch.setattr(merge.github, "api", api)
+
+
+def test_a_passing_check_cant_hide_another_apps_failing_check_of_the_same_name(monkeypatch):
+    run = {"status": "completed", "name": "test"}
+    _gh(
+        monkeypatch,
+        [
+            {**run, "id": 11, "app": {"id": 2}, "conclusion": "success"},
+            {**run, "id": 10, "app": {"id": 1}, "conclusion": "failure"},
+        ],
+    )
+    assert merge.check_states("o/r", SHA) == {"test": "failure"}
+
+
+def test_a_skipped_twin_doesnt_turn_a_success_grey(monkeypatch):
+    run = {"status": "completed", "name": "test"}
+    _gh(
+        monkeypatch,
+        [
+            {**run, "id": 11, "app": {"id": 2}, "conclusion": "skipped"},
+            {**run, "id": 10, "app": {"id": 1}, "conclusion": "success"},
+        ],
+    )
+    assert merge.check_states("o/r", SHA) == {"test": "success"}
+
+
+def test_a_status_and_a_check_run_of_the_same_name_both_count(monkeypatch):
+    run = {"id": 1, "name": "lint", "status": "completed", "conclusion": "failure"}
+    _gh(monkeypatch, [run], [{"context": "lint", "state": "success"}])
+    assert merge.check_states("o/r", SHA) == {"lint": "failure"}
+    run = {**run, "conclusion": "success"}
+    _gh(monkeypatch, [run], [{"context": "lint", "state": "error"}])
+    assert merge.check_states("o/r", SHA) == {"lint": "failure"}
+
+
+def test_check_runs_past_the_first_hundred_still_count(monkeypatch):
+    first = [
+        {"id": 1000 - i, "name": f"c{i}", "status": "completed", "conclusion": "success"}
+        for i in range(100)
+    ]
+    second = [{"id": 1, "name": "old", "status": "completed", "conclusion": "failure"}]
+    pages = []
+
+    def api(path, *a, **k):
+        if "check-runs" in path:
+            pages.append(path)
+            return {"check_runs": first if path.endswith("page=1") else second}
+        return {}
+
+    monkeypatch.setattr(merge.github, "api", api)
+    states = merge.check_states("o/r", SHA)
+    assert len(pages) == 2
+    assert states["old"] == "failure" and len(states) == 101
+
+
 def held_by(*ids):
     return Eligibility(False, SHA, [Item("E1", True, "on")] + [Item(i, False, "no") for i in ids])
 

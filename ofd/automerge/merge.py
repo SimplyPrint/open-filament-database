@@ -135,23 +135,62 @@ def download_review(repo: str, number: int, head_sha: str) -> dict | None:
     return None
 
 
+# How strongly a state speaks for its name when two checks share it: a failure or a
+# pending run anywhere holds the name, and among passing ones a real success beats a
+# grey one, the way GitHub lets a skipped twin through a required check.
+_STATE_WEIGHT = {"failure": 4, "pending": 3, "success": 2, "neutral": 1, "skipped": 0}
+
+
+def _check_runs(repo: str, sha: str) -> list[dict]:
+    """Every check run on ``sha``, past the first 100. The response wraps its list in
+    ``check_runs``, so ``github.api_list`` can't page it."""
+    runs: list[dict] = []
+    page = 1
+    while True:
+        body = github.api(f"repos/{repo}/commits/{sha}/check-runs?per_page=100&page={page}")
+        batch = (body or {}).get("check_runs", [])
+        runs += batch
+        if len(batch) < 100:
+            return runs
+        page += 1
+
+
+def _run_state(run: dict) -> str:
+    if run.get("status") != "completed":
+        return "pending"
+    state = run.get("conclusion") or "failure"
+    return state if state in ("success", "neutral", "skipped") else "failure"
+
+
 def check_states(repo: str, sha: str) -> dict[str, str]:
-    """Check-run and status name -> success | neutral | skipped | pending | failure."""
-    states: dict[str, str] = {}
-    runs = github.api(f"repos/{repo}/commits/{sha}/check-runs?per_page=100") or {}
-    for run in runs.get("check_runs", []):
-        if run.get("status") != "completed":
-            state = "pending"
-        else:
-            state = run.get("conclusion") or "failure"
-            if state not in ("success", "neutral", "skipped"):
-                state = "failure"
-        # The newest run of a name wins.
-        states[run["name"]] = state
+    """Check-run and status name -> success | neutral | skipped | pending | failure.
+
+    A check is its app plus its name, and its newest run is the one that counts:
+    GitHub lists the newest first, and a re-run that passed must not stay hidden
+    behind the failure it replaced (#992). Ids only grow; a check suite would not do
+    as the key, since a re-run can land in a new one. Two different checks (or a
+    check and a commit status) that share a name are then merged by
+    ``_STATE_WEIGHT``, so neither can hide the other's failure.
+    """
+    newest: dict[tuple, dict] = {}
+    for run in _check_runs(repo, sha):
+        key = ((run.get("app") or {}).get("id"), run["name"])
+        order = (run.get("id") or 0, run.get("started_at") or "")
+        if key not in newest or order >= (
+            newest[key].get("id") or 0,
+            newest[key].get("started_at") or "",
+        ):
+            newest[key] = run
+    found: list[tuple[str, str]] = [(name, _run_state(run)) for (_, name), run in newest.items()]
+    # The combined status already keeps only the newest status of each context.
     combined = github.api(f"repos/{repo}/commits/{sha}/status?per_page=100") or {}
     for status in combined.get("statuses", []):
         state = status.get("state")
-        states[status["context"]] = state if state in ("success", "pending") else "failure"
+        found.append((status["context"], state if state in ("success", "pending") else "failure"))
+    states: dict[str, str] = {}
+    for name, state in found:
+        if name not in states or _STATE_WEIGHT[state] > _STATE_WEIGHT[states[name]]:
+            states[name] = state
     return states
 
 
