@@ -38,6 +38,23 @@ describe('getCheckSummary', () => {
 		expect(summary.blocking).toEqual([]);
 	});
 
+	it('counts only the newest run of each check', async () => {
+		// GitHub lists runs newest first: ticking the terms box re-runs the check.
+		respond(
+			[
+				{ id: 30, name: 'Contribution terms', status: 'completed', conclusion: 'success' },
+				{ id: 21, name: 'webui', status: 'in_progress', conclusion: null },
+				{ id: 20, name: 'webui', status: 'completed', conclusion: 'success' },
+				{ id: 10, name: 'Contribution terms', status: 'completed', conclusion: 'failure' }
+			],
+			green
+		);
+		const summary = await getCheckSummary('t', 'o', 'r', 'sha');
+		expect(summary.failed).toEqual([]);
+		expect(summary.pending).toEqual(['webui']);
+		expect(summary.passed).toBe(1 + MERGE_GATES.length);
+	});
+
 	it('blocks on a pending or failed gate', async () => {
 		respond(
 			[],

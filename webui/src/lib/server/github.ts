@@ -539,9 +539,19 @@ export async function getCheckSummary(
 	const combined = await statusResponse.json();
 
 	const summary: CheckSummary = { passed: 0, failed: [], pending: [], blocking: [] };
-	for (const run of runs.check_runs ?? []) {
+	// The newest run of a name wins. A check can run again on the same commit (Contribution
+	// terms re-runs when the description is edited) and GitHub lists every run, newest
+	// first: go oldest first by id (ids only grow) so the re-run replaces the old result.
+	type Run = { id?: number; name: string; status: string; conclusion: string | null };
+	const latest = new Map<string, Run>();
+	for (const run of [...((runs.check_runs ?? []) as Run[])].sort(
+		(a, b) => (a.id ?? 0) - (b.id ?? 0)
+	)) {
+		latest.set(run.name, run);
+	}
+	for (const run of latest.values()) {
 		if (run.status !== 'completed') summary.pending.push(run.name);
-		else if (['success', 'neutral', 'skipped'].includes(run.conclusion)) summary.passed++;
+		else if (['success', 'neutral', 'skipped'].includes(run.conclusion ?? '')) summary.passed++;
 		else summary.failed.push(run.name);
 	}
 	// The combined endpoint already keeps only the latest status per context.
