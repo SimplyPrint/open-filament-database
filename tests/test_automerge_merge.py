@@ -572,6 +572,22 @@ def test_a_cancelled_check_counts_as_failed(monkeypatch):
     assert merge.check_states("o/r", SHA) == {"a": "failure", "b": "skipped", "c": "neutral"}
 
 
+def test_the_newest_run_of_a_check_wins(monkeypatch):
+    """GitHub lists check runs newest first: a re-run's result must beat the old one."""
+    runs = {
+        "check_runs": [
+            {"id": 30, "name": "a", "status": "completed", "conclusion": "success"},
+            {"id": 21, "name": "b", "status": "in_progress", "conclusion": None},
+            {"id": 20, "name": "b", "status": "completed", "conclusion": "success"},
+            {"id": 10, "name": "a", "status": "completed", "conclusion": "failure"},
+        ]
+    }
+    monkeypatch.setattr(
+        merge.github, "api", lambda path, *a, **k: runs if "check-runs" in path else {}
+    )
+    assert merge.check_states("o/r", SHA) == {"a": "success", "b": "pending"}
+
+
 def held_by(*ids):
     return Eligibility(False, SHA, [Item("E1", True, "on")] + [Item(i, False, "no") for i in ids])
 

@@ -139,14 +139,16 @@ def check_states(repo: str, sha: str) -> dict[str, str]:
     """Check-run and status name -> success | neutral | skipped | pending | failure."""
     states: dict[str, str] = {}
     runs = github.api(f"repos/{repo}/commits/{sha}/check-runs?per_page=100") or {}
-    for run in runs.get("check_runs", []):
+    # The newest run of a name wins. GitHub lists the newest first, so go oldest first
+    # by id (ids only grow) and let each later run overwrite: otherwise a re-run that
+    # passed stays hidden behind the failure it replaced (#992).
+    for run in sorted(runs.get("check_runs", []), key=lambda r: r.get("id") or 0):
         if run.get("status") != "completed":
             state = "pending"
         else:
             state = run.get("conclusion") or "failure"
             if state not in ("success", "neutral", "skipped"):
                 state = "failure"
-        # The newest run of a name wins.
         states[run["name"]] = state
     combined = github.api(f"repos/{repo}/commits/{sha}/status?per_page=100") or {}
     for status in combined.get("statuses", []):
