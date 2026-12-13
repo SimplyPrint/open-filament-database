@@ -1,0 +1,16 @@
+{
+  "id": "filacraft",
+  "name": "Filacraft",
+  "storefront_url": "https://filacraft.lt/en",
+  "logo": "logo.png",
+  "ships_from": [
+    "LT"
+  ],
+  "ships_to": [
+    "LV",
+    "EE",
+    "LT",
+    "EUROPE"
+  ],
+  "source": "https://filacraft.lt/pages/siuntimo-politika"
+}
