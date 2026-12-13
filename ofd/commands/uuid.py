@@ -127,7 +127,7 @@ Examples:
         "--base",
         required=True,
         metavar="REF",
-        help="Git ref/commit to compare against (e.g. the PR's base sha)",
+        help="Git ref/commit to compare against (e.g. origin/main, or HEAD^1 on a PR merge commit)",
     )
     _add_dir_args(p_cont)
     p_cont.add_argument("--json", action="store_true", help="Output results as JSON")

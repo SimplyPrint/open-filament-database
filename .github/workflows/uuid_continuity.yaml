@@ -31,19 +31,18 @@ jobs:
     name: Validate data - uuid continuity
     env:
       ACCEPTED: ${{ contains(github.event.pull_request.labels.*.name, 'uuid-removal-ok') }}
-      BASE_SHA: ${{ github.event.pull_request.base.sha }}
     steps:
       - name: Accepted by maintainer
         if: env.ACCEPTED == 'true'
         run: echo "::notice::'uuid-removal-ok' label set — UUID removals in this PR are accepted."
-      # The default checkout is the PR merge commit, so UUIDs assigned on the base
-      # after the branch was cut are present here too — only real removals differ.
+      # The checkout is the PR merge commit, and its first parent is the base it was
+      # merged onto, so only the PR's own removals differ. Not `pull_request.base.sha`:
+      # GitHub leaves that stale, so a deletion on main since then was blamed on the PR.
       - name: Checkout
         if: env.ACCEPTED != 'true'
         uses: actions/checkout@v4
-      - name: Fetch base commit
-        if: env.ACCEPTED != 'true'
-        run: git fetch --no-tags --depth=1 origin "$BASE_SHA"
+        with:
+          fetch-depth: 2
       - name: Set up Python
         if: env.ACCEPTED != 'true'
         uses: actions/setup-python@v4
@@ -54,4 +53,4 @@ jobs:
         run: pip install -r requirements.txt
       - name: Check no canonical UUID was lost
         if: env.ACCEPTED != 'true'
-        run: python -m ofd uuid continuity --base "$BASE_SHA"
+        run: python -m ofd uuid continuity --base "$(git rev-parse HEAD^1)"
