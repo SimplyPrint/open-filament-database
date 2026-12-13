@@ -22,7 +22,7 @@
       "direction": "unknown",
       "value": 8700,
       "unit": "psi",
-      "standard": "ASTM D882",
+      "standard": "D882",
       "specimen": {
         "process": "unknown"
       },
@@ -36,7 +36,7 @@
       "direction": "unknown",
       "value": 7700,
       "unit": "psi",
-      "standard": "ASTM D882",
+      "standard": "D882",
       "specimen": {
         "process": "unknown"
       },
@@ -50,7 +50,7 @@
       "direction": "unknown",
       "value": 524000,
       "unit": "psi",
-      "standard": "ASTM D882",
+      "standard": "D882",
       "specimen": {
         "process": "unknown"
       },
@@ -64,7 +64,7 @@
       "direction": "unknown",
       "value": 6,
       "unit": "%",
-      "standard": "ASTM D882",
+      "standard": "D882",
       "specimen": {
         "process": "unknown"
       },
@@ -78,13 +78,13 @@
       "direction": "unknown",
       "value": 0.3,
       "unit": "ft-lb/in",
-      "standard": "ASTM D256",
+      "standard": "D256",
       "specimen": {
         "process": "unknown"
       },
       "source_type": "primary",
       "source_url": "https://sklep.nebulafilaments.com/uploads/tinymce/TDS%20PLA%20Colorfil%20POL.pdf",
-      "source_quote": "NOTCHED IZOD IMPACT, FT-LB/IN (J/M) 0.3 (16) D256",
+      "source_quote": "NOTCHED IZOD IMPACT , FT-LB/IN (J/M) 0.3 (16) D256",
       "retrieved": "2026-12-02"
     },
     {
@@ -92,7 +92,7 @@
       "direction": "unknown",
       "value": 12000,
       "unit": "psi",
-      "standard": "ASTM D790",
+      "standard": "D790",
       "specimen": {
         "process": "unknown"
       },
@@ -106,7 +106,7 @@
       "direction": "unknown",
       "value": 555000,
       "unit": "psi",
-      "standard": "ASTM D790",
+      "standard": "D790",
       "specimen": {
         "process": "unknown"
       },
@@ -120,7 +120,7 @@
       "direction": "unknown",
       "value": 55,
       "unit": "°C",
-      "standard": "ASTM E2092",
+      "standard": "E2092",
       "specimen": {
         "process": "unknown"
       },
