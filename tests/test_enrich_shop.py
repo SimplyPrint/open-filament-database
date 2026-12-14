@@ -178,7 +178,7 @@ def test_a_barcode_on_different_variants_is_dropped_but_regions_are_one_variant(
     }
 
 
-def test_a_spool_with_two_barcodes_gets_the_current_one(tmp_path):
+def test_a_spool_with_two_barcodes_gets_a_row_per_barcode_current_first(tmp_path):
     root = tree(tmp_path)
     fetcher = serve(
         product(
@@ -191,11 +191,12 @@ def test_a_spool_with_two_barcodes_gets_the_current_one(tmp_path):
         )
     )
     report = run(root, fetcher)
-    assert sizes(root, "black")[0]["gtin"] == OTHER
-    assert [(o["gtin"], o["kept"]) for o in report["other_gtins"]] == [(BLACK, OTHER)]
+    black = sizes(root, "black")
+    assert [r["gtin"] for r in black] == [OTHER, BLACK]
+    assert [e["pointer"] for e in report["added_rows"]] == ["/1/gtin"]
 
 
-def test_a_spool_with_a_barcode_per_region_gets_the_first_listed(tmp_path):
+def test_a_spool_with_a_barcode_per_region_gets_a_row_per_region(tmp_path):
     root = tree(tmp_path)
     fetcher = serve(
         product(
@@ -207,17 +208,16 @@ def test_a_spool_with_a_barcode_per_region_gets_the_first_listed(tmp_path):
             ],
         )
     )
-    report = run(root, fetcher)
-    assert sizes(root, "black")[0]["gtin"] == OTHER
-    assert [o["gtin"] for o in report["other_gtins"]] == [BLACK]
+    run(root, fetcher)
+    assert [r["gtin"] for r in sizes(root, "black")] == [OTHER, BLACK]
 
 
 def test_existing_gtins_are_confirmed_or_left_alone(tmp_path):
     root = tree(
         tmp_path,
         {
-            "Black": [{"filament_weight": 1000, "gtin": BLACK}],
-            "White": [{"filament_weight": 1000, "gtin": OTHER}],
+            "Black": [{"filament_weight": 1000, "diameter": 1.75, "gtin": BLACK}],
+            "White": [{"filament_weight": 1000, "diameter": 1.75, "gtin": OTHER}],
             "Grey": [{"filament_weight": 1000}],
         },
     )
@@ -234,11 +234,59 @@ def test_existing_gtins_are_confirmed_or_left_alone(tmp_path):
     )
     report = run(root, fetcher)
     assert [c["spool"] for c in report["confirmed"]] == ["data/acme/PLA/basic/black/sizes.json#/0"]
-    assert sizes(root, "white")[0]["gtin"] == OTHER
+    # White's shop barcode is another one for that spool: a row of its own.
+    assert [r["gtin"] for r in sizes(root, "white")] == [OTHER, WHITE]
     assert "gtin" not in sizes(root, "grey")[0]
-    # White's shop barcode is another one for that spool, kept for later.
-    assert [(o["gtin"], o["kept"]) for o in report["other_gtins"]] == [(WHITE, OTHER)]
     assert [c["reason"].split(" on ")[0] for c in report["conflicts"]] == ["OFD already has it"]
+
+
+def test_rows_that_differ_by_barcode_are_one_spool(tmp_path):
+    root = tree(
+        tmp_path,
+        {
+            "Black": [
+                {"filament_weight": 1000, "gtin": BLACK},
+                {"filament_weight": 1000},
+                {"filament_weight": 1000, "container_material": "refill"},
+            ]
+        },
+    )
+    fetcher = serve(
+        product(
+            "pla-basic",
+            "Acme PLA Basic",
+            [
+                variant(1, ["Ship to USA", "Black", "1kg"], BLACK),
+                variant(2, ["Ship to Europe", "Black", "1kg"], OTHER),
+            ],
+        )
+    )
+    report = run(root, fetcher)
+    black = sizes(root, "black")
+    assert len(black) == 3 and black[1]["gtin"] == OTHER and "gtin" not in black[2]
+    assert len(report["confirmed"]) == 1 and not report["added_rows"]
+
+
+def test_a_new_row_copies_the_spool_but_not_its_identity(tmp_path):
+    link = {"store_id": "acme", "url": f"{SHOP}/products/pla-basic?variant=1"}
+    spool = {
+        "uuid": "5a38d62a-760e-49af-9abc-7070662400f1",
+        "filament_weight": 1000,
+        "diameter": 1.75,
+        "empty_spool_weight": 250,
+        "gtin": OTHER,
+        "article_number": "35702",
+        "purchase_links": [link],
+    }
+    root = tree(tmp_path, {"Black": [spool]})
+    fetcher = serve(product("pla-basic", "Acme PLA Basic", [variant(2, ["Black", "1kg"], BLACK)]))
+    run(root, fetcher)
+    assert sizes(root, "black")[1] == {
+        "filament_weight": 1000,
+        "diameter": 1.75,
+        "empty_spool_weight": 250,
+        "gtin": BLACK,
+    }
 
 
 def test_an_invalid_check_digit_is_rejected(tmp_path):

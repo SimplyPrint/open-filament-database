@@ -14,9 +14,15 @@ A shop variant reaches an OFD spool in one of two ways, and only these:
   left over, one option is exactly one of its colours, and weight, diameter and refill
   pick exactly one spool.
 
+A spool in OFD has one GTIN per row. When the shop sells the same spool under several
+barcodes (one per region, old and new packaging), each one is its own row with the same
+weight, diameter and refill: a new barcode fills a matching row that has none, the
+current one first, and otherwise is appended as a copy of the spool's row (spool
+details only; no uuid, article number or purchase links).
+
 Anything else is reported, never written: an ambiguous match, a barcode the shop gives
-to more than one variant (some shops reuse one per product), a failed check digit, a
-GTIN OFD already has on another spool, and one that differs from the spool's own.
+to more than one variant (some shops reuse one per product), a failed check digit and a
+GTIN OFD already has on another spool.
 """
 
 import json
@@ -28,9 +34,11 @@ from urllib.parse import parse_qs, urlsplit
 
 from ofd.automerge.proof import Leaf, context_for, verify_proof
 from ofd.enrich.gaps import Gap
-from ofd.enrich.run import apply
+from ofd.enrich.run import _write, apply
 from ofd.enrich.verify import Fetcher, gtin_valid, site_name, verify
 from ofd.review.gitdata import TreeReader
+from ofd.review.suggest import SCHEMAS_DIR, schema_errors
+from ofd.scripts.style_data import build_key_order_map
 
 # A PR's sources are fetched for the AI review, which reads at most this many
 # (ofd.review.sources.MAX_SOURCES); one product is one source.
@@ -45,6 +53,11 @@ FILLER = {
 _TRADEMARKS = re.compile(r"[™®©]")
 _WEIGHT = re.compile(r"(\d+(?:[.,]\d+)?)\s*(kg|g)\b", re.I)
 _DIAMETER = re.compile(r"\b(1[.,]75|2[.,]85|3[.,]00?)\s*mm\b", re.I)
+# What an appended row leaves out of the row it copies: identity and per-code facts.
+NOT_COPIED = {
+    "uuid", "moved_from", "gtin", "ean", "article_number", "barcode_identifier",
+    "qr_identifier", "nfc_identifier", "purchase_links", "discontinued",
+}  # fmt: skip
 # A variant the shop marks as the superseded version of a spool.
 _OLD = re.compile(r"\b(?:old|legacy|previous|former)\b", re.I)
 # Options that only say where a variant ships; the same spool is listed once per region.
@@ -73,6 +86,7 @@ class Spool:
     weight: float
     diameter: float
     refill: bool
+    container: str | None
     gtin: str | None
     variant_links: dict = field(default_factory=dict)  # (site, shopify variant id) -> True
 
@@ -94,6 +108,11 @@ def _load(path: Path):
 
 def _is_refill(size: dict) -> bool:
     return size.get("container_material") == "refill" or bool(size.get("spool_refill"))
+
+
+def _key(s: "Spool") -> tuple:
+    """Rows with the same key are the same spool, one row per barcode."""
+    return (s.path, round(s.weight), s.diameter, s.refill)
 
 
 def brand_spools(root: Path, brand: str) -> list[Filament]:
@@ -119,6 +138,7 @@ def brand_spools(root: Path, brand: str) -> list[Filament]:
                     float(size.get("filament_weight") or 1000),
                     float(size.get("diameter") or 1.75),
                     _is_refill(size),
+                    size.get("container_material") or None,
                     str(size.get("gtin") or size.get("ean") or "") or None,
                 )
                 for link in size.get("purchase_links") or []:
@@ -270,12 +290,14 @@ def match_spool(fil: Filament, product_title: str, variant: dict):
         for s in colours[0]
         if abs(s.weight - weight) < 1 and abs(s.diameter - diameter) < 0.01 and s.refill == refill
     ]
-    if len(spools) != 1:
+    keys = {_key(s) for s in spools}
+    if len(keys) != 1 or len({s.container for s in spools}) != 1:
         return (
             None,
-            f"{len(spools)} spools of {weight:g} g, {diameter} mm{', refill' if refill else ''}",
+            f"{len(keys) if len(keys) != 1 else len(spools)} spools of {weight:g} g, "
+            f"{diameter} mm{', refill' if refill else ''}",
         )
-    return spools[0], None
+    return spools, None
 
 
 def quote_for(raw: str, code: str) -> str | None:
@@ -297,7 +319,7 @@ def quote_for(raw: str, code: str) -> str | None:
 
 @dataclass
 class Candidate:
-    spool: Spool
+    rows: list[Spool]  # the spool's rows in OFD, one per barcode it already has
     code: str
     how: str  # "link" or "name"
     product: str  # handle
@@ -331,7 +353,7 @@ def harvest(
         "rejected": [],
         "unmatched": [],
         "unverified": [],
-        "other_gtins": [],
+        "added_rows": [],
         "remaining_products": [],
         "failed_products": 0,
         "error": None,
@@ -344,6 +366,11 @@ def harvest(
         for s in spools
         for key in s.variant_links
     }
+    same_spool: dict[tuple, list[Spool]] = {}
+    for f in filaments:
+        for spools in f.colours.values():
+            for s in spools:
+                same_spool.setdefault((_key(s), s.container), []).append(s)
     brand_words = set(words(brand_doc.get("name", brand))) | set(words(brand))
     shop_site = site_name(_host(shop))
 
@@ -407,16 +434,16 @@ def harvest(
             named, why = (
                 match_spool(fil, title, v) if fil else (None, "title names no single filament")
             )
-            if linked and named and linked is not named:
+            if linked and named and linked not in named:
                 report["conflicts"].append(
                     {
                         **label,
-                        "reason": f"links to {linked.path}#/{linked.index}, name matches {named.path}#/{named.index}",
+                        "reason": f"links to {linked.path}#/{linked.index}, name matches {named[0].path}#/{named[0].index}",
                     }
                 )
                 continue
-            spool = linked or named
-            if spool is None:
+            rows = same_spool[(_key(linked), linked.container)] if linked else named
+            if not rows:
                 if code:
                     report["unmatched"].append({**label, "reason": why})
                 continue
@@ -433,55 +460,40 @@ def harvest(
                     }
                 )
                 continue
-            here = f"{spool.path}#/{spool.index}"
-            if spool.gtin:
-                if spool.gtin.zfill(14) == code.zfill(14):
-                    report["confirmed"].append({**label, "spool": here})
-                elif gtin_valid(code) and code.zfill(14) not in known:
-                    # Another barcode for a spool OFD already has one for: kept for later.
-                    report["other_gtins"].append({**label, "spool": here, "kept": spool.gtin})
-                else:
-                    report["conflicts"].append(
-                        {**label, "spool": here, "reason": f"the spool already has {spool.gtin}"}
-                    )
+            on = [r for r in rows if r.gtin and r.gtin.zfill(14) == code.zfill(14)]
+            if on:
+                report["confirmed"].append({**label, "spool": f"{on[0].path}#/{on[0].index}"})
                 continue
             elsewhere = known.get(code.zfill(14))
-            if elsewhere and elsewhere != here:
+            if elsewhere:
                 report["conflicts"].append(
-                    {**label, "spool": here, "reason": f"OFD already has it on {elsewhere}"}
+                    {
+                        **label,
+                        "spool": f"{rows[0].path}#/{rows[0].index}",
+                        "reason": f"OFD already has it on {elsewhere}",
+                    }
                 )
                 continue
             candidates.append(
-                Candidate(
-                    spool, code, "link" if linked else "name", handle, title, label["variant"]
-                )
+                Candidate(rows, code, "link" if linked else "name", handle, title, label["variant"])
             )
 
-    # A spool the shop sells under several barcodes (one per region, old and new
-    # packaging or formula) gets one: the current one, else the first the shop lists.
-    # The rest are reported as `other_gtins`, until sizes.json can hold more than one.
+    # Each new barcode fills a row of its spool that has none, the current one first
+    # (else in shop order); the rest get a row of their own.
     by_spool: dict[tuple, list[Candidate]] = {}
-    for c in candidates:  # in shop order
-        by_spool.setdefault((c.spool.path, c.spool.index), []).append(c)
-    kept: list[Candidate] = []
+    for c in candidates:
+        group = by_spool.setdefault((c.rows[0].path, c.rows[0].index), [])
+        if all(c.code != g.code for g in group):
+            group.append(c)
+    planned: list[tuple[Candidate, Spool | None]] = []  # (candidate, row to fill or None)
     for group in by_spool.values():
-        current = [c for c in group if not _OLD.search(c.variant_title or "")] or group
-        kept.append(current[0])
-        for c in group:
-            if c.code != current[0].code:
-                report["other_gtins"].append(
-                    {
-                        "product": c.product,
-                        "variant": c.variant_title,
-                        "gtin": c.code,
-                        "spool": f"{c.spool.path}#/{c.spool.index}",
-                        "kept": current[0].code,
-                    }
-                )
+        group.sort(key=lambda c: bool(_OLD.search(c.variant_title or "")))
+        empty = [r for r in group[0].rows if not r.gtin]
+        planned += [(c, empty.pop(0) if empty else None) for c in group]
 
     # One PR's worth of products, the ones with the most barcodes first.
     counts: dict[str, int] = {}
-    for c in kept:
+    for c, _ in planned:
         counts[c.product] = counts.get(c.product, 0) + 1
     order = sorted(counts, key=lambda h: (-counts[h], h))
     chosen = set(order[:max_products])
@@ -489,15 +501,23 @@ def harvest(
 
     base = TreeReader(root, "HEAD")
     stores = root / "stores"
-    enrichments, gaps = [], []
-    for c in kept:
+    enrichments, gaps, appends = [], [], []
+    next_index: dict[str, int] = {}
+    for c, row in planned:
         if c.product not in chosen:
             continue
         url = f"{shop}/products/{c.product}.js"
         quote = quote_for(details[c.product][1], c.code)
-        pointer = f"/{c.spool.index}/gtin"
+        path = c.rows[0].path
+        if row is None:
+            if path not in next_index:
+                next_index[path] = len(_load(root / path) or [])
+            index = next_index[path]
+        else:
+            index = row.index
+        pointer = f"/{index}/gtin"
         e = {
-            "path": c.spool.path,
+            "path": path,
             "pointer": pointer,
             "value": c.code,
             "source_url": url,
@@ -511,9 +531,14 @@ def harvest(
         if reason:
             report["unverified"].append({**e, "reason": reason})
             continue
-        leaf = Leaf(c.spool.path, pointer, "add", None, c.code, "sizes", "M")
+        if row is None:
+            # A whole new row is a new entry for review, not an automerge proof.
+            next_index[path] += 1
+            appends.append({**e, "copy_of": c.rows[0].index, "proof": "new row"})
+            continue
+        leaf = Leaf(path, pointer, "add", None, c.code, "sizes", "M")
         proof = {
-            "path": c.spool.path,
+            "path": path,
             "pointer": pointer,
             "value": c.code,
             "source_url": url,
@@ -526,14 +551,7 @@ def harvest(
         except Exception as exc:  # the tree may be uncommitted; the proof is advisory here
             e["proof"] = f"not checked ({type(exc).__name__})"
         enrichments.append(e)
-        gaps.append(
-            Gap(
-                c.spool.path,
-                f"/{c.spool.index}",
-                f"{c.spool.colour} {c.spool.weight:g} g",
-                missing=["gtin"],
-            )
-        )
+        gaps.append(Gap(path, f"/{index}", f"{row.colour} {row.weight:g} g", missing=["gtin"]))
 
     report["provable"] = sum(1 for e in enrichments if e.get("proof") == "provable")
     if write:
@@ -541,14 +559,57 @@ def harvest(
         apply(root, enrichments, gaps, apply_report)
         report["applied"] = apply_report["applied"]
         report["rejected"] += apply_report["rejected"]
+        report["added_rows"] = append_rows(root, appends, report)
     else:
         report["applied"] = enrichments
+        report["added_rows"] = appends
     return report
 
 
+def append_rows(root: Path, appends: list[dict], report: dict) -> list[dict]:
+    """Append one row per barcode, each a copy of its spool's row with that GTIN."""
+    key_order = build_key_order_map(SCHEMAS_DIR)
+    added = []
+    by_path: dict[str, list[dict]] = {}
+    for e in appends:
+        by_path.setdefault(e["path"], []).append(e)
+    for path, items in by_path.items():
+        file = root / path
+        text = file.read_text(encoding="utf-8")
+        doc = json.loads(text)
+        baseline = schema_errors(doc, "sizes")
+        changed = False
+        for e in items:
+            row = {k: v for k, v in doc[e["copy_of"]].items() if k not in NOT_COPIED}
+            row["gtin"] = e["value"]
+            candidate = [*doc, row]
+            new_errors = schema_errors(candidate, "sizes") - baseline
+            if new_errors:
+                report["rejected"].append({**e, "reason": f"fails the schema: {min(new_errors)}"})
+                continue
+            e = {**e, "pointer": f"/{len(doc)}/gtin"}
+            doc = candidate
+            changed = True
+            added.append(e)
+        if changed:
+            _write(file, text, doc, "sizes", key_order)
+    return added
+
+
 def pr_body(report: dict) -> str:
-    applied = report["applied"]
-    products = sorted({e["source_url"] for e in applied})
+    applied, added = report["applied"], report["added_rows"]
+    products = sorted({e["source_url"] for e in applied + added})
+
+    def table(items: list[dict]) -> list[str]:
+        return [
+            "| Spool | GTIN | Quote |",
+            "| :--- | :--- | :--- |",
+            *[
+                f"| `{e['path'].removeprefix('data/').removesuffix('/sizes.json')}` {e['pointer']} | {e['value']} | `{e['source_quote']}` |"
+                for e in items
+            ],
+        ]
+
     lines = [
         f"## GTINs for {report['brand']} from its own shop",
         "",
@@ -557,18 +618,18 @@ def pr_body(report: dict) -> str:
         "diameter and refill, with nothing ambiguous written. Each value was re-fetched and "
         "found in its quote.",
         "",
-        f"- **{len(applied)}** GTINs added, {report['provable']} of them passing the automerge proof",
+        f"- **{len(applied)}** GTINs added to spools that had none, {report['provable']} of them passing the automerge proof",
+        *(
+            [
+                f"- **{len(added)}** new spool rows for a spool's other barcodes (another region, "
+                "older packaging): a copy of the spool's row with that GTIN"
+            ]
+            if added
+            else []
+        ),
         f"- {len(report['confirmed'])} already in OFD and confirmed by the shop",
         f"- {len(report['conflicts'])} conflicts and {len(report['rejected'])} rejected barcodes left out (listed below)",
         f"- {len(report['remaining_products'])} more products with barcodes, for the next PR",
-        *(
-            [
-                f"- {len(report['other_gtins'])} more barcodes for spools that got one "
-                "(another region, older packaging or formula), left for when sizes.json can hold several"
-            ]
-            if report["other_gtins"]
-            else []
-        ),
         *(
             [f"- {report['failed_products']} products did not load and were skipped"]
             if report["failed_products"]
@@ -581,12 +642,8 @@ def pr_body(report: dict) -> str:
         "",
         "### Added",
         "",
-        "| Spool | GTIN | Quote |",
-        "| :--- | :--- | :--- |",
-        *[
-            f"| `{e['path'].removeprefix('data/').removesuffix('/sizes.json')}` {e['pointer']} | {e['value']} | `{e['source_quote']}` |"
-            for e in applied
-        ],
+        *table(applied),
+        *(["", "### New rows", "", *table(added)] if added else []),
     ]
     left_out = report["conflicts"] + report["rejected"] + report["unverified"]
     if left_out:
