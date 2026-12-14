@@ -1,0 +1,28 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063540123",
+    "article_number": "FP171-3020",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-rot-3"
+      }
+    ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544886",
+    "article_number": "FPR171-3020",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-red-1"
+      }
+    ]
+  }
+]

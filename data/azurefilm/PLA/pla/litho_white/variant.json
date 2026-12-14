@@ -1,0 +1,8 @@
+{
+  "id": "litho_white",
+  "name": "Litho White",
+  "color_hex": "#E2E2E2",
+  "traits": {
+    "lithophane": true
+  }
+}
