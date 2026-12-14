@@ -3,6 +3,8 @@
     "uuid": "dfef7a92-399e-4019-b23f-6098afd8549e",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "empty_spool_weight": 164
+    "empty_spool_weight": 164,
+    "gtin": "3830063544329",
+    "article_number": "FB171-0000"
   }
 ]

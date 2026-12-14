@@ -3,6 +3,8 @@
     "uuid": "e578a6a1-4ed4-417e-b854-4bd142c0210b",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "empty_spool_weight": 164
+    "empty_spool_weight": 164,
+    "gtin": "3830063542974",
+    "article_number": "FS171-7001"
   }
 ]

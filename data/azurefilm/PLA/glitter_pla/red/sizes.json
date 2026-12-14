@@ -3,6 +3,8 @@
     "uuid": "b771be85-8366-4e68-9af3-baa3ea1f27bd",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "empty_spool_weight": 164
+    "empty_spool_weight": 164,
+    "gtin": "3830063541298",
+    "article_number": "FP171-3020G"
   }
 ]
