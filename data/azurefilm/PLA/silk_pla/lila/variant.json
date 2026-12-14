@@ -1,0 +1,9 @@
+{
+  "id": "lila",
+  "name": "Lila",
+  "color_hex": "#665ED0",
+  "traits": {
+    "silk": true,
+    "recyclable": true
+  }
+}

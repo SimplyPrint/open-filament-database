@@ -1,0 +1,9 @@
+{
+  "id": "royal_sapphire",
+  "name": "Royal Sapphire",
+  "color_hex": "#4058C4",
+  "traits": {
+    "silk": true,
+    "recyclable": true
+  }
+}

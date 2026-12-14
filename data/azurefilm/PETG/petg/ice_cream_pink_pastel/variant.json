@@ -1,0 +1,8 @@
+{
+  "id": "ice_cream_pink_pastel",
+  "name": "Ice Cream Pink Pastel",
+  "color_hex": "#DBA6A6",
+  "traits": {
+    "recyclable": true
+  }
+}

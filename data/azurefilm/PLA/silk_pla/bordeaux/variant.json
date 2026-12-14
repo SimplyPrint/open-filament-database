@@ -1,0 +1,9 @@
+{
+  "id": "bordeaux",
+  "name": "Bordeaux",
+  "color_hex": "#AE3231",
+  "traits": {
+    "silk": true,
+    "recyclable": true
+  }
+}

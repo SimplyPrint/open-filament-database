@@ -1,0 +1,9 @@
+{
+  "id": "yellow",
+  "name": "Yellow",
+  "color_hex": "#F6E229",
+  "traits": {
+    "silk": true,
+    "recyclable": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "banana_yellow_pastel",
+  "name": "Banana Yellow Pastel",
+  "color_hex": "#DDD692",
+  "traits": {
+    "recyclable": true
+  }
+}

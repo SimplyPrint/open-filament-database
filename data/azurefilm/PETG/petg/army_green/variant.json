@@ -1,0 +1,8 @@
+{
+  "id": "army_green",
+  "name": "Army Green",
+  "color_hex": "#55593E",
+  "traits": {
+    "recyclable": true
+  }
+}

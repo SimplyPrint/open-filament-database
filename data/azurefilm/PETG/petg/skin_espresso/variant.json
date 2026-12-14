@@ -1,0 +1,8 @@
+{
+  "id": "skin_espresso",
+  "name": "Skin Espresso",
+  "color_hex": "#432820",
+  "traits": {
+    "recyclable": true
+  }
+}

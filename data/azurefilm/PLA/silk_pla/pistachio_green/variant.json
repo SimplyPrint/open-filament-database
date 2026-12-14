@@ -1,0 +1,9 @@
+{
+  "id": "pistachio_green",
+  "name": "Pistachio Green",
+  "color_hex": "#73BA0B",
+  "traits": {
+    "silk": true,
+    "recyclable": true
+  }
+}

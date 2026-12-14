@@ -1,0 +1,9 @@
+{
+  "id": "cherry_gloss",
+  "name": "Cherry Gloss",
+  "color_hex": "#D84738",
+  "traits": {
+    "silk": true,
+    "recyclable": true
+  }
+}

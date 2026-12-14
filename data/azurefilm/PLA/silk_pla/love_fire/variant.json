@@ -1,0 +1,9 @@
+{
+  "id": "love_fire",
+  "name": "Love Fire",
+  "color_hex": "#C9463B",
+  "traits": {
+    "silk": true,
+    "recyclable": true
+  }
+}
