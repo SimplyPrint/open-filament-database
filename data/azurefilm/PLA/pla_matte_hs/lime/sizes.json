@@ -6,5 +6,19 @@
     "empty_spool_weight": 195,
     "gtin": "3830063544077",
     "article_number": "FM171-1028"
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546712",
+    "article_number": "FMR171-1028",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-matte-hs-refill-lime"
+      }
+    ]
   }
 ]
