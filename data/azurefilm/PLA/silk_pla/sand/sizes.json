@@ -2,6 +2,22 @@
   {
     "uuid": "6c45e7d0-65f0-4a29-a173-949c80fed68e",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "article_number": "FL171-1015",
+    "gtin": "3830063542288"
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547856",
+    "article_number": "FLR171-1015",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-desert-blush"
+      }
+    ]
   }
 ]
