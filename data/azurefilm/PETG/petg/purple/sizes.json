@@ -6,6 +6,7 @@
     "gtin": "3830063548815"
   },
   {
+    "uuid": "e4e89129-53fe-4ba2-9f27-108a11cea45b",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,
