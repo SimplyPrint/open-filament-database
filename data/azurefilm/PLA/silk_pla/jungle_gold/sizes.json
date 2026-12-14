@@ -2,6 +2,8 @@
   {
     "uuid": "322d8400-08ff-49e1-b48e-2ed26ab2fcae",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542325",
+    "article_number": "FL171-1027"
   }
 ]

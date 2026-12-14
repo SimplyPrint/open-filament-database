@@ -3,6 +3,8 @@
     "uuid": "423fcb2a-7873-424f-a7e3-c47b25b11c45",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "empty_spool_weight": 164
+    "empty_spool_weight": 164,
+    "gtin": "3830063541335",
+    "article_number": "FAP171-2008"
   }
 ]
