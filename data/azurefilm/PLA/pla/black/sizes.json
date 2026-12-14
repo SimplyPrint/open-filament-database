@@ -26,6 +26,7 @@
     "article_number": "FPM71-9005"
   },
   {
+    "uuid": "505ff77c-6bb5-46d4-962f-c74d1615fb8e",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

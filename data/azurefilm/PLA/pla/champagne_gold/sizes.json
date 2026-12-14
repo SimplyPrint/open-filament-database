@@ -8,6 +8,7 @@
     "article_number": "FP171-1004"
   },
   {
+    "uuid": "dca160bb-a6b6-4ec8-b309-e31b5d780e46",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

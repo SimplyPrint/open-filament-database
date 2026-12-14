@@ -8,6 +8,7 @@
     "article_number": "FP171-2010"
   },
   {
+    "uuid": "1db97b98-7012-45d1-aec1-8a7c024dabb3",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

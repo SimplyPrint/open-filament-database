@@ -8,6 +8,7 @@
     "article_number": "FP171-6018"
   },
   {
+    "uuid": "02f59a71-8da6-4bd2-8777-3b0070249bef",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

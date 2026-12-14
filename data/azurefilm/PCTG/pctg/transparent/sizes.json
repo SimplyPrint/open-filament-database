@@ -8,6 +8,7 @@
     "article_number": "FC171-0000"
   },
   {
+    "uuid": "c76159da-8e1a-48d4-b82d-d66fe52b3d16",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

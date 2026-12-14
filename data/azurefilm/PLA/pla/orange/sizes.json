@@ -8,6 +8,7 @@
     "article_number": "FP171-2008"
   },
   {
+    "uuid": "82aea13a-90ce-47cb-a22a-663f4df7fb86",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

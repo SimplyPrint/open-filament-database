@@ -8,6 +8,7 @@
     "article_number": "FP171-3005"
   },
   {
+    "uuid": "a0f8ff85-b873-447a-a798-22afdb180163",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

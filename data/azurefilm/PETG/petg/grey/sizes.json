@@ -7,6 +7,7 @@
     "article_number": "FG171-7001"
   },
   {
+    "uuid": "227ec9d0-ff96-43f2-ab97-271c71fa6f8b",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

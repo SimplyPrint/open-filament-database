@@ -8,6 +8,7 @@
     "article_number": "FP171-5015"
   },
   {
+    "uuid": "458a1f56-010a-4c7d-becb-fd9c068ec887",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

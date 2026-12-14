@@ -8,6 +8,7 @@
     "article_number": "FP171-7011"
   },
   {
+    "uuid": "e89d1a05-accc-456c-a313-1696437dd37a",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

@@ -8,6 +8,7 @@
     "article_number": "FP171-4010"
   },
   {
+    "uuid": "7a4201f3-db4c-4f77-b4c5-8bd0ae727ac4",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,
