@@ -3,6 +3,22 @@
     "uuid": "c2b673aa-3842-4317-9ecb-5b9230d66a4b",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "empty_spool_weight": 164
+    "empty_spool_weight": 164,
+    "gtin": "3830063542714",
+    "article_number": "FC171-9005"
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546248",
+    "article_number": "FCR171-9005",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pctg-refill-black"
+      }
+    ]
   }
 ]
