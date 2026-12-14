@@ -8,6 +8,7 @@
     "article_number": "FM171-1015"
   },
   {
+    "uuid": "eff65a5c-7d9a-42db-b1a3-f41f869612b2",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,
