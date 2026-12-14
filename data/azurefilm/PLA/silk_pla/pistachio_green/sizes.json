@@ -1,11 +1,13 @@
 [
   {
+    "uuid": "392a5354-c133-414c-bc9a-37ddd755ea43",
     "filament_weight": 1000,
     "diameter": 1.75,
     "gtin": "3830063542172",
     "article_number": "FL171-6020"
   },
   {
+    "uuid": "c6409861-cf9b-4438-8789-79d8657fc36a",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

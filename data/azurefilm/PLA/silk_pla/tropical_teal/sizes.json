@@ -1,5 +1,6 @@
 [
   {
+    "uuid": "584361c0-8473-4bc4-951e-affa25bd8c40",
     "filament_weight": 1000,
     "diameter": 1.75,
     "gtin": "3830063548914",
@@ -12,6 +13,7 @@
     ]
   },
   {
+    "uuid": "10dbd4af-1946-4863-bd18-a4d933ba1d0a",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,
