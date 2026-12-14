@@ -3,10 +3,11 @@
     "uuid": "28ca88c4-ace3-4c3d-a270-fd1c98fcd86d",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "article_number": "FG171-5018",
-    "gtin": "3830063542097"
+    "gtin": "3830063542097",
+    "article_number": "FG171-5018"
   },
   {
+    "uuid": "0d318407-3461-4e79-bc16-f02ed6c200d1",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

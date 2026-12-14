@@ -3,10 +3,11 @@
     "uuid": "75db7b8b-2dbf-4381-8f32-84dcb202921b",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "article_number": "FG171-5015T",
-    "gtin": "3830063540963"
+    "gtin": "3830063540963",
+    "article_number": "FG171-5015T"
   },
   {
+    "uuid": "e4b90e2c-7d89-4503-92ca-7c6b0153cfb5",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

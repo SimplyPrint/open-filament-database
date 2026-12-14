@@ -3,10 +3,11 @@
     "uuid": "8a76a5aa-0b4a-473a-bd2f-b66341e359f9",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "article_number": "FG171-1021T",
-    "gtin": "3830063540949"
+    "gtin": "3830063540949",
+    "article_number": "FG171-1021T"
   },
   {
+    "uuid": "c4f54249-968a-4a9d-bf97-e0d4753af8fa",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,

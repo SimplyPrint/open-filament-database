@@ -3,10 +3,11 @@
     "uuid": "56b4bd1c-5cf6-4785-90d6-bf3fe7a03f5b",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "article_number": "FG171-3027",
-    "gtin": "3830063542103"
+    "gtin": "3830063542103",
+    "article_number": "FG171-3027"
   },
   {
+    "uuid": "7bca8c56-ace8-4faf-8d3d-e455093ca9b4",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": true,
