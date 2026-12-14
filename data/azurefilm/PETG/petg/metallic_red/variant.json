@@ -1,8 +1,5 @@
 {
   "id": "metallic_red",
   "name": "Metallic Red",
-  "color_hex": "#BD0F2C",
-  "traits": {
-    "recyclable": true
-  }
+  "color_hex": "#BD0F2C"
 }

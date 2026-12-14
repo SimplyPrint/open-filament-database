@@ -1,8 +1,5 @@
 {
   "id": "light_grey",
   "name": "Light Grey",
-  "color_hex": "#CDCDCD",
-  "traits": {
-    "recyclable": true
-  }
+  "color_hex": "#CDCDCD"
 }

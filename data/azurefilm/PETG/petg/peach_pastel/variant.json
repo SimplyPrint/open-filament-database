@@ -1,8 +1,5 @@
 {
   "id": "peach_pastel",
   "name": "Peach Pastel",
-  "color_hex": "#CF877B",
-  "traits": {
-    "recyclable": true
-  }
+  "color_hex": "#CF877B"
 }

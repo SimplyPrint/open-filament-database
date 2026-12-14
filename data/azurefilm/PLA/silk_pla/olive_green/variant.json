@@ -3,7 +3,6 @@
   "name": "Olive Green",
   "color_hex": "#9D884D",
   "traits": {
-    "silk": true,
-    "recyclable": true
+    "silk": true
   }
 }

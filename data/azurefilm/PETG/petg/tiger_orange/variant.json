@@ -1,8 +1,5 @@
 {
   "id": "tiger_orange",
   "name": "Tiger Orange",
-  "color_hex": "#EA010F",
-  "traits": {
-    "recyclable": true
-  }
+  "color_hex": "#EA010F"
 }

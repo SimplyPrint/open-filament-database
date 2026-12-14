@@ -3,7 +3,6 @@
   "name": "Dark Green",
   "color_hex": "#6ADA7F",
   "traits": {
-    "silk": true,
-    "recyclable": true
+    "silk": true
   }
 }

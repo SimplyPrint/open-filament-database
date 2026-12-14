@@ -1,8 +1,5 @@
 {
   "id": "skin_cappuccino",
   "name": "Skin Cappuccino",
-  "color_hex": "#924F3D",
-  "traits": {
-    "recyclable": true
-  }
+  "color_hex": "#924F3D"
 }

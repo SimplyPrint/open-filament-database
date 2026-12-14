@@ -3,7 +3,6 @@
   "name": "Graphite Grey",
   "color_hex": "#7C736F",
   "traits": {
-    "silk": true,
-    "recyclable": true
+    "silk": true
   }
 }

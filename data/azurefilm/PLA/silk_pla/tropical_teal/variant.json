@@ -3,7 +3,6 @@
   "name": "Tropical Teal",
   "color_hex": "#3ACFCD",
   "traits": {
-    "silk": true,
-    "recyclable": true
+    "silk": true
   }
 }

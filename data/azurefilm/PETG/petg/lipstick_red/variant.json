@@ -1,8 +1,5 @@
 {
   "id": "lipstick_red",
   "name": "Lipstick Red",
-  "color_hex": "#E80C22",
-  "traits": {
-    "recyclable": true
-  }
+  "color_hex": "#E80C22"
 }

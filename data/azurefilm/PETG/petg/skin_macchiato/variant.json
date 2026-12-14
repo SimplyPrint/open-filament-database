@@ -1,8 +1,5 @@
 {
   "id": "skin_macchiato",
   "name": "Skin Macchiato",
-  "color_hex": "#70512E",
-  "traits": {
-    "recyclable": true
-  }
+  "color_hex": "#70512E"
 }

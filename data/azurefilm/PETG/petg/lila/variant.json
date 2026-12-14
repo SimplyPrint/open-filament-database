@@ -1,8 +1,5 @@
 {
   "id": "lila",
   "name": "Lila",
-  "color_hex": "#665ED0",
-  "traits": {
-    "recyclable": true
-  }
+  "color_hex": "#665ED0"
 }

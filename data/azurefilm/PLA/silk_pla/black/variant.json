@@ -3,7 +3,6 @@
   "name": "Black",
   "color_hex": "#323336",
   "traits": {
-    "silk": true,
-    "recyclable": true
+    "silk": true
   }
 }

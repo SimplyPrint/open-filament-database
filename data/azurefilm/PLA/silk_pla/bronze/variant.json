@@ -3,7 +3,6 @@
   "name": "Bronze",
   "color_hex": "#CC7141",
   "traits": {
-    "silk": true,
-    "recyclable": true
+    "silk": true
   }
 }

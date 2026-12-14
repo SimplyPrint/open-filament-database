@@ -3,7 +3,6 @@
   "name": "Love Fire",
   "color_hex": "#C9463B",
   "traits": {
-    "silk": true,
-    "recyclable": true
+    "silk": true
   }
 }

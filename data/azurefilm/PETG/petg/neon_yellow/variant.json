@@ -3,7 +3,6 @@
   "name": "Neon Yellow",
   "color_hex": "#FFED29",
   "traits": {
-    "recyclable": true,
     "neon": true
   }
 }

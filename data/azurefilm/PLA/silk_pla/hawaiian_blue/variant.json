@@ -3,7 +3,6 @@
   "name": "Hawaiian Blue",
   "color_hex": "#89DEDB",
   "traits": {
-    "silk": true,
-    "recyclable": true
+    "silk": true
   }
 }

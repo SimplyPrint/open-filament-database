@@ -1,8 +1,5 @@
 {
   "id": "medium_grey",
   "name": "Medium Grey",
-  "color_hex": "#C1C2B8",
-  "traits": {
-    "recyclable": true
-  }
+  "color_hex": "#C1C2B8"
 }
