@@ -1,0 +1,10 @@
+{
+  "id": "desert_tan",
+  "name": "Desert Tan",
+  "color_hex": "#DCCAA9",
+  "discontinued": false,
+  "traits": {
+    "bio_based": true,
+    "matte": true
+  }
+}

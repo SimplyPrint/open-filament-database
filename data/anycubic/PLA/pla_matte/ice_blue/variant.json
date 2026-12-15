@@ -1,0 +1,10 @@
+{
+  "id": "ice_blue",
+  "name": "Ice Blue",
+  "color_hex": "#8AD8ED",
+  "discontinued": false,
+  "traits": {
+    "bio_based": true,
+    "matte": true
+  }
+}

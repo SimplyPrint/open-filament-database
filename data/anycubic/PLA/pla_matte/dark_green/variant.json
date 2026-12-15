@@ -1,0 +1,10 @@
+{
+  "id": "dark_green",
+  "name": "Dark Green",
+  "color_hex": "#68724D",
+  "discontinued": false,
+  "traits": {
+    "bio_based": true,
+    "matte": true
+  }
+}

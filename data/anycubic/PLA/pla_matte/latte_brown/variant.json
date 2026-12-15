@@ -1,0 +1,10 @@
+{
+  "id": "latte_brown",
+  "name": "Latte Brown",
+  "color_hex": "#E2C6A5",
+  "discontinued": false,
+  "traits": {
+    "bio_based": true,
+    "matte": true
+  }
+}

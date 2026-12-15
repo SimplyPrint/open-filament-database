@@ -1,0 +1,10 @@
+{
+  "id": "orange",
+  "name": "Orange",
+  "color_hex": "#FF9351",
+  "discontinued": false,
+  "traits": {
+    "bio_based": true,
+    "matte": true
+  }
+}
