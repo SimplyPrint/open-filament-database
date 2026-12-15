@@ -31,5 +31,18 @@
         "url": "https://www.3djake.com/bambu-lab/pla-basic-black?sai=23939"
       }
     ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "gtin": "850076167455",
+    "article_number": "10101",
+    "purchase_links": [
+      {
+        "store_id": "bblstore",
+        "url": "https://us.store.bambulab.com/products/pla-basic-filament?id=40988815556744"
+      }
+    ]
   }
 ]
