@@ -30,5 +30,16 @@
     "filament_weight": 1000,
     "diameter": 2.85,
     "gtin": "8595632800378"
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "8595632800361",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-vertigo-grey-1kg?variant=54311650492742"
+      }
+    ]
   }
 ]
