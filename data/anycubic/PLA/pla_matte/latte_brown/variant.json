@@ -4,7 +4,7 @@
   "color_hex": "#E2C6A5",
   "discontinued": false,
   "traits": {
-    "bio_based": true,
+    "bio_based": false,
     "matte": true
   }
 }
