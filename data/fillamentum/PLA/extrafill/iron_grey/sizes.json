@@ -1,0 +1,24 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "8595632800439",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-iron-grey-1kg?variant=54311943799110"
+      }
+    ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 2.85,
+    "gtin": "8595632836780",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-iron-grey-1kg?variant=56949296759110"
+      }
+    ]
+  }
+]

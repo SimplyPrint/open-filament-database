@@ -1,0 +1,26 @@
+[
+  {
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "empty_spool_weight": 230,
+    "gtin": "8595632811121",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-concrete-grey?variant=941560339"
+      }
+    ]
+  },
+  {
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "empty_spool_weight": 230,
+    "gtin": "8595632812128",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-concrete-grey?variant=941560343"
+      }
+    ]
+  }
+]

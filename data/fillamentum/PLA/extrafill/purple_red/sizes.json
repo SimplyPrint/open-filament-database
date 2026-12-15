@@ -1,0 +1,25 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "8595632800538",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-purple-red-1kg?variant=54311865975110"
+      }
+    ]
+  },
+  {
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "empty_spool_weight": 230,
+    "gtin": "8595632814375",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-purple-red?variant=28949517126"
+      }
+    ]
+  }
+]

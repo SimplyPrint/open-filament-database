@@ -1,0 +1,26 @@
+[
+  {
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "empty_spool_weight": 230,
+    "gtin": "8595632811077",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-cobalt-blue?variant=929491331"
+      }
+    ]
+  },
+  {
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "empty_spool_weight": 230,
+    "gtin": "8595632812074",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-cobalt-blue?variant=929491335"
+      }
+    ]
+  }
+]

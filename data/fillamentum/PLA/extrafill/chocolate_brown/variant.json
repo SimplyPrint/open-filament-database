@@ -1,0 +1,11 @@
+{
+  "id": "chocolate_brown",
+  "name": "Chocolate Brown",
+  "color_hex": "#442F29",
+  "color_standards": {
+    "ral": "8017"
+  },
+  "traits": {
+    "bio_based": true
+  }
+}

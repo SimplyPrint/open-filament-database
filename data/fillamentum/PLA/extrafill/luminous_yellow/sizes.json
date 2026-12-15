@@ -1,0 +1,14 @@
+[
+  {
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "empty_spool_weight": 230,
+    "gtin": "8595632814122",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-luminous-yellow?variant=929526059"
+      }
+    ]
+  }
+]

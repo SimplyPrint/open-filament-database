@@ -1,0 +1,12 @@
+{
+  "id": "luminous_green",
+  "name": "Luminous Green",
+  "color_hex": "#00B51A",
+  "color_standards": {
+    "ral": "6038"
+  },
+  "traits": {
+    "bio_based": true,
+    "neon": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "pearl_ruby_red",
+  "name": "Pearl Ruby Red",
+  "color_hex": "#711521",
+  "color_standards": {
+    "ral": "3032"
+  },
+  "traits": {
+    "bio_based": true,
+    "pearlescent": true
+  }
+}
