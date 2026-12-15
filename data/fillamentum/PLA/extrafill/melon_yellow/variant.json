@@ -4,8 +4,5 @@
   "color_hex": "#FF9B00",
   "color_standards": {
     "ral": "1028"
-  },
-  "traits": {
-    "bio_based": true
   }
 }

@@ -2,7 +2,6 @@
   {
     "filament_weight": 750,
     "diameter": 1.75,
-    "empty_spool_weight": 230,
     "gtin": "8595632811039",
     "purchase_links": [
       {
@@ -14,7 +13,6 @@
   {
     "filament_weight": 750,
     "diameter": 2.85,
-    "empty_spool_weight": 230,
     "gtin": "8595632812036",
     "purchase_links": [
       {
