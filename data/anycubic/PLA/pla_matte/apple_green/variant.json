@@ -1,4 +1,5 @@
 {
+  "uuid": "0733bb25-fded-4f85-b7ca-eb3f2f670f2f",
   "id": "apple_green",
   "name": "Apple Green",
   "color_hex": "#B9E972",
@@ -7,12 +8,3 @@
     "matte": true
   }
 }
-
-
-
-
-
-
-
-
-

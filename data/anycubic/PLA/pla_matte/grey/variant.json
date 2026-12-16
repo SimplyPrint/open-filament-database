@@ -1,4 +1,5 @@
 {
+  "uuid": "3f9a693d-c7b2-4b39-8313-f894af9ad4ba",
   "id": "grey",
   "name": "Grey",
   "color_hex": "#8E939B",
@@ -7,12 +8,3 @@
     "matte": true
   }
 }
-
-
-
-
-
-
-
-
-

@@ -1,4 +1,5 @@
 {
+  "uuid": "974d7843-ca81-4ba1-b0e3-5a7df1b4b7ce",
   "id": "orange",
   "name": "Orange",
   "color_hex": "#FF9351",
@@ -7,12 +8,3 @@
     "matte": true
   }
 }
-
-
-
-
-
-
-
-
-
