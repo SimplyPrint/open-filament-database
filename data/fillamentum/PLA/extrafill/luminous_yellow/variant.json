@@ -1,0 +1,11 @@
+{
+  "id": "luminous_yellow",
+  "name": "Luminous Yellow",
+  "color_hex": "#FFFF00",
+  "color_standards": {
+    "ral": "1026"
+  },
+  "traits": {
+    "neon": true
+  }
+}

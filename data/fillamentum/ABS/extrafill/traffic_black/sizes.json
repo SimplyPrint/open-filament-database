@@ -1,0 +1,46 @@
+[
+  {
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632811022",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-black?variant=941569595"
+      }
+    ]
+  },
+  {
+    "filament_weight": 2500,
+    "diameter": 1.75,
+    "gtin": "8595632811183",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-black?variant=29540528652386"
+      }
+    ]
+  },
+  {
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632812029",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-black?variant=941569599"
+      }
+    ]
+  },
+  {
+    "filament_weight": 2500,
+    "diameter": 2.85,
+    "gtin": "8595632812180",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-black?variant=29540528783458"
+      }
+    ]
+  }
+]

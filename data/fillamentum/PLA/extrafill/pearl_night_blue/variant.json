@@ -1,0 +1,11 @@
+{
+  "id": "pearl_night_blue",
+  "name": "Pearl Night Blue",
+  "color_hex": "#102C54",
+  "color_standards": {
+    "ral": "5026"
+  },
+  "traits": {
+    "pearlescent": true
+  }
+}

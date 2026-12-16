@@ -1,0 +1,11 @@
+{
+  "id": "luminous_orange",
+  "name": "Luminous Orange",
+  "color_hex": "#FF4912",
+  "color_standards": {
+    "ral": "2005"
+  },
+  "traits": {
+    "neon": true
+  }
+}

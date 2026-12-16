@@ -1,0 +1,24 @@
+[
+  {
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632811039",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-yellow?variant=941566063"
+      }
+    ]
+  },
+  {
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632812036",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-yellow?variant=941566067"
+      }
+    ]
+  }
+]

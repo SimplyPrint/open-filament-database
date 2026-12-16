@@ -1,0 +1,24 @@
+[
+  {
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632811114",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-turquoise-green?variant=941559615"
+      }
+    ]
+  },
+  {
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632812111",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-turquoise-green?variant=941559619"
+      }
+    ]
+  }
+]
