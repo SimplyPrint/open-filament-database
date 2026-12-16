@@ -4,16 +4,18 @@ name: Update Slicer Profiles
 #
 # - Slicers already in the schemas' `slicer_key` enum: the mapping is pushed straight to
 #   main, with [skip ci] so style_data and the push checks don't restart.
-# - A slicer slicer-profiles-db has just added: it gets a pull request with the schema
-#   change and that slicer's mappings. Until that PR is merged, none of it is on main.
+# - New slicers, not in that enum yet: they get a pull request with the schema change and
+#   their mappings. Until that PR is merged, none of it is on main.
 #
 # BRANCH: the PR always comes from `bot/slicer-mappings`. A run with a different change
 # from the open PR's rebuilds the branch from main and force-pushes, so edits pushed to
 # it by hand are overwritten. A run with the same change pushes nothing (unless the PR
 # conflicts with main) and only refreshes the title and description: a new commit would
 # re-run every check for nothing. When there is no new slicer, an open PR is closed.
-# Closing the PR unmerged turns that slicer down: later runs don't open it again. Reopen
-# the PR to change your mind.
+#
+# DECLINING: closing the PR unmerged turns down every slicer named in its title, and later
+# runs leave those out. To change your mind, reopen the PR, or take the slicer out of the
+# closed PR's title if GitHub won't reopen it (a later PR has reused the branch).
 #
 # TOKEN: both go out as the repo bot (repo variable OFD_REPO_BOT_APP_ID, secret
 # OFD_REPO_BOT_PRIVATE_KEY). It is the bypass actor of the ruleset that requires
@@ -125,13 +127,28 @@ jobs:
                 id: sync
                 if: ${{ !cancelled() && steps.map.conclusion != 'skipped' }}
                 env:
+                    GH_TOKEN: ${{ steps.bot.outputs.token || github.token }}
                     BASE: ${{ github.event.repository.default_branch }}
                 run: |
                     set -euo pipefail
                     git fetch -q --depth=1 origin "$BASE"
                     git reset -q --hard FETCH_HEAD
+
+                    # Slicers named in the title of a PR that was closed without merging.
+                    # --head matches the branch name only, so leave out PRs from forks.
+                    declined=$(gh pr list --head "$BRANCH" --base "$BASE" --state closed --limit 1000 \
+                        --json title,mergedAt,isCrossRepository --jq '
+                            [.[] | select(.mergedAt == null and (.isCrossRepository | not)).title
+                                | select(startswith("Add new slicer: ")) | ltrimstr("Add new slicer: ")
+                                | split(",")[] | gsub("\\s"; "")] | unique')
+                    if [ "$declined" != "[]" ]; then
+                        echo "::notice::Leaving out slicers from PRs closed without merging, unless the schemas already have them: $declined"
+                    fi
+                    jq --argjson declined "$declined" '.engines |= with_entries(select(.key | IN($declined[]) | not))' \
+                        slicer-profiles-db/engines.lock.json > "$RUNNER_TEMP/engines.lock.json"
+
                     python -m ofd script sync_slicer_keys --json \
-                        --engines slicer-profiles-db/engines.lock.json | tee "$RUNNER_TEMP/sync.json"
+                        --engines "$RUNNER_TEMP/engines.lock.json" | tee "$RUNNER_TEMP/sync.json"
 
             -   name: Open or update the pull request for a new slicer
                 if: ${{ !cancelled() && steps.sync.conclusion == 'success' }}
@@ -155,7 +172,7 @@ jobs:
                         echo "No new slicer."
                         if [ -n "$existing" ]; then
                             gh pr close "$existing" --delete-branch \
-                                --comment "Main already has every slicer slicer-profiles-db knows, so this PR is no longer needed." \
+                                --comment "There are no new slicers left to add, so this PR is no longer needed." \
                                 || echo "::warning::Could not close PR #$existing."
                         fi
                         exit 0
@@ -163,17 +180,6 @@ jobs:
 
                     names=$(printf '%s\n' "$added" | sed 's/.*/`&`/' | paste -sd, | sed 's/,/, /g')
                     title="Add new slicer: $(printf '%s\n' "$added" | paste -sd, | sed 's/,/, /g')"
-
-                    if [ -z "$existing" ]; then
-                        declined=$(gh pr list --head "$BRANCH" --base "$BASE" --state closed --limit 100 \
-                            --json number,title,mergedAt,isCrossRepository \
-                            | jq -r --arg title "$title" \
-                                'map(select(.title == $title and .mergedAt == null and (.isCrossRepository | not))) | .[0].number // empty')
-                        if [ -n "$declined" ]; then
-                            echo "::notice::PR #$declined ($title) was closed without merging; not opening it again. Reopen it to add the slicer."
-                            exit 0
-                        fi
-                    fi
 
                     # Unquoted on purpose: one argument per slicer.
                     slicer-profiles-db ofd-map --ofd-path data --store slicer-profiles-db/profiles --slicer $added
