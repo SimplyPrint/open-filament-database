@@ -1,4 +1,5 @@
 {
+  "uuid": "01125429-7c16-466f-81ba-73c4e0cf76fa",
   "id": "petg_regular",
   "name": "PETG Regular",
   "diameter_tolerance": 0.05,
@@ -11,24 +12,24 @@
   "discontinued": false,
   "mechanical": [
     {
-      "direction": "unknown",
       "property": "tensile_strength",
-      "retrieved": "2026-12-13",
-      "source_quote": "Tensile Strength (N/mm2)\n49 MPa",
+      "direction": "unknown",
+      "value": 49,
+      "unit": "MPa",
       "source_type": "secondary",
       "source_url": "https://www.microcenter.com/product/503779/inland-175mm-petg-3d-printer-filament-1kg-(22-lbs)-cardboard-spool-red",
-      "unit": "MPa",
-      "value": 49
+      "source_quote": "Tensile Strength (N/mm2)\n49 MPa",
+      "retrieved": "2026-12-13"
     },
     {
-      "direction": "unknown",
       "property": "elongation_at_break",
-      "retrieved": "2026-12-13",
-      "source_quote": "Elongation at Break (%)\n228%",
+      "direction": "unknown",
+      "value": 228,
+      "unit": "%",
       "source_type": "secondary",
       "source_url": "https://www.microcenter.com/product/503779/inland-175mm-petg-3d-printer-filament-1kg-(22-lbs)-cardboard-spool-red",
-      "unit": "%",
-      "value": 228
+      "source_quote": "Elongation at Break (%)\n228%",
+      "retrieved": "2026-12-13"
     }
   ]
 }
