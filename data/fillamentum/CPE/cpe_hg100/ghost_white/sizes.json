@@ -6,8 +6,8 @@
     "spool_refill": false,
     "empty_spool_weight": 250,
     "spool_core_diameter": 100,
-    "discontinued": false,
     "gtin": "8595632830221",
+    "discontinued": false,
     "purchase_links": [
       {
         "store_id": "fillamentum",
@@ -16,6 +16,7 @@
     ]
   },
   {
+    "uuid": "66f6c4a5-fa74-40e3-ac2c-e3310fd627b0",
     "filament_weight": 750,
     "diameter": 2.85,
     "gtin": "8595632831228",
