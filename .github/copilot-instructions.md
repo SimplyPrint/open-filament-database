@@ -73,9 +73,10 @@ WebUI architecture rules are in `webui/AGENTS.md`.
   it: **add the gate to any new scheduled workflow or job.**
 - **`update_profiles.yaml`** (daily) refreshes slicer-profile mappings with the external
   [`slicer-profiles-db`](https://github.com/SimplyPrint/slicer-profiles-db) tool
-  (`slicer-profiles-db ofd-map`) and opens one PR from `bot/slicer-mappings`. That
-  branch is rebuilt and force-pushed when the mapping changes, so hand edits to it are
-  lost. There is no in-repo `load_profiles` script.
+  (`slicer-profiles-db ofd-map`) and pushes them straight to `main`. Only a slicer new to
+  the schemas gets a PR, from `bot/slicer-mappings`, with its schema key and mappings.
+  That branch is rebuilt and force-pushed when its content changes, so hand edits to it
+  are lost. There is no in-repo `load_profiles` script.
 - **Slicer keys:** the `slicer_key` enum in the filament, material and material_aio
   schemas is appended to by `ofd script sync_slicer_keys` in that workflow. Never edit
   it by hand; only the display names in `slicer_key.x-labels` are hand-written.

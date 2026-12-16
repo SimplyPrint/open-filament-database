@@ -1,27 +1,28 @@
 name: Update Slicer Profiles
 
-# Maps filaments to slicer profiles with SimplyPrint/slicer-profiles-db and opens (or
-# refreshes) one pull request with the result, instead of pushing to main.
+# Maps filaments to slicer profiles with SimplyPrint/slicer-profiles-db:
 #
-# BRANCH: the PR always comes from `bot/slicer-mappings`. A run with a different
-# mapping from the open PR's rebuilds the branch from main and force-pushes, so edits
-# pushed to it by hand are overwritten. A run with the same mapping pushes nothing
-# (unless the PR conflicts with main) and only refreshes the description: a new
-# commit would reset brand sign-off approvals and re-run every check for nothing.
-# When a run finds nothing left to change, it closes the open PR.
+# - Slicers already in the schemas' `slicer_key` enum: the mapping is pushed straight to
+#   main, with [skip ci] so style_data and the push checks don't restart.
+# - New slicers, not in that enum yet: they get a pull request with the schema change and
+#   their mappings. Until that PR is merged, none of it is on main.
 #
-# TOKEN: the PR is opened as the repo bot (repo variable OFD_REPO_BOT_APP_ID, secret
-# OFD_REPO_BOT_PRIVATE_KEY), as enrich.yaml does: a PR opened with GitHub Actions' own
-# token starts no workflows, so validation would not run on it. Without the app the PR
-# is opened with GitHub Actions' token and a note to close and reopen it, which needs
+# BRANCH: the PR always comes from `bot/slicer-mappings`. A run with a different change
+# from the open PR's rebuilds the branch from main and force-pushes, so edits pushed to
+# it by hand are overwritten. A run with the same change pushes nothing (unless the PR
+# conflicts with main) and only refreshes the title and description: a new commit would
+# re-run every check for nothing. When there is no new slicer, an open PR is closed.
+#
+# DECLINING: closing the PR unmerged turns down every slicer named in its title, and later
+# runs leave those out. To change your mind, reopen the PR, or take the slicer out of the
+# closed PR's title if GitHub won't reopen it (a later PR has reused the branch).
+#
+# TOKEN: both go out as the repo bot (repo variable OFD_REPO_BOT_APP_ID, secret
+# OFD_REPO_BOT_PRIVATE_KEY). It is the bypass actor of the ruleset that requires
+# `Brand sign-off` on main, which GitHub Actions' own token cannot bypass, and a PR
+# opened with GitHub Actions' token starts no workflows, so validation would not run on
+# it. Without the app, the PR gets a note to close and reopen it, and opening it needs
 # the repo setting "Allow GitHub Actions to create and approve pull requests".
-#
-# FALLBACK: if the branch cannot be pushed or the PR cannot be opened or updated, the
-# run commits the mapping straight to main instead, as this workflow did before it
-# opened PRs (with [skip ci], so style_data and the push checks don't restart). That
-# is a plain push: if main moved during the run it is refused and the job fails, and
-# the next run starts over. It also needs a token allowed to push to main past the
-# `Brand sign-off` ruleset, i.e. the repo bot's.
 #
 # MAINTAINER (optional): repo variable OFD_MAINTAINER, a GitHub login (`octocat` or
 # `@octocat`) or team (`org/team`); several separated by spaces or commas. The PR body
@@ -75,19 +76,82 @@ jobs:
             -   name: Install dependencies
                 run: pip install -r requirements.txt
 
-            # Before ofd-map: a slicer slicer-profiles-db has just added must be in the
-            # schemas' slicer_key enum before data gets slicer_settings for it. Both go
-            # in the same commit, so the PR never holds data its own schemas reject.
-            -   name: Sync slicer keys into the schemas
+            # Only slicers the schemas on main already list, so main never holds data its own
+            # schemas reject. Slicers upstream has dropped stay in the enum, but ofd-map
+            # refuses them, hence the intersection with engines.lock.json.
+            -   name: Map known slicers and push to main
+                id: map
+                env:
+                    BASE: ${{ github.event.repository.default_branch }}
                 run: |
-                    set -o pipefail
+                    set -euo pipefail
+                    ATTEMPTS=3
+                    for attempt in $(seq 1 "$ATTEMPTS"); do
+                        known=$(jq -r --slurpfile lock slicer-profiles-db/engines.lock.json \
+                            '.definitions.slicer_key.enum[] | select(. as $key | $lock[0].engines | has($key))' \
+                            schemas/filament_schema.json)
+                        if [ -z "$known" ]; then
+                            echo "::error::No slicer is in both the schemas and engines.lock.json."
+                            exit 1
+                        fi
+                        # Unquoted on purpose: one argument per slicer.
+                        slicer-profiles-db ofd-map --ofd-path data --store slicer-profiles-db/profiles --slicer $known
+                        # [skip ci] also skips style_data.yaml, so style here.
+                        python -m ofd script style_data
+
+                        git add data/
+                        if git diff --cached --quiet; then
+                            echo "Main already has every mapping for the known slicers."
+                            exit 0
+                        fi
+
+                        # [skip ci] means no check runs on this commit, so check it here.
+                        python -m ofd validate --json-files
+
+                        git commit -q -m "Update slicer mappings [skip ci]"
+                        if git push -q origin "HEAD:refs/heads/$BASE"; then
+                            echo "Pushed to $BASE on attempt $attempt/$ATTEMPTS."
+                            exit 0
+                        fi
+
+                        echo "::warning::Push to $BASE rejected (attempt $attempt/$ATTEMPTS). Re-syncing and mapping again."
+                        git fetch -q --depth=1 origin "$BASE"
+                        git reset -q --hard FETCH_HEAD
+                    done
+                    echo "::error::Could not push the mapping to $BASE in $ATTEMPTS attempts."
+                    exit 1
+
+            # Starts over from main, so a new slicer reaches main only through the PR below,
+            # and still gets its PR when the push above failed (the job fails either way).
+            -   name: Sync slicer keys into the schemas
+                id: sync
+                if: ${{ !cancelled() && steps.map.conclusion != 'skipped' }}
+                env:
+                    GH_TOKEN: ${{ steps.bot.outputs.token || github.token }}
+                    BASE: ${{ github.event.repository.default_branch }}
+                run: |
+                    set -euo pipefail
+                    git fetch -q --depth=1 origin "$BASE"
+                    git reset -q --hard FETCH_HEAD
+
+                    # Slicers named in the title of a PR that was closed without merging.
+                    # --head matches the branch name only, so leave out PRs from forks.
+                    declined=$(gh pr list --head "$BRANCH" --base "$BASE" --state closed --limit 1000 \
+                        --json title,mergedAt,isCrossRepository --jq '
+                            [.[] | select(.mergedAt == null and (.isCrossRepository | not)).title
+                                | select(startswith("Add new slicer: ")) | ltrimstr("Add new slicer: ")
+                                | split(",")[] | gsub("\\s"; "")] | unique')
+                    if [ "$declined" != "[]" ]; then
+                        echo "::notice::Leaving out slicers from PRs closed without merging, unless the schemas already have them: $declined"
+                    fi
+                    jq --argjson declined "$declined" '.engines |= with_entries(select(.key | IN($declined[]) | not))' \
+                        slicer-profiles-db/engines.lock.json > "$RUNNER_TEMP/engines.lock.json"
+
                     python -m ofd script sync_slicer_keys --json \
-                        --engines slicer-profiles-db/engines.lock.json | tee "$RUNNER_TEMP/sync.json"
+                        --engines "$RUNNER_TEMP/engines.lock.json" | tee "$RUNNER_TEMP/sync.json"
 
-            -   name: Map filaments to slicer profiles
-                run: slicer-profiles-db ofd-map --ofd-path data --store slicer-profiles-db/profiles
-
-            -   name: Open or update the pull request
+            -   name: Open or update the pull request for a new slicer
+                if: ${{ !cancelled() && steps.sync.conclusion == 'success' }}
                 env:
                     GH_TOKEN: ${{ steps.bot.outputs.token || github.token }}
                     USING_APP: ${{ steps.bot.outputs.token != '' }}
@@ -95,20 +159,31 @@ jobs:
                     MAINTAINER: ${{ vars.OFD_MAINTAINER }}
                 run: |
                     set -euo pipefail
-                    # Failing to look the PR up must not stop the run: the fallback below
-                    # still commits to main.
-                    existing=$(gh pr list --head "$BRANCH" --base "$BASE" --state open --json number --jq '.[0].number // empty' || true)
+                    # --head matches the branch name only, so leave out PRs from forks.
+                    existing=$(gh pr list --head "$BRANCH" --base "$BASE" --state open --json number,isCrossRepository \
+                        --jq 'map(select(.isCrossRepository | not)) | .[0].number // empty')
 
-                    git add data/ schemas/
-                    if git diff --cached --quiet; then
-                        echo "Nothing to change."
+                    added=$(jq -r '.added[]' "$RUNNER_TEMP/sync.json")
+                    if [ -z "$added" ]; then
+                        if ! git diff --quiet -- schemas/; then
+                            echo "::error::The schemas' slicer_key lists differ from each other. Run 'ofd script sync_slicer_keys' and commit the result."
+                            exit 1
+                        fi
+                        echo "No new slicer."
                         if [ -n "$existing" ]; then
                             gh pr close "$existing" --delete-branch \
-                                --comment "Main already has every mapping slicer-profiles-db produces today, so this PR is no longer needed." \
+                                --comment "There are no new slicers left to add, so this PR is no longer needed." \
                                 || echo "::warning::Could not close PR #$existing."
                         fi
                         exit 0
                     fi
+
+                    names=$(printf '%s\n' "$added" | sed 's/.*/`&`/' | paste -sd, | sed 's/,/, /g')
+                    title="Add new slicer: $(printf '%s\n' "$added" | paste -sd, | sed 's/,/, /g')"
+
+                    # Unquoted on purpose: one argument per slicer.
+                    slicer-profiles-db ofd-map --ofd-path data --store slicer-profiles-db/profiles --slicer $added
+                    git add data/ schemas/
 
                     # Only well-formed logins and org/team names are mentioned; anything
                     # else in the variable is reported and left out of the PR.
@@ -125,16 +200,13 @@ jobs:
 
                     files=$(git diff --cached --name-only)
                     file_count=$(printf '%s\n' "$files" | wc -l)
-                    added=$(jq -r '.added // [] | map("`" + . + "`") | join(", ")' "$RUNNER_TEMP/sync.json")
                     upstream=$(git -C slicer-profiles-db rev-parse --short HEAD)
 
                     {
-                        echo "Daily slicer profile mappings from [slicer-profiles-db](https://github.com/SimplyPrint/slicer-profiles-db/tree/$upstream) (\`$upstream\`), made by \`slicer-profiles-db ofd-map\`."
+                        echo "[slicer-profiles-db](https://github.com/SimplyPrint/slicer-profiles-db/tree/$upstream) (\`$upstream\`) has a new slicer: $names. This adds it to the schemas' \`slicer_key\` enum, along with its filament mappings from \`slicer-profiles-db ofd-map\`."
                         echo
-                        if [ -n "$added" ]; then
-                            echo "**New slicers** added to the schemas' \`slicer_key\` enum by \`ofd script sync_slicer_keys\`: $added. Consider adding display names for them under \`slicer_key.x-labels\`."
-                            echo
-                        fi
+                        echo "Consider adding a display name under \`slicer_key.x-labels\` once this is merged."
+                        echo
                         echo "<details><summary>$file_count changed file(s)</summary>"
                         echo
                         printf '%s\n' "$files" | head -200 | sed 's/^/- `/; s/$/`/'
@@ -166,36 +238,17 @@ jobs:
                         fi
                     fi
 
-                    open_pr() {
-                        if [ "$same_as_pr" = true ]; then
-                            gh pr edit "$existing" --body-file "$RUNNER_TEMP/body.md" || return 1
-                            echo "PR #$existing already has this mapping; refreshed its description only."
-                            return 0
-                        fi
-                        git push -q --force origin "HEAD:refs/heads/$BRANCH" || return 1
-                        if [ -n "$existing" ]; then
-                            gh pr edit "$existing" --body-file "$RUNNER_TEMP/body.md" || return 1
-                            echo "Updated PR #$existing"
-                        else
-                            gh pr create --base "$BASE" --head "$BRANCH" \
-                                --title "Update slicer mappings" --body-file "$RUNNER_TEMP/body.md" || return 1
-                        fi
-                    }
-
-                    git commit -q -m "Update slicer mappings"
-                    if open_pr; then
+                    if [ "$same_as_pr" = true ]; then
+                        gh pr edit "$existing" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+                        echo "PR #$existing already has this change; refreshed its title and description only."
                         exit 0
                     fi
 
-                    echo "::warning::Could not open or update the pull request; committing the mapping to $BASE directly instead."
-                    git commit -q --amend -m "Update slicer mappings [skip ci]"
-                    git push -q origin "HEAD:refs/heads/$BASE"
-                    echo "Committed to $BASE."
-                    # The mapping is on main now, so a PR or branch left from an earlier run is stale.
+                    git commit -q -m "$title"
+                    git push -q --force origin "HEAD:refs/heads/$BRANCH"
                     if [ -n "$existing" ]; then
-                        gh pr close "$existing" --delete-branch \
-                            --comment "This run could not update this PR, so it committed the mapping to $BASE directly." \
-                            || echo "::warning::Could not close PR #$existing."
+                        gh pr edit "$existing" --title "$title" --body-file "$RUNNER_TEMP/body.md"
+                        echo "Updated PR #$existing"
                     else
-                        git push -q origin --delete "$BRANCH" 2>/dev/null || true
+                        gh pr create --base "$BASE" --head "$BRANCH" --title "$title" --body-file "$RUNNER_TEMP/body.md"
                     fi
