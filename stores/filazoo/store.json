@@ -1,0 +1,13 @@
+{
+  "id": "filazoo",
+  "name": "Filazoo",
+  "storefront_url": "https://filazoo.com",
+  "logo": "logo.png",
+  "ships_from": [
+    "US"
+  ],
+  "ships_to": [
+    "US"
+  ],
+  "source": "https://filazoo.com"
+}
