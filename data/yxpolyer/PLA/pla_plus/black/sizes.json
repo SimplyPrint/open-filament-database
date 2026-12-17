@@ -1,0 +1,15 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "refill"
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 2.85
+  }
+]
