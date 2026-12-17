@@ -4,7 +4,17 @@
   "color_hex": "#ABA79A",
   "discontinued": false,
   "traits": {
-    "translucent": true,
+    "transparent": true,
     "without_pigments": true
   }
 }
+
+
+
+
+
+
+
+
+
+
