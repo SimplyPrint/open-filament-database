@@ -1,0 +1,10 @@
+{
+  "id": "breakaway_80",
+  "name": "Breakaway-80",
+  "diameter_tolerance": 0.04,
+  "density": 1.01,
+  "min_print_temperature": 220,
+  "max_print_temperature": 260,
+  "min_bed_temperature": 100,
+  "max_bed_temperature": 110
+}
