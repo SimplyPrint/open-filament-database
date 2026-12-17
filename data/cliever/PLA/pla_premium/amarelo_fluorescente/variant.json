@@ -1,0 +1,9 @@
+{
+  "id": "amarelo_fluorescente",
+  "name": "Amarelo Fluorescente",
+  "color_hex": "#CEF902",
+  "discontinued": false,
+  "traits": {
+    "neon": true
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "rosa_fluorescente",
+  "name": "Rosa Fluorescente",
+  "color_hex": "#DD0374",
+  "discontinued": false,
+  "traits": {
+    "neon": true
+  }
+}

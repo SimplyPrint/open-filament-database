@@ -1,0 +1,9 @@
+{
+  "id": "laranja_fluorescente",
+  "name": "Laranja Fluorescente",
+  "color_hex": "#FC513F",
+  "discontinued": false,
+  "traits": {
+    "neon": true
+  }
+}
