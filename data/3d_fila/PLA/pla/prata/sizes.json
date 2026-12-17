@@ -1,5 +1,6 @@
 [
   {
+    "uuid": "3586a05d-dc53-462b-9246-b1af4d4ed0ee",
     "filament_weight": 75,
     "diameter": 1.75,
     "container_material": "refill",
@@ -12,6 +13,7 @@
     ]
   },
   {
+    "uuid": "6165fb96-3f21-41cf-a80f-58e0fa07b2d6",
     "filament_weight": 500,
     "diameter": 1.75,
     "discontinued": false,
@@ -23,6 +25,7 @@
     ]
   },
   {
+    "uuid": "a0f49d1a-3b19-4681-bc5c-02652502380c",
     "filament_weight": 1000,
     "diameter": 1.75,
     "discontinued": false,

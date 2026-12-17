@@ -1,4 +1,5 @@
 {
+  "uuid": "6242b6d2-f7bf-4342-9e4f-0c1e8c930d23",
   "id": "pla",
   "name": "PLA",
   "diameter_tolerance": 0.03,
@@ -10,15 +11,3 @@
   "data_sheet_url": "https://3dfila.com.br/wp-content/uploads/tdfa-fichas/212809/ficha-tecnica-filamento-pla-amarelo-175mm.pdf",
   "discontinued": false
 }
-
-
-
-
-
-
-
-
-
-
-
-
