@@ -1,0 +1,13 @@
+{
+  "id": "abs_flame_retardant",
+  "name": "ABS Flame-Retardant",
+  "diameter_tolerance": 0.04,
+  "density": 1.18,
+  "min_print_temperature": 230,
+  "max_print_temperature": 260,
+  "min_bed_temperature": 90,
+  "max_bed_temperature": 110,
+  "traits": {
+    "self_extinguishing": true
+  }
+}
