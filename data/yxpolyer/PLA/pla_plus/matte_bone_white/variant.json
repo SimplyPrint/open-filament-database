@@ -1,0 +1,8 @@
+{
+  "id": "matte_bone_white",
+  "name": "Matte Bone White",
+  "color_hex": "#EDE5DB",
+  "traits": {
+    "matte": true
+  }
+}

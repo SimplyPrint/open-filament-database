@@ -1,0 +1,8 @@
+{
+  "id": "translucent_khaki",
+  "name": "Translucent Khaki",
+  "color_hex": "#7C6549",
+  "traits": {
+    "translucent": true
+  }
+}
