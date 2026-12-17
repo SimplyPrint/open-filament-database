@@ -1,0 +1,36 @@
+[
+  {
+    "filament_weight": 75,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-prata/"
+      }
+    ]
+  },
+  {
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-prata/"
+      }
+    ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-prata/"
+      }
+    ]
+  }
+]
