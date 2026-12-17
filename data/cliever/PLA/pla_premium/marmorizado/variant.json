@@ -1,0 +1,9 @@
+{
+  "id": "marmorizado",
+  "name": "Marmorizado",
+  "color_hex": "#B8B9BD",
+  "discontinued": false,
+  "traits": {
+    "imitates_marble": true
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "id": "natural",
+  "name": "Natural",
+  "color_hex": "#D1D1D1",
+  "discontinued": false,
+  "traits": {
+    "translucent": true,
+    "without_pigments": true
+  }
+}

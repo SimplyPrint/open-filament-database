@@ -1,0 +1,9 @@
+{
+  "id": "preto_perolado",
+  "name": "Preto Perolado",
+  "color_hex": "#1C1D1C",
+  "discontinued": false,
+  "traits": {
+    "pearlescent": true
+  }
+}

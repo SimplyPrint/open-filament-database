@@ -1,0 +1,9 @@
+{
+  "id": "azul_escuro_perolado",
+  "name": "Azul Escuro Perolado",
+  "color_hex": "#2B3544",
+  "discontinued": false,
+  "traits": {
+    "pearlescent": true
+  }
+}

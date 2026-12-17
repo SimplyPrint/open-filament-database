@@ -1,0 +1,9 @@
+{
+  "id": "verde_fluorescente",
+  "name": "Verde Fluorescente",
+  "color_hex": "#16A429",
+  "discontinued": false,
+  "traits": {
+    "neon": true
+  }
+}
