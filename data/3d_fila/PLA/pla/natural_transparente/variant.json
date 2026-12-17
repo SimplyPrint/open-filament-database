@@ -1,0 +1,10 @@
+{
+  "id": "natural_transparente",
+  "name": "Natural Transparente",
+  "color_hex": "#ABA79A",
+  "discontinued": false,
+  "traits": {
+    "translucent": true,
+    "without_pigments": true
+  }
+}
