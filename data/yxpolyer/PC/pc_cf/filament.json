@@ -1,0 +1,10 @@
+{
+  "id": "pc_cf",
+  "name": "PC-CF",
+  "diameter_tolerance": 0.04,
+  "density": 1.16,
+  "traits": {
+    "contains_carbon_fiber": true,
+    "abrasive": true
+  }
+}
