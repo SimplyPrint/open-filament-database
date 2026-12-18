@@ -1,0 +1,10 @@
+{
+  "id": "frosted_balck",
+  "name": "Frosted Balck",
+  "color_hex": "#000000",
+  "discontinued": false,
+  "traits": {
+    "abrasive": true,
+    "contains_glass_fiber": true
+  }
+}
