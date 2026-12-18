@@ -58,7 +58,7 @@ so a guess gains nothing.
 | `data_sheet_url` | URL | the TDS document itself (usually a PDF), not a shop page; `source_url` = the same URL, quote optional |
 | `safety_sheet_url` | URL | the SDS / MSDS document itself |
 | `transmission_distance` | number, mm | the colour's TD (HueForge / lithophane), on a variant; only the manufacturer's published figure |
-| `gtin` | string of digits | the barcode (EAN/UPC) for this colour **and** spool size; never compute or guess one |
+| `gtin` | string of digits | the barcode (EAN/UPC) for this colour **and** spool size; never compute or guess one. One barcode per row: only fill a row that has none, never replace one |
 | `article_number` | string | the manufacturer's SKU for this colour and size |
 | `purchase_links` | array | `[{"store_id": "<folder under stores/>", "url": "<product page>"}]`; only stores that exist under `stores/`, the exact colour/size page, no tracking parameters |
 
