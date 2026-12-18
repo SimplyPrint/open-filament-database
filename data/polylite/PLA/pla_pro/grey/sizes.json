@@ -14,6 +14,7 @@
       "source_quote": "Polymaker has switched all products to 100% recycled spools",
       "retrieved": "2026-11-06"
     },
+    "gtin": "6938936709633",
     "purchase_links": [
       {
         "store_id": "polymaker",
@@ -25,6 +26,7 @@
     "uuid": "9fabd88b-b296-4442-99a5-548ebcc110f0",
     "filament_weight": 3000,
     "diameter": 1.75,
+    "gtin": "6938936709312",
     "purchase_links": [
       {
         "store_id": "polymaker",
@@ -36,6 +38,7 @@
     "uuid": "33d37583-8234-4b61-a5b2-0987edace133",
     "filament_weight": 5000,
     "diameter": 1.75,
+    "gtin": "6938936709206",
     "purchase_links": [
       {
         "store_id": "polymaker",
@@ -58,6 +61,7 @@
       "source_quote": "Polymaker has switched all products to 100% recycled spools",
       "retrieved": "2026-11-06"
     },
+    "gtin": "6938936710400",
     "purchase_links": [
       {
         "store_id": "polymaker",
