@@ -3,6 +3,7 @@
     "uuid": "06c0be41-5013-4dbf-96f8-bbf433337baa",
     "filament_weight": 1000,
     "diameter": 1.75,
+    "gtin": "6937120329381",
     "purchase_links": [
       {
         "store_id": "flashforge",
