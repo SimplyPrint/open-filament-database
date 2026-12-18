@@ -1,0 +1,9 @@
+{
+  "id": "green_apple",
+  "name": "Green Apple",
+  "color_hex": "#A6DC18",
+  "discontinued": false,
+  "traits": {
+    "high_flow": true
+  }
+}

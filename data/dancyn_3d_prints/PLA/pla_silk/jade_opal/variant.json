@@ -1,0 +1,9 @@
+{
+  "id": "jade_opal",
+  "name": "Jade Opal",
+  "color_hex": "#98DDB2",
+  "discontinued": false,
+  "traits": {
+    "silk": true
+  }
+}

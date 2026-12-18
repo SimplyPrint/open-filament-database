@@ -1,0 +1,9 @@
+{
+  "id": "turquoise",
+  "name": "Turquoise",
+  "color_hex": "#06A0A2",
+  "discontinued": false,
+  "traits": {
+    "silk": true
+  }
+}

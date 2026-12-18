@@ -1,0 +1,9 @@
+{
+  "id": "purple",
+  "name": "Purple",
+  "color_hex": "#633B8C",
+  "discontinued": false,
+  "traits": {
+    "high_flow": true
+  }
+}

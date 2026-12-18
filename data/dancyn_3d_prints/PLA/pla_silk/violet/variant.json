@@ -1,0 +1,9 @@
+{
+  "id": "violet",
+  "name": "Violet",
+  "color_hex": "#9A12B7",
+  "discontinued": false,
+  "traits": {
+    "silk": true
+  }
+}
