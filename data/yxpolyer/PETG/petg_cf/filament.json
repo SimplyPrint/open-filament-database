@@ -1,0 +1,14 @@
+{
+  "id": "petg_cf",
+  "name": "PETG-CF",
+  "diameter_tolerance": 0.04,
+  "density": 1.18,
+  "min_print_temperature": 220,
+  "max_print_temperature": 260,
+  "min_bed_temperature": 70,
+  "max_bed_temperature": 90,
+  "traits": {
+    "contains_carbon_fiber": true,
+    "abrasive": true
+  }
+}
