@@ -5,6 +5,7 @@
     "diameter": 1.75,
     "empty_spool_weight": 170,
     "spool_core_diameter": 54,
+    "gtin": "6949575283194",
     "purchase_links": [
       {
         "store_id": "sunlu",

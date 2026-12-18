@@ -3,6 +3,7 @@
     "uuid": "4324f29b-9394-4210-aa35-2b1f0533d577",
     "filament_weight": 1000,
     "diameter": 1.75,
+    "gtin": "6949550959076",
     "purchase_links": [
       {
         "store_id": "sunlu",
@@ -20,5 +21,10 @@
         "url": "https://store.sunlu.com/products/5kg-large-spool-pla-abs-petg-and-pla-3d-printer-filament"
       }
     ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "6949550959403"
   }
 ]

@@ -3,11 +3,17 @@
     "uuid": "2566c616-12f0-4076-b7e4-01965b3cea4d",
     "filament_weight": 1000,
     "diameter": 1.75,
+    "gtin": "6949550959113",
     "purchase_links": [
       {
         "store_id": "sunlu",
         "url": "https://store.sunlu.com/products/over-6kg-of-pla-pla-meta-3d-filaments-1kg-2-2lbs-fit-most-of-fdm-printer"
       }
     ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "6949550959380"
   }
 ]

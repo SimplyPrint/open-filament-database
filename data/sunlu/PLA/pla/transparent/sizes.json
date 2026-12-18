@@ -14,6 +14,7 @@
     "uuid": "b7c2fc26-af52-4146-8870-736990dae47a",
     "filament_weight": 1000,
     "diameter": 1.75,
+    "gtin": "6949550959038",
     "purchase_links": [
       {
         "store_id": "sunlu",
@@ -31,5 +32,15 @@
         "url": "https://store.sunlu.com/products/pla-filament-3kg-large-spool-3d-printer-filament-3kg"
       }
     ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "6949550960393"
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "6949551137480"
   }
 ]
