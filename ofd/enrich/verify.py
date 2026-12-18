@@ -205,6 +205,11 @@ class Fetcher:
             self._downloads[url] = self._download(url)
         return self._downloads[url]
 
+    def forget(self, url: str) -> None:
+        """Drop a cached response, so the next call fetches it again."""
+        self._downloads.pop(url, None)
+        self._cache.pop(url, None)
+
     def _download(self, url: str) -> Download:
         if not url.startswith("https://"):
             return Download(False, error="not an https URL")

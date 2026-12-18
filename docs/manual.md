@@ -168,6 +168,8 @@ A JSON **array** of one or more size objects. At minimum:
 **Optional per entry:**
 - Spool geometry: `empty_spool_weight`, `spool_core_diameter`, `container_width`, `container_outer_diameter`, `container_hole_diameter`
 - Identifiers: `gtin` (GTIN-12 or GTIN-13 — preferred), `ean` (deprecated alias for `gtin`), `article_number`, `barcode_identifier`, `nfc_identifier`, `qr_identifier`
+
+  **One barcode per entry.** Many spools are sold under several barcodes: one per region, or old and new packaging. Each barcode is its own entry, with the same `filament_weight`, `diameter` and container as the others. Add another barcode as a new entry; never replace the one an entry already has, because spools carrying it are still on shelves and are scanned against it. A batch or lot code printed on the box is not an identifier and is never stored.
 - `spool_refill` — (deprecated) boolean; use `container_material: refill` instead
 - `container_material` — one of `plastic`, `cardboard`, `mixed` (e.g. a cardboard core with plastic sides), `refill`; what the container is made of
 - `container_details` — sourced details about this size's spool or packaging: `recycled_pct`, `pct_qualifier`, `certifications` (e.g. `["FSC"]`), `notes`, plus the source fields described in [🌱 Sustainability data](#-sustainability-data). Per size, because some brands use cardboard spools on certain sizes only.

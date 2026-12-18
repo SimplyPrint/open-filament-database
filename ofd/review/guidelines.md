@@ -40,7 +40,9 @@ Each of these was asserted in a real review here and is wrong:
   materials) is incomplete, not broken, orphaned or unreachable. You may note that
   colours can be added; never call it unusable or suggest removing it.
 - **`gtin`** is the barcode field; `ean` is a deprecated alias. Never ask for `ean`,
-  never flag `gtin`.
+  never flag `gtin`. A spool sold under several barcodes (per region, old and new
+  packaging) has one size row per barcode, otherwise identical: that is intended, never
+  a duplicate. Replacing an existing GTIN is a finding; adding a row is not.
 - **`id` vs `name`** may differ; renaming a display name is harmless.
 - **`color_hex`**: one colour may be `"#RRGGBB"` or `["#RRGGBB"]`; switching between
   them is not a finding. The exact shade is the maker's choice: flag only a hex that is
