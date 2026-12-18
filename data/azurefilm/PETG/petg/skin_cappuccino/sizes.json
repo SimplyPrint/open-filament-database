@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "dc6854c2-6d0d-4d61-8236-f0dfb3034982",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063545067",
+    "article_number": "FG171-8016",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-skin-cappuccino"
+      }
+    ]
+  },
+  {
+    "uuid": "80897ebc-e883-4adf-a89b-317e575d9153",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547382",
+    "article_number": "FGR171-8016",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-refill-skin-cappuccino"
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "uuid": "8f83c772-12f9-4238-a3b5-0a4cce755c55",
+  "id": "graphite_grey",
+  "name": "Graphite Grey",
+  "color_hex": "#7C736F",
+  "traits": {
+    "silk": true
+  }
+}

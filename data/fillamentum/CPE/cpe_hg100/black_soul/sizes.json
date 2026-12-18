@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "9b46b39b-e148-4e4d-b3d3-f8e4d4740cc7",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632830016",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/cpe-hg100-black-soul?variant=4962665562141"
+      }
+    ]
+  },
+  {
+    "uuid": "5f4ad675-19a8-46e8-b20e-82b4faa1f973",
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632831013",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/cpe-hg100-black-soul?variant=4962665594909"
+      }
+    ]
+  }
+]

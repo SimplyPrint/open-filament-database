@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063544640",
     "article_number": "FL171-2463"
+  },
+  {
+    "uuid": "3f40cb90-04b3-4779-af55-0203c81ef5a8",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546620",
+    "article_number": "FLR171-2463",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-rainbow-refill-tropicana"
+      }
+    ]
   }
 ]

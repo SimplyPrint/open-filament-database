@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063540055",
     "article_number": "FP171-1021"
+  },
+  {
+    "uuid": "c0b5e317-c1f4-4874-905a-1bf11af56678",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544947",
+    "article_number": "FPR171-1021",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-yellow-1"
+      }
+    ]
   }
 ]

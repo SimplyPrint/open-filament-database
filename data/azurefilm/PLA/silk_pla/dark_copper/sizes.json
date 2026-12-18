@@ -2,6 +2,23 @@
   {
     "uuid": "987e49b0-54af-46e1-9ba2-70e228b04d13",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542356",
+    "article_number": "FL171-8004"
+  },
+  {
+    "uuid": "f6c046c9-4e26-4dda-9afc-c17e4da16845",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063543667",
+    "article_number": "FLR171-8004",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-dark-copper"
+      }
+    ]
   }
 ]

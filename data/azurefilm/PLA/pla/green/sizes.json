@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063540000",
     "article_number": "FP171-6018"
+  },
+  {
+    "uuid": "02f59a71-8da6-4bd2-8777-3b0070249bef",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544909",
+    "article_number": "FPR171-6018",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-green"
+      }
+    ]
   }
 ]

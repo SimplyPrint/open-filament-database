@@ -6,6 +6,8 @@
     "spool_refill": false,
     "empty_spool_weight": 250,
     "spool_core_diameter": 100,
+    "gtin": "3830063543636",
+    "article_number": "FP171-1028",
     "discontinued": false,
     "purchase_links": [
       {

@@ -1,0 +1,39 @@
+[
+  {
+    "uuid": "fcae7c12-2aea-4b59-8144-035f12073144",
+    "filament_weight": 75,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-cinza/"
+      }
+    ]
+  },
+  {
+    "uuid": "10c87380-f1b1-41b0-8f31-f893665cae37",
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-cinza/"
+      }
+    ]
+  },
+  {
+    "uuid": "4f5239b2-da75-4312-ab98-5a289914ce4c",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-cinza/"
+      }
+    ]
+  }
+]

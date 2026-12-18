@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063543742",
     "article_number": "FP171-9004"
+  },
+  {
+    "uuid": "cec10b98-9d49-40fd-804d-4bb2fbfd9817",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547085",
+    "article_number": "FPR171-9004",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-galaxy-black"
+      }
+    ]
   }
 ]

@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "7c9b0995-2ad7-4dbd-9166-408be5d09a17",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063545074",
+    "article_number": "FG171-4007",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-fuchsia-pink"
+      }
+    ]
+  },
+  {
+    "uuid": "5b468861-ce60-4e10-98f2-adbde871ed07",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547320",
+    "article_number": "FGR171-4007",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-refill-hyper-speed-fuchsia-lila"
+      }
+    ]
+  }
+]

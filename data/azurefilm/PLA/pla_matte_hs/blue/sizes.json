@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063544091",
     "article_number": "FM171-5015"
+  },
+  {
+    "uuid": "3ad6ce7b-b43c-47f8-a274-285a694095c7",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546736",
+    "article_number": "FMR171-5015",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-matte-hs-refill-blue"
+      }
+    ]
   }
 ]

@@ -2,6 +2,23 @@
   {
     "uuid": "2efb9a3d-13ca-45a6-b0f3-47dbca74f75e",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542691",
+    "article_number": "FL171-5020"
+  },
+  {
+    "uuid": "a31fa0d4-4706-41b2-99bd-bb9f5e8f4dab",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547900",
+    "article_number": "FLR171-5020",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-ocean-blue"
+      }
+    ]
   }
 ]

@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "18729937-1be5-4807-a6d0-cd49a48b098f",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "8595632800002",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-orange-orange-1kg?variant=54202467582278"
+      }
+    ]
+  },
+  {
+    "uuid": "1b6149e9-ca7b-4365-98b5-226c1ba47aec",
+    "filament_weight": 1000,
+    "diameter": 2.85,
+    "gtin": "8595632800279",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-orange-orange-1kg?variant=56949448802630"
+      }
+    ]
+  }
+]

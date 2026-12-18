@@ -2,6 +2,23 @@
   {
     "uuid": "9de04ba0-5751-4c1a-bed3-18b8659e3f93",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542752",
+    "article_number": "FL171-5018"
+  },
+  {
+    "uuid": "8a0135d7-ed7e-49f4-a1fb-66c90adbdd89",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547924",
+    "article_number": "FLR171-5018",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-turquoise-blue"
+      }
+    ]
   }
 ]

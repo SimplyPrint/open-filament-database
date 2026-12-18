@@ -2,6 +2,23 @@
   {
     "uuid": "56b4bd1c-5cf6-4785-90d6-bf3fe7a03f5b",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542103",
+    "article_number": "FG171-3027"
+  },
+  {
+    "uuid": "7bca8c56-ace8-4faf-8d3d-e455093ca9b4",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547214",
+    "article_number": "FGR171-3027",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-refill-raspberry-red"
+      }
+    ]
   }
 ]

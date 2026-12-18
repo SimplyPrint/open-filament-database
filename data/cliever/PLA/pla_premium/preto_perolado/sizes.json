@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "6332f08e-d3c2-4004-9bd8-e107500bf845",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla/pla-preto-perolado-premium-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

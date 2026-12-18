@@ -1,0 +1,13 @@
+{
+  "uuid": "010c92c9-8496-4e00-ac3b-a2f69d08e170",
+  "id": "west3d",
+  "name": "West3D",
+  "storefront_url": "https://west3d.com",
+  "logo": "logo.png",
+  "ships_from": [
+    "US"
+  ],
+  "ships_to": [
+    "US"
+  ]
+}

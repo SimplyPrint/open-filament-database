@@ -1,0 +1,39 @@
+[
+  {
+    "uuid": "5c83d40a-ac8a-4297-9836-468621a162f7",
+    "filament_weight": 75,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-preto/"
+      }
+    ]
+  },
+  {
+    "uuid": "3c1de3ff-baaa-448a-ae95-5f93f8a6d55b",
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-preto/"
+      }
+    ]
+  },
+  {
+    "uuid": "8daf6a3d-1bdd-457e-8167-ae7ba226ca93",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-preto/"
+      }
+    ]
+  }
+]

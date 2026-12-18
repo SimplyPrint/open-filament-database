@@ -1,0 +1,16 @@
+[
+  {
+    "uuid": "da4d7dbb-bc19-4b04-9cb2-7739bcc36b18",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "empty_spool_weight": 213,
+    "article_number": "PETG-175-1K-MAT-JUODAS",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "filacraft",
+        "url": "https://filacraft.lt/en/products/petg-3d-plastikas-1-75-mm-1-kg-matinis-juodas?variant=52534266626387"
+      }
+    ]
+  }
+]

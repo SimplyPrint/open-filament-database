@@ -1,0 +1,12 @@
+{
+  "uuid": "23eab0a7-2fea-4388-a3bb-207b70dcb277",
+  "id": "luminous_yellow",
+  "name": "Luminous Yellow",
+  "color_hex": "#FFFF00",
+  "color_standards": {
+    "ral": "1026"
+  },
+  "traits": {
+    "neon": true
+  }
+}

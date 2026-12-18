@@ -1,0 +1,14 @@
+{
+  "uuid": "25c00c52-189f-42ac-ba8f-56389f4d6e00",
+  "id": "voolt3d",
+  "name": "Voolt3D",
+  "storefront_url": "https://voolt3d.com.br/",
+  "logo": "logo.png",
+  "ships_from": [
+    "BR"
+  ],
+  "ships_to": [
+    "BR"
+  ],
+  "source": "https://voolt3d.com.br/"
+}

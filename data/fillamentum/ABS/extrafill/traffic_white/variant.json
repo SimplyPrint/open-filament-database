@@ -1,0 +1,9 @@
+{
+  "uuid": "5de6ee74-f275-4fb5-bab9-014a857d35a3",
+  "id": "traffic_white",
+  "name": "Traffic White",
+  "color_hex": "#F7FBF5",
+  "color_standards": {
+    "ral": "9016"
+  }
+}

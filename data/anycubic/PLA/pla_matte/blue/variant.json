@@ -1,0 +1,10 @@
+{
+  "uuid": "bea25f01-c311-4e4d-9be1-aa747ac4d4a2",
+  "id": "blue",
+  "name": "Blue",
+  "color_hex": "#1366A0",
+  "discontinued": false,
+  "traits": {
+    "matte": true
+  }
+}

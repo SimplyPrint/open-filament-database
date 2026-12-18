@@ -2,6 +2,23 @@
   {
     "uuid": "0a5e5935-3d24-4732-89b6-b45811b20c51",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542301",
+    "article_number": "FL171-3017"
+  },
+  {
+    "uuid": "72935181-12d9-4b5f-bcf0-9ba151095a16",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547849",
+    "article_number": "FLR171-3017",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-rose"
+      }
+    ]
   }
 ]

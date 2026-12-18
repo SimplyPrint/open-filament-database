@@ -1,0 +1,82 @@
+[
+  {
+    "uuid": "58ddf164-b9f5-474b-b1bb-d8e18d69bb1d",
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "container_width": 43,
+    "container_outer_diameter": 200,
+    "container_hole_diameter": 51
+  },
+  {
+    "uuid": "a8056f9a-9e8b-492c-a296-13b7fd2e36b0",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_width": 80,
+    "container_outer_diameter": 200,
+    "container_hole_diameter": 51
+  },
+  {
+    "uuid": "74229cb4-a47f-4304-a76a-d7ce7dd5ac2a",
+    "filament_weight": 3000,
+    "diameter": 1.75,
+    "container_width": 100,
+    "container_outer_diameter": 300,
+    "container_hole_diameter": 51
+  },
+  {
+    "uuid": "bec6947e-687f-4939-94e7-403a50cf0207",
+    "filament_weight": 5000,
+    "diameter": 1.75,
+    "container_width": 165,
+    "container_outer_diameter": 355,
+    "container_hole_diameter": 35
+  },
+  {
+    "uuid": "b4b26aac-e07f-42fc-96fb-6ccff4b052fe",
+    "filament_weight": 9000,
+    "diameter": 1.75,
+    "container_width": 167,
+    "container_outer_diameter": 355,
+    "container_hole_diameter": 36
+  },
+  {
+    "uuid": "b993133c-5717-4c19-8f73-ed55d80e51b9",
+    "filament_weight": 500,
+    "diameter": 2.85,
+    "container_width": 43,
+    "container_outer_diameter": 200,
+    "container_hole_diameter": 51
+  },
+  {
+    "uuid": "77b25779-3c00-4b00-a7cb-c31fdfc1e4db",
+    "filament_weight": 1000,
+    "diameter": 2.85,
+    "container_width": 80,
+    "container_outer_diameter": 200,
+    "container_hole_diameter": 51
+  },
+  {
+    "uuid": "191cca26-18cf-4aa0-80d1-05795dd26301",
+    "filament_weight": 3000,
+    "diameter": 2.85,
+    "container_width": 100,
+    "container_outer_diameter": 300,
+    "container_hole_diameter": 51
+  },
+  {
+    "uuid": "61066e36-bd1f-4944-a92b-db9495bb65ea",
+    "filament_weight": 5000,
+    "diameter": 2.85,
+    "container_width": 165,
+    "container_outer_diameter": 355,
+    "container_hole_diameter": 35
+  },
+  {
+    "uuid": "78969e33-3272-4f95-afdb-be51dd277e44",
+    "filament_weight": 9000,
+    "diameter": 2.85,
+    "container_width": 167,
+    "container_outer_diameter": 355,
+    "container_hole_diameter": 36
+  }
+]

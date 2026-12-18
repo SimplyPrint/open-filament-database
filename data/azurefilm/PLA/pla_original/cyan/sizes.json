@@ -7,11 +7,17 @@
     "container_material": "refill",
     "empty_spool_weight": 250,
     "spool_core_diameter": 100,
+    "gtin": "3830063544862",
+    "article_number": "FPR171-5010",
     "discontinued": false,
     "purchase_links": [
       {
         "store_id": "amazon",
         "url": "https://www.amazon.de/-/da/dp/B0FB93XQLM"
+      },
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-cyan"
       }
     ]
   }

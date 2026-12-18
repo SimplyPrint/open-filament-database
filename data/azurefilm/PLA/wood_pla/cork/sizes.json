@@ -2,6 +2,22 @@
   {
     "uuid": "188258ba-2f9e-4883-9244-7c835c6d8440",
     "filament_weight": 750,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "article_number": "FW171-1000"
+  },
+  {
+    "uuid": "f35c999e-5565-45b3-ae6c-809fd5776b27",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546279",
+    "article_number": "FWR171-1000",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/refill-lumberlay-cork"
+      }
+    ]
   }
 ]

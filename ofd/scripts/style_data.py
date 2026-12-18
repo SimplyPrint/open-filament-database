@@ -436,11 +436,35 @@ def load_schemas(schemas_dir: Path) -> dict[str, dict[str, Any]]:
     return schemas
 
 
-def get_property_order(schema: dict[str, Any]) -> list[str]:
-    """Extract the order of properties from a JSON schema."""
-    if "properties" in schema:
-        return list(schema["properties"].keys())
-    return []
+def _property_name_values(names: Any, root: dict[str, Any]) -> list[str]:
+    """Allowed key names a ``propertyNames`` schema lists, in order.
+
+    Follows local ``#/definitions/...`` refs and ``anyOf``/``oneOf`` branches and
+    collects ``enum`` and ``const`` values; open patterns contribute nothing.
+    """
+    if not isinstance(names, dict):
+        return []
+    ref = names.get("$ref", "")
+    if ref.startswith("#/definitions/"):
+        return _property_name_values(root.get("definitions", {}).get(ref.split("/")[-1]), root)
+    values: list[str] = []
+    if "const" in names:
+        values.append(names["const"])
+    values.extend(v for v in names.get("enum", []) if isinstance(v, str))
+    for branch in names.get("anyOf", []) + names.get("oneOf", []):
+        values.extend(_property_name_values(branch, root))
+    return values
+
+
+def get_property_order(schema: dict[str, Any], root: dict[str, Any] | None = None) -> list[str]:
+    """Extract the order of properties from a JSON schema.
+
+    An object keyed by an enum (``propertyNames``, as ``slicer_settings`` is keyed by
+    ``slicer_key``) orders its keys by that enum, then by any ``properties`` not in it.
+    """
+    order = _property_name_values(schema.get("propertyNames"), root or schema)
+    order += [key for key in schema.get("properties", {}) if key not in order]
+    return list(dict.fromkeys(order))
 
 
 def resolve_file_ref(prop_schema: dict[str, Any], schemas: dict[str, dict[str, Any]]) -> dict:
@@ -462,19 +486,33 @@ def extract_nested_schemas(
     nested: dict[str, list[str]] = {}
     schemas = schemas or {}
 
+    def resolve_local_ref(prop_schema: dict[str, Any]) -> dict[str, Any]:
+        # `default_slicer_settings` is a `$ref` to `#/definitions/slicer_settings`;
+        # without this its keys would be ordered by nothing but the alphabet.
+        ref = prop_schema.get("$ref", "")
+        if ref.startswith("#/definitions/"):
+            target = schema.get("definitions", {}).get(ref.split("/")[-1])
+            if isinstance(target, dict):
+                return target
+        return prop_schema
+
     def visit(props: dict[str, Any]) -> None:
         for prop_name, prop_schema in props.items():
             if not isinstance(prop_schema, dict):
                 continue
-            prop_schema = resolve_file_ref(prop_schema, schemas)
+            prop_schema = resolve_local_ref(resolve_file_ref(prop_schema, schemas))
             if prop_schema.get("type") == "array" and "items" in prop_schema:
-                prop_schema = prop_schema["items"]
+                prop_schema = resolve_local_ref(prop_schema["items"])
                 if not isinstance(prop_schema, dict):
                     continue
-            if prop_schema.get("type") == "object" and "properties" in prop_schema:
+            # Objects keyed by an enum (`slicer_ids` by `slicer_key`) have no
+            # `properties`, only `propertyNames`; they are ordered by that enum.
+            if prop_schema.get("type") == "object" and (
+                "properties" in prop_schema or "propertyNames" in prop_schema
+            ):
                 if prop_name not in nested:
-                    nested[prop_name] = get_property_order(prop_schema)
-                    visit(prop_schema["properties"])
+                    nested[prop_name] = get_property_order(prop_schema, schema)
+                    visit(prop_schema.get("properties", {}))
 
     if "properties" in schema:
         visit(schema["properties"])
@@ -483,7 +521,7 @@ def extract_nested_schemas(
         for def_name, def_schema in schema["definitions"].items():
             if isinstance(def_schema, dict) and def_schema.get("type") == "object":
                 if "properties" in def_schema and def_name not in nested:
-                    nested[def_name] = get_property_order(def_schema)
+                    nested[def_name] = get_property_order(def_schema, schema)
 
     return nested
 

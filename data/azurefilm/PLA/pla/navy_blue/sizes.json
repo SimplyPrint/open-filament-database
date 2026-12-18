@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063544602",
     "article_number": "FP171-5003"
+  },
+  {
+    "uuid": "5c0a8992-d072-4934-95f5-65fe94221468",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547023",
+    "article_number": "FPR171-5003",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-navy-blue"
+      }
+    ]
   }
 ]

@@ -23,9 +23,9 @@
       "profile_name": "Siddament PETG Matte"
     },
     "generic": {
-      "bed_temp": 70,
       "first_layer_bed_temp": 70,
       "first_layer_nozzle_temp": 255,
+      "bed_temp": 70,
       "nozzle_temp": 255
     }
   }

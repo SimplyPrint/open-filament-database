@@ -1,0 +1,9 @@
+{
+  "uuid": "290d0a28-f12f-42cc-a49b-6314db2512ca",
+  "id": "dark_green",
+  "name": "Dark Green",
+  "color_hex": "#6ADA7F",
+  "traits": {
+    "silk": true
+  }
+}

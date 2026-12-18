@@ -1,0 +1,9 @@
+{
+  "uuid": "09730f98-aa47-472e-b4b7-e0eb0e9af976",
+  "id": "traffic_yellow",
+  "name": "Traffic Yellow",
+  "color_hex": "#F7B500",
+  "color_standards": {
+    "ral": "1023"
+  }
+}

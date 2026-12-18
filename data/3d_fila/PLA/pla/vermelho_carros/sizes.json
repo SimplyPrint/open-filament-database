@@ -1,0 +1,39 @@
+[
+  {
+    "uuid": "79c3760d-1170-4447-b6fe-9b654c8d5587",
+    "filament_weight": 75,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-vermelho-carros/"
+      }
+    ]
+  },
+  {
+    "uuid": "43d15182-5268-465e-a3de-67a09dcb115f",
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-vermelho-carros/"
+      }
+    ]
+  },
+  {
+    "uuid": "4ce040cc-7963-465b-8f3a-94d400928b06",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-vermelho-carros/"
+      }
+    ]
+  }
+]

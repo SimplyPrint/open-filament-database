@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "5df64798-3468-4542-9db0-cf6f314a80c3",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063540017",
+    "article_number": "FP171-1011",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-braun-1"
+      }
+    ]
+  },
+  {
+    "uuid": "e0750648-1926-4a8a-93d7-6d3cd113693b",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546972",
+    "article_number": "FPR171-1011",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-brown"
+      }
+    ]
+  }
+]

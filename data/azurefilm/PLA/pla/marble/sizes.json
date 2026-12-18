@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063542622",
     "article_number": "FP171-9006"
+  },
+  {
+    "uuid": "f8e664c1-c47b-4fcd-a666-a13bfd59949a",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547092",
+    "article_number": "FPR171-9006",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-marble"
+      }
+    ]
   }
 ]

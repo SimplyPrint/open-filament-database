@@ -1,0 +1,16 @@
+[
+  {
+    "uuid": "7b95d5c8-015d-4add-bde2-9d04d4c56e92",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "empty_spool_weight": 213,
+    "article_number": "PETG-175-1K-JUODAS",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "filacraft",
+        "url": "https://filacraft.lt/en/products/petg-3d-plastikas-1-75mm-juodas?variant=49876833567059"
+      }
+    ]
+  }
+]

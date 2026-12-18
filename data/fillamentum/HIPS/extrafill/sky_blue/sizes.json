@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "7e0dff5e-385b-4dd0-951a-876fbf53f056",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632822028",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/hips-extrafill-sky-blue?variant=31162106576994"
+      }
+    ]
+  },
+  {
+    "uuid": "f31686b3-12ba-4a72-a2b0-334e452a5d81",
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632823025",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/hips-extrafill-sky-blue?variant=31162106609762"
+      }
+    ]
+  }
+]

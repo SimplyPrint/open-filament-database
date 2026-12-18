@@ -1,0 +1,18 @@
+[
+  {
+    "uuid": "d881fb33-a738-4acb-a473-870f02290f75",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_width": 80,
+    "container_outer_diameter": 200,
+    "container_hole_diameter": 51
+  },
+  {
+    "uuid": "53700990-5b7e-4f23-ab12-01b0d8c0d2cd",
+    "filament_weight": 1000,
+    "diameter": 2.85,
+    "container_width": 80,
+    "container_outer_diameter": 200,
+    "container_hole_diameter": 51
+  }
+]

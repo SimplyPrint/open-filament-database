@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "e538250d-b7f6-4392-a2e3-cb782ec3d4ac",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632822011",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/hips-extrafill-signal-red?variant=31162099794018"
+      }
+    ]
+  },
+  {
+    "uuid": "27ae0f75-b553-452a-9c2a-2b2d95d7fe3a",
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632823018",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/hips-extrafill-signal-red?variant=31162099859554"
+      }
+    ]
+  }
+]

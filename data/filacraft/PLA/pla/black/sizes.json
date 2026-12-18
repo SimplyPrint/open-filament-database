@@ -1,0 +1,16 @@
+[
+  {
+    "uuid": "0e096591-f842-4d4b-b913-e027aa905fa4",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "empty_spool_weight": 213,
+    "article_number": "PLA-175-1K-JUODAS",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "filacraft",
+        "url": "https://filacraft.lt/en/products/pla-3d-plastikas-juodas-1kg?variant=49876989739347"
+      }
+    ]
+  }
+]

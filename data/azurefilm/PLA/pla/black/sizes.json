@@ -24,5 +24,20 @@
     "filament_weight": 5000,
     "diameter": 1.75,
     "article_number": "FPM71-9005"
+  },
+  {
+    "uuid": "505ff77c-6bb5-46d4-962f-c74d1615fb8e",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544923",
+    "article_number": "FPR171-9005",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-black-1"
+      }
+    ]
   }
 ]

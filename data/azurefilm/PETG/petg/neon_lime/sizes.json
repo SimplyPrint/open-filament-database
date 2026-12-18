@@ -2,6 +2,23 @@
   {
     "uuid": "18e5154f-fd3b-47ed-a4df-3fd5987f89c7",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542615",
+    "article_number": "FG171-2000"
+  },
+  {
+    "uuid": "597708e6-a2c3-41d0-b7d0-b631c91edfb5",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547269",
+    "article_number": "FGR171-2000",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-refill-neon-lime"
+      }
+    ]
   }
 ]

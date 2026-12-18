@@ -827,8 +827,11 @@ class ImportOpenPrintTagScript(BaseScript):
             try:
                 with open(brand_json_path, encoding="utf-8") as f:
                     existing_brand = json.load(f)
-            except Exception:
-                pass
+            except Exception as e:
+                # Never overwrite curated data we couldn't read.
+                self.log(f"Skipping brand {brand_id}: can't read {brand_json_path} ({e})")
+                self.report.brands_skipped += 1
+                return
 
         # Convert OPT brand to internal format
         countries = brand_data.get("countries_of_origin", [])
@@ -837,7 +840,6 @@ class ImportOpenPrintTagScript(BaseScript):
         new_brand = {
             "id": brand_id,
             "name": brand_data.get("name", brand_slug),
-            "website": "",
             "logo": "logo.png",
             "origin": origin,
             "source": "openprinttag",
@@ -851,8 +853,13 @@ class ImportOpenPrintTagScript(BaseScript):
             merged_brand = new_brand
             self.report.brands_imported += 1
 
-        # Check if we need website/logo
-        need_website = not merged_brand.get("website")
+        # Check if we need website/logo. Only new brands get a discovered website: an
+        # existing brand without one had it removed on purpose (dead or hijacked domain).
+        # Also check data/, since --output-dir writes elsewhere.
+        known_brand = (
+            existing_brand is not None or (self.data_dir / brand_id / "brand.json").exists()
+        )
+        need_website = not known_brand and not merged_brand.get("website")
         need_logo = True
         for ext in ["png", "jpg", "svg", "jpeg"]:
             if (brand_dir / f"logo.{ext}").exists():
@@ -872,13 +879,15 @@ class ImportOpenPrintTagScript(BaseScript):
                         merged_brand["logo"] = f"logo.{logo_ext}"
                         need_logo = False
 
-        # Track missing data
-        if not merged_brand.get("website"):
+        # Track missing data (only new brands whose lookup failed; others lack one on purpose)
+        if need_website and not merged_brand.get("website"):
             self.report.missing_websites.append(brand_id)
         if need_logo:
             self.report.missing_logos.append(brand_id)
 
-        # Write brand.json
+        # Write brand.json (website is optional: leave it out rather than store "")
+        if not merged_brand.get("website"):
+            merged_brand.pop("website", None)
         if not dry_run:
             brand_dir.mkdir(parents=True, exist_ok=True)
             self._save_json(brand_json_path, merged_brand)

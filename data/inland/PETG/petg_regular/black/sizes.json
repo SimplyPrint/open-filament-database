@@ -1,0 +1,17 @@
+[
+  {
+    "uuid": "332eadac-68a8-4460-9062-e070ea3dbeb1",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "cardboard",
+    "empty_spool_weight": 250,
+    "spool_core_diameter": 100,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "microcenter",
+        "url": "https://microcenter.com/product/503745/inland-175mm-petg-3d-printer-filament-1kg-carboard-spool-(22-lbs)-black?sp=0"
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "8b1491f2-8f9a-4bc8-a0fc-8d14a53cb65d",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632811152",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-signal-brown?variant=941567203"
+      }
+    ]
+  },
+  {
+    "uuid": "6d9db322-33fa-4f27-b72f-dfb75eb539e4",
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632812142",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-signal-brown?variant=941567207"
+      }
+    ]
+  }
+]

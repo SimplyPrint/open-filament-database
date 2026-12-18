@@ -3,6 +3,7 @@
     "uuid": "a773f2ed-08bb-4eef-ab2b-8464cf1bb7ac",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "empty_spool_weight": 164
+    "empty_spool_weight": 164,
+    "gtin": "3830063544343"
   }
 ]

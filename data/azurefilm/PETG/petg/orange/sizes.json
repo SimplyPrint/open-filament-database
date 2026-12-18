@@ -2,6 +2,23 @@
   {
     "uuid": "fc9e3ee4-c386-4197-aadf-2d6c446549ee",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063541359",
+    "article_number": "FG171-2008"
+  },
+  {
+    "uuid": "6a2959a5-24da-42d9-ae32-b713d6ca9da4",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546927",
+    "article_number": "FGR171-2008",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-refill-orange"
+      }
+    ]
   }
 ]

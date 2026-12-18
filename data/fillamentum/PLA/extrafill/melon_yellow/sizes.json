@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "dbd4d4bd-cf96-4b57-aeb5-149f02a9c8df",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "8595632800255",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-melon-yellow-1kg?variant=54201856295238"
+      }
+    ]
+  },
+  {
+    "uuid": "52146589-38d0-4005-9a27-e895f2f1c13b",
+    "filament_weight": 1000,
+    "diameter": 2.85,
+    "gtin": "8595632800262",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-melon-yellow-1kg?variant=56949306196294"
+      }
+    ]
+  }
+]

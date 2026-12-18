@@ -1,0 +1,16 @@
+[
+  {
+    "uuid": "20145b1f-5f32-44a1-931c-8c03cb844014",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "empty_spool_weight": 213,
+    "article_number": "PLA-175-1K-BORDINIS",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "filacraft",
+        "url": "https://filacraft.lt/en/products/pla-3d-plastikas-1-75mm-bordinis?variant=50661135319379"
+      }
+    ]
+  }
+]

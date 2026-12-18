@@ -1,0 +1,12 @@
+{
+  "uuid": "8920face-8504-438a-af44-984cd2b0e8a3",
+  "id": "pearl_ruby_red",
+  "name": "Pearl Ruby Red",
+  "color_hex": "#711521",
+  "color_standards": {
+    "ral": "3032"
+  },
+  "traits": {
+    "pearlescent": true
+  }
+}

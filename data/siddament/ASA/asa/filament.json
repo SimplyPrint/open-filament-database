@@ -23,9 +23,9 @@
       "profile_name": "Siddament ASA (all versions)"
     },
     "generic": {
-      "bed_temp": 110,
       "first_layer_bed_temp": 110,
       "first_layer_nozzle_temp": 280,
+      "bed_temp": 110,
       "nozzle_temp": 290
     }
   }

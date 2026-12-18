@@ -1,0 +1,17 @@
+[
+  {
+    "uuid": "9f083551-744b-4802-9671-06c6596f531c",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547986",
+    "article_number": "FLR171-6021",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-olive-green"
+      }
+    ]
+  }
+]

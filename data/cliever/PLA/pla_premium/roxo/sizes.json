@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "60d7fc1a-7082-41ad-80b5-494b671e4343",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla/pla-roxo-premium-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

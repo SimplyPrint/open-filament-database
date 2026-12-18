@@ -1,0 +1,39 @@
+[
+  {
+    "uuid": "e396f8da-2f4e-44cf-bef6-65b8b7ad9485",
+    "filament_weight": 75,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-azul-claro/"
+      }
+    ]
+  },
+  {
+    "uuid": "6c647de1-5fdb-4b8b-8530-2a06caa66700",
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-azul-claro/"
+      }
+    ]
+  },
+  {
+    "uuid": "ace1f543-1fd1-4d54-b993-fb3fdb9472fb",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-azul-claro/"
+      }
+    ]
+  }
+]

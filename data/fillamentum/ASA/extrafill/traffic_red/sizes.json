@@ -3,7 +3,14 @@
     "uuid": "23261984-dfd9-4c7c-ba9e-6f201ff2ff3b",
     "filament_weight": 750,
     "diameter": 1.75,
-    "empty_spool_weight": 230
+    "empty_spool_weight": 230,
+    "gtin": "8595632824060",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/asa-extrafill-traffic-red?variant=15822603846"
+      }
+    ]
   },
   {
     "uuid": "6fcf25ab-86c2-46d5-aece-e8139d80466a",
@@ -15,7 +22,14 @@
     "uuid": "90c3bd73-1e95-4d1d-8fa3-5584c1e1d51c",
     "filament_weight": 750,
     "diameter": 2.85,
-    "empty_spool_weight": 230
+    "empty_spool_weight": 230,
+    "gtin": "8595632825067",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/asa-extrafill-traffic-red?variant=15822603910"
+      }
+    ]
   },
   {
     "uuid": "6cb21129-1ef3-4606-a571-7f4a93ad96e1",

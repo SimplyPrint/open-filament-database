@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "db94c05d-ec7a-44db-8cb5-e6d084aefd82",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla/pla-vermelho-premium-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

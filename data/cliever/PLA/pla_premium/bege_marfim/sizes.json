@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "693e00e3-df4a-4e19-aeaa-d0050628e6bc",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla/pla-bege-marfim-premium-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

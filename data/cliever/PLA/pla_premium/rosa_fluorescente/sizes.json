@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "e0a412f6-6468-44cb-855f-e3250326abb5",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla/pla-rosa-fluorescente-premium-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

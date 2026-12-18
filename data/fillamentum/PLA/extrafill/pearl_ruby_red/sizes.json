@@ -1,0 +1,38 @@
+[
+  {
+    "uuid": "b90737ee-7b92-4fe3-a521-98340a3a7fdd",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632813262",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-pearl-ruby-red?variant=941467175"
+      }
+    ]
+  },
+  {
+    "uuid": "21259032-f9d5-4761-bd08-ec835e5bc261",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "8595632800521",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-pearl-ruby-red-1kg?variant=54311925907782"
+      }
+    ]
+  },
+  {
+    "uuid": "232d7465-8352-4454-8fdc-a717c5a5badf",
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632814252",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-pearl-ruby-red?variant=8815211651"
+      }
+    ]
+  }
+]

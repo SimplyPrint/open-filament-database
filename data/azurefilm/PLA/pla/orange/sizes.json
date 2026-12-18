@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063540116",
     "article_number": "FP171-2008"
+  },
+  {
+    "uuid": "82aea13a-90ce-47cb-a22a-663f4df7fb86",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063545005",
+    "article_number": "FPR171-2008",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-orange"
+      }
+    ]
   }
 ]

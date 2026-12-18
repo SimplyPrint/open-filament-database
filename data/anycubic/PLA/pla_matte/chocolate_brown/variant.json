@@ -1,0 +1,10 @@
+{
+  "uuid": "8b866888-9616-44a1-a562-168c4b0eb557",
+  "id": "chocolate_brown",
+  "name": "Chocolate Brown",
+  "color_hex": "#746759",
+  "discontinued": false,
+  "traits": {
+    "matte": true
+  }
+}

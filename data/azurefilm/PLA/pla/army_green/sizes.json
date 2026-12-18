@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "f4f4c63f-6744-4dc0-afd0-9f837d51085e",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063549874",
+    "article_number": "FP171-6003",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-army-green-2"
+      }
+    ]
+  },
+  {
+    "uuid": "ee212737-e4e7-4819-9bef-9e88f5dfb30e",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063549010",
+    "article_number": "FPR171-6003",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-army-green"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "6cd7045e-5fd5-471f-92c7-a32e9bdb32cc",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-amendoa-175mm/"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "ad863b0f-49a3-4bb9-9e2d-905e89b7cf46",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla/pla-amarelo-fluorescente-premium-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "c9ae5c90-728a-4627-991a-cf391ffb7109",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063545647",
+    "article_number": "FG171-8017",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-skin-espresso"
+      }
+    ]
+  },
+  {
+    "uuid": "dd4e120a-6bfd-4df9-a453-71dd179a7440",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547375",
+    "article_number": "FGR171-8017",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-refill-skin-espresso"
+      }
+    ]
+  }
+]

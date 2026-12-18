@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063545029",
     "article_number": "FP171-6004"
+  },
+  {
+    "uuid": "370c7ad2-0ee4-4f7f-a357-34e998a2e8fd",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547030",
+    "article_number": "FPR171-6004",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-emerald-green"
+      }
+    ]
   }
 ]

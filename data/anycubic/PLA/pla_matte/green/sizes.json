@@ -1,0 +1,16 @@
+[
+  {
+    "uuid": "3a84a6cc-4572-4a84-8b3d-d9bb4499a0d8",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "empty_spool_weight": 250,
+    "spool_core_diameter": 100,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "anycubic",
+        "url": "https://store.anycubic.com/products/matte-pla-filament?variant=45296341352610"
+      }
+    ]
+  }
+]

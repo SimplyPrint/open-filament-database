@@ -2,6 +2,22 @@
   {
     "uuid": "bd10fa00-3136-4b0e-a6e5-af8fc0bfbc2a",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063545791",
+    "article_number": "FL171-9010"
+  },
+  {
+    "uuid": "94133522-4e78-4f79-8c60-bf093beb83db",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "article_number": "FLR171-9010",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-white"
+      }
+    ]
   }
 ]

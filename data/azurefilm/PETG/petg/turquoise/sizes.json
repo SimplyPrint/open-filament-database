@@ -2,6 +2,23 @@
   {
     "uuid": "28ca88c4-ace3-4c3d-a270-fd1c98fcd86d",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542097",
+    "article_number": "FG171-5018"
+  },
+  {
+    "uuid": "0d318407-3461-4e79-bc16-f02ed6c200d1",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547238",
+    "article_number": "FGR171-5018",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-refill-turquoise-blue"
+      }
+    ]
   }
 ]

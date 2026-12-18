@@ -2,6 +2,22 @@
   {
     "uuid": "ff8ec582-fe1e-41d0-ad5a-ce08a7f934a2",
     "filament_weight": 750,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "article_number": "FW171-2000"
+  },
+  {
+    "uuid": "0f70ab2e-ff58-4fd1-8889-f84e1a813d08",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544763",
+    "article_number": "FWR171-2000",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/refill-lumberlay-bamboo"
+      }
+    ]
   }
 ]

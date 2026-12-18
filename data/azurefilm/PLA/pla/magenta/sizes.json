@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "ff2201c5-2151-4f20-88a7-d87dcbc155a1",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063544695",
+    "article_number": "FP171-4003",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-magenta-4"
+      }
+    ]
+  },
+  {
+    "uuid": "f7c6cdee-5814-48a4-9e29-4638be90ee48",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544855",
+    "article_number": "FPR171-4003",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-magenta"
+      }
+    ]
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "b731c2fb-6996-42be-80b3-aa0bee1a88d6",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063548976",
+    "article_number": "FL171-4004",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-love-fire"
+      }
+    ]
+  },
+  {
+    "uuid": "f8ec5abb-c93b-41b2-8faf-91cf4a7f8238",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063548969",
+    "article_number": "FLR171-4004",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-love-fire"
+      }
+    ]
+  }
+]

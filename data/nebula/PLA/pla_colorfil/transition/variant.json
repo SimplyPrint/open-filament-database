@@ -1,0 +1,9 @@
+{
+  "uuid": "7ebb41e7-43c1-4a7b-9bfc-4036f1b52768",
+  "id": "transition",
+  "name": "Transition",
+  "color_hex": "#7D7036",
+  "traits": {
+    "gradual_color_change": true
+  }
+}

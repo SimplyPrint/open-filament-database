@@ -2,6 +2,23 @@
   {
     "uuid": "df1cf204-b7a4-4301-986c-031cc39854bb",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063541311",
+    "article_number": "FG171-5015D"
+  },
+  {
+    "uuid": "5db69a6e-33b2-42e0-8b44-465b48019d16",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546934",
+    "article_number": "FGR171-5015D",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-refill-dark-blue"
+      }
+    ]
   }
 ]

@@ -1,0 +1,39 @@
+[
+  {
+    "uuid": "83519f4c-61de-4f9f-bbec-dd76e1f3fda2",
+    "filament_weight": 75,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-branco/"
+      }
+    ]
+  },
+  {
+    "uuid": "b9923063-6a00-48a9-ad9b-b920881fda41",
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-branco/"
+      }
+    ]
+  },
+  {
+    "uuid": "78bb8e5a-a896-49ea-8391-1b49a45bf140",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-branco/"
+      }
+    ]
+  }
+]

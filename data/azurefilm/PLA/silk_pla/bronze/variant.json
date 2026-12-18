@@ -1,0 +1,9 @@
+{
+  "uuid": "180f4e75-2db7-46f7-8240-67aebef8ec48",
+  "id": "bronze",
+  "name": "Bronze",
+  "color_hex": "#CC7141",
+  "traits": {
+    "silk": true
+  }
+}

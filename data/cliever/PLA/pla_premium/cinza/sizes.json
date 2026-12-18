@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "6128ae7c-feb9-4177-909d-5c65c93109eb",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla/pla-cinza-premium-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

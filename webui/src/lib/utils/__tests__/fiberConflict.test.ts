@@ -5,7 +5,8 @@ import {
 	fibersFromTraits,
 	fibersFromTraitKeys,
 	collectSiblingFibers,
-	checkFiberConflict
+	checkFiberConflict,
+	checkFilamentFiberConflict
 } from '../fiberConflict';
 
 const cf = (extra: Record<string, unknown> = {}) => ({ [CARBON_FIBER_TRAIT]: true, ...extra });
@@ -103,5 +104,24 @@ describe('checkFiberConflict', () => {
 		expect(conflict!.conflictsWith).toBe('glass');
 		// But a carbon variant among only-carbon siblings is fine.
 		expect(checkFiberConflict(new Set(['carbon']), new Set(['carbon']))).toBeNull();
+	});
+});
+
+describe('checkFilamentFiberConflict', () => {
+	const carbonColours = [{ slug: 'black', traits: { contains_carbon_fiber: true } }];
+
+	it('blocks a filament fiber trait that clashes with its colours', () => {
+		expect(
+			checkFilamentFiberConflict({}, { contains_glass_fiber: true }, carbonColours)
+		).toMatch(/mix carbon fiber and glass fiber/);
+	});
+
+	it('allows a matching fiber trait', () => {
+		expect(checkFilamentFiberConflict({}, { contains_carbon_fiber: true }, carbonColours)).toBeNull();
+	});
+
+	it('does not blame the edit for a mix the colours already had', () => {
+		const mixed = [...carbonColours, { slug: 'white', traits: { contains_glass_fiber: true } }];
+		expect(checkFilamentFiberConflict({}, { silk: true }, mixed)).toBeNull();
 	});
 });

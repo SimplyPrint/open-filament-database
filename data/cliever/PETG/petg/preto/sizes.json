@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "3d31074c-2040-449a-8763-cc48c5785589",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-petg/petg-preto-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

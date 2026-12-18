@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "87e36fdd-c517-47c9-9bc5-27dabfca80a0",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063548808",
+    "article_number": "FL171-9005",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-black-2"
+      }
+    ]
+  },
+  {
+    "uuid": "60c6b4de-7d04-44cf-b115-fe5eecafcc44",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063548822",
+    "article_number": "FLR171-9005",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-black"
+      }
+    ]
+  }
+]

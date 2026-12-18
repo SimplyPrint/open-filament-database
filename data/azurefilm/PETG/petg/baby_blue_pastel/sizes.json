@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "ccd5e123-26e3-474e-84b1-4bc2bf875b44",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063544978",
+    "article_number": "FG171-5012",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-baby-blue-pastel"
+      }
+    ]
+  },
+  {
+    "uuid": "5a4be70a-6863-4180-b433-7c832d7aa449",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547306",
+    "article_number": "FGR171-5012",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-refill-baby-blue-pastel"
+      }
+    ]
+  }
+]

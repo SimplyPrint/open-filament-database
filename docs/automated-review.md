@@ -25,7 +25,7 @@ The summary comment holds only what the contributor needs:
 - how many comments and suggestions are on the diff;
 - one line when the sustainability data or a claimed brand holds the PR;
 - a **✏️ Fix in the web editor** link, only when there is something to fix;
-- one **🤖 Auto-merge:** line: whether the PR can merge on its own tonight, or what needs a maintainer. It leaves out what only the Auto-merge check can judge (the other checks, conflicts, the hour), so the check still decides;
+- one **🤖 Auto-merge:** line: whether the PR can merge on its own tonight, or what needs a maintainer. It leaves out what only the Auto-merge check can judge (the other checks, conflicts, the hour, the contribution terms), so the check still decides. The terms are left out because ticking their box only edits the description, which doesn't re-run the AI review, so the line would go stale;
 - at the end, the maintainers' **LGTM & merge** link.
 
 On the diff, a comment is a finding and its source, and a suggestion lists each value with its source.
@@ -38,7 +38,7 @@ What used to be in the comment for maintainers is elsewhere now:
 
 ## Auto-merge
 
-The **Auto-merge** check decides. Eligible PRs merge once a night, at 22:00 Copenhagen time, before the 00:00 import, if every check has been green for at least an hour by then. A PR that becomes eligible after 21:00 waits for the next night. Adding the `hold` label stops it.
+The **Auto-merge** check decides. Eligible PRs merge once a night, at 22:00 Copenhagen time, before the 00:00 import, if every check has been green or grey (skipped or neutral) for at least an hour by then. A cancelled, failed or still-running check holds it. The `Contribution terms` check is the exception: auto-merge reads the description itself (E23), so that check's state doesn't count. A PR that becomes eligible after 21:00 waits for the next night. Adding the `hold` label stops it.
 
 While a PR passes the check, it also carries the green `auto-merge` label, so the PR list shows what a nightly sweep will merge. The bot adds the label only when auto-merge is `on`; in shadow mode it removes any it finds. A closed PR keeps whatever label it had, so the label doesn't show who merged it. The label only reflects the check and decides nothing; removing it by hand doesn't stop a merge. Use `hold` for that. To switch auto-merge off, delete the label from the repo too: nothing runs in off mode to remove it.
 
@@ -49,7 +49,7 @@ While a PR passes the check, it also carries the green `auto-merge` label, so th
 | **changes** any other value, such as a name, colour, trait or link | Merges unless the AI review raises a 🔴 error on it, like new data. |
 | **deletes**, renames or removes anything, changes an `id`, `uuid` or `slicer_ids`, or sets `moved_from` (even in a new file) | Always needs a maintainer. |
 
-It never auto-merges claimed brands (their representative signs off) or sustainability data. Mechanical data follows the table above, like any other value. The author must also have accepted the [contribution terms](../CONTRIBUTING.md#contribution-terms). The full checklist (E1–E23) is in [`ofd/automerge/eligibility.py`](../ofd/automerge/eligibility.py) and on each PR's Auto-merge check.
+It never auto-merges claimed brands (their representative signs off) or sustainability data. Mechanical data follows the table above, like any other value. The author must also have accepted the [contribution terms](../CONTRIBUTING.md#contribution-terms). When those are all that keep a PR from merging, auto-merge skips it and asks for them in a comment, once per PR (only when auto-merge is `on`). The full checklist (E1–E23) is in [`ofd/automerge/eligibility.py`](../ofd/automerge/eligibility.py) and on each PR's Auto-merge check.
 
 ## Sustainability data
 

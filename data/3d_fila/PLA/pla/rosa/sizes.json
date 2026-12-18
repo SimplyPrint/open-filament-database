@@ -1,0 +1,39 @@
+[
+  {
+    "uuid": "bfbb282f-eea8-40c9-98ec-a4b2fc51cf65",
+    "filament_weight": 75,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-rosa/"
+      }
+    ]
+  },
+  {
+    "uuid": "6e2e3c12-cc25-45ca-94df-b44af1d24a34",
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-rosa/"
+      }
+    ]
+  },
+  {
+    "uuid": "1f6c5dca-f13b-4587-8c84-268e0bac5410",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-rosa/"
+      }
+    ]
+  }
+]

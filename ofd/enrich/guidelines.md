@@ -66,9 +66,10 @@ so a guess gains nothing.
 
 Gaps may list `sustainability/recycled_content`, `sustainability/bio_based_content`,
 `sustainability/carbon_footprints` and `sustainability/relative_claims` on a filament.
-These figures are copied into CO₂ calculations and consumer-facing material, so read
-the "🌱 Sustainability data" section of `docs/manual.md` and the schema in
-`schemas/sustainability_schema.json` before you propose one, and follow them exactly:
+These figures are copied into CO₂ calculations and consumer-facing material. Shape each
+entry per `schemas/sustainability_schema.json` and follow these rules exactly (the long
+form is the "Sustainability data" section of `docs/manual.md`; open it only for a case
+they don't cover):
 
 - **Copy, never compute**, and quote the sentence that contains the number. The check
   needs an unbroken piece of the quote of at least 15 characters around each number.

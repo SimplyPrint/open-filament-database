@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "08e65415-1436-4cbc-bfb3-45522c92b70a",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla/pla-aluminio-premium-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

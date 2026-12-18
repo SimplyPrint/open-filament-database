@@ -2,11 +2,28 @@
   {
     "uuid": "6901fc1e-d766-4dae-b1ed-3ff5618c40e7",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063540925",
+    "article_number": "FG171-9005"
   },
   {
     "uuid": "55ebfb6f-cd0f-40ce-add6-d7eaa00bbd24",
     "filament_weight": 2100,
     "diameter": 1.75
+  },
+  {
+    "uuid": "2388f999-cf53-44f0-aa6a-687b42ed2354",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544398",
+    "article_number": "FGR171-9005",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-refill-black"
+      }
+    ]
   }
 ]

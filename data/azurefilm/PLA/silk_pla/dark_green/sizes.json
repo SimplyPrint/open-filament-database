@@ -1,0 +1,17 @@
+[
+  {
+    "uuid": "aa62c7d4-189f-4b9b-8b45-9a54ddaa405e",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547993",
+    "article_number": "FLR171-6005",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-dark-green"
+      }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "uuid": "584361c0-8473-4bc4-951e-affa25bd8c40",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063548914",
+    "article_number": "FL171-5017",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-tropical-teal"
+      }
+    ]
+  },
+  {
+    "uuid": "10dbd4af-1946-4863-bd18-a4d933ba1d0a",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063548952",
+    "article_number": "FLR171-5017"
+  }
+]

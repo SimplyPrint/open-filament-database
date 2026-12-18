@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "e165f8d5-03b3-4d32-a9c3-9a14e3c6ef40",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063540192",
+    "article_number": "FP171-9007",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silber-1"
+      }
+    ]
+  },
+  {
+    "uuid": "102f84f3-7448-4418-b447-9431b4e8c488",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063545012",
+    "article_number": "FPR171-9007",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-silver-1"
+      }
+    ]
+  }
+]

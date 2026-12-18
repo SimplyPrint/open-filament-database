@@ -1,0 +1,20 @@
+{
+  "uuid": "77b06610-f967-469d-9ea5-c9eec62f6ac1",
+  "id": "cf20_core",
+  "name": "ASA-CF20 Core",
+  "diameter_tolerance": 0.02,
+  "density": 1.06,
+  "max_dry_temperature": 70,
+  "min_print_temperature": 250,
+  "max_print_temperature": 280,
+  "min_bed_temperature": 90,
+  "max_bed_temperature": 100,
+  "min_print_speed": 30,
+  "max_print_speed": 250,
+  "min_fan_speed": 0,
+  "max_fan_speed": 20,
+  "dry_temperature": 60,
+  "dry_time": 6,
+  "min_nozzle_diameter": 0.4,
+  "data_sheet_url": "https://drive.google.com/file/d/1vSsvLE2CUd1k0O8zc4o5uIytzRfH-057/view"
+}

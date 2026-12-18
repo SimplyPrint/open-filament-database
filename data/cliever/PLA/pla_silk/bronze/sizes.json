@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "6e4604e6-6ab6-482f-9d42-b3e44f026839",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla-silk/pla-silk-bronze-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

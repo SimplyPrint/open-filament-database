@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "f2777e26-a5a3-4456-8ba7-58c3d9f6ae4b",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063544961",
+    "article_number": "FG171-3015",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-ice-cream-pink-pastel"
+      }
+    ]
+  },
+  {
+    "uuid": "2da32a82-8e77-41bd-8b12-6a5a1f8e4379",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547290",
+    "article_number": "FGR171-3015",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-pastel-refill-ice-cream-pink"
+      }
+    ]
+  }
+]

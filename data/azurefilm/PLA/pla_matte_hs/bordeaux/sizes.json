@@ -6,5 +6,20 @@
     "empty_spool_weight": 1000,
     "gtin": "3830063546828",
     "article_number": "FM171-4004"
+  },
+  {
+    "uuid": "ca1d87e6-9696-4d32-ba48-4e3abbfa47ab",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546804",
+    "article_number": "FMR171-4004",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-matte-hs-refill-bordeaux"
+      }
+    ]
   }
 ]

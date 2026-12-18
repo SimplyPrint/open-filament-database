@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "521a1f9f-0afb-44e2-9e3a-ad6f4505c8ca",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063540062",
+    "article_number": "FP171-1021T",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-yellow-transparent"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "91102eac-8e8a-48c9-9c3c-35c844ca6664",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla-silk/pla-silk-silver-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

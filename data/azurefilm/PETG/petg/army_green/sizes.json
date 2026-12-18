@@ -1,0 +1,24 @@
+[
+  {
+    "uuid": "52f7cc66-cf14-4d90-8ef1-6ddf61081a20",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063548044",
+    "article_number": "FG171-6003"
+  },
+  {
+    "uuid": "d9a9b3eb-1504-4ca5-a804-0e57c0570aa1",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063549034",
+    "article_number": "FGR171-6003",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-army-green"
+      }
+    ]
+  }
+]

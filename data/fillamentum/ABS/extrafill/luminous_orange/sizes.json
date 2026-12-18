@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "fc49a83f-e059-44bf-9544-4bd56faab411",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632811145",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-luminous-orange?variant=941573163"
+      }
+    ]
+  },
+  {
+    "uuid": "b06f0e29-94ba-4758-83aa-1bc859e760b6",
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632812159",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-luminous-orange?variant=941573167"
+      }
+    ]
+  }
+]

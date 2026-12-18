@@ -162,6 +162,55 @@ describe('VariantForm round trip', () => {
 		});
 	});
 
+	describe('traits inherited from the filament', () => {
+		const VARIANT = {
+			id: 'red',
+			slug: 'red',
+			name: 'Red',
+			color_hex: '#FF0000',
+			traits: { matte: false, glow: true },
+			sizes: [{ filament_weight: 1000, diameter: 1.75 }]
+		};
+		const FILAMENT_TRAITS = { silk: true, matte: true };
+
+		it('submits only the overrides and explains the greyed traits', async () => {
+			const onSubmit = vi.fn();
+			render(VariantForm, { variant: VARIANT, filamentTraits: FILAMENT_TRAITS, onSubmit });
+
+			await waitFor(() => expect(screen.getByText(/Greyed traits come from the filament/)).toBeTruthy());
+			await toggleVariantDiscontinued();
+			const submitted = await submit(onSubmit);
+
+			expect(submitted.traits).toEqual({ matte: false, glow: true });
+		});
+
+		it('turns an inherited trait off, and back on', async () => {
+			const onSubmit = vi.fn();
+			render(VariantForm, { variant: VARIANT, filamentTraits: FILAMENT_TRAITS, onSubmit });
+
+			// Inherited silk: clicking writes false. Turned-off matte: clicking inherits it again.
+			await fireEvent.click(await screen.findByRole('button', { name: 'silk' }));
+			await fireEvent.click(screen.getByRole('button', { name: 'matte' }));
+			const submitted = await submit(onSubmit);
+
+			expect(submitted.traits).toEqual({ glow: true, silk: false });
+		});
+
+		it('drops traits entirely when nothing overrides the filament', async () => {
+			const onSubmit = vi.fn();
+			render(VariantForm, {
+				variant: { ...VARIANT, traits: { matte: false } },
+				filamentTraits: FILAMENT_TRAITS,
+				onSubmit
+			});
+
+			await fireEvent.click(await screen.findByRole('button', { name: 'matte' }));
+			const submitted = await submit(onSubmit);
+
+			expect(submitted.traits).toBeUndefined();
+		});
+	});
+
 	describe('variant in the on-disk shape (local mode)', () => {
 		const LOCAL_VARIANT = {
 			id: 'golden_red',

@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063549294",
     "article_number": "FM171-6003"
+  },
+  {
+    "uuid": "c6e72b33-c051-4dc8-bdef-06f052bd2b81",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063549317",
+    "article_number": "FMR171-6003",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-matte-hs-refill-army-green"
+      }
+    ]
   }
 ]

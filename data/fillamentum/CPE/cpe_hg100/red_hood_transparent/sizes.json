@@ -6,6 +6,25 @@
     "spool_refill": false,
     "empty_spool_weight": 250,
     "spool_core_diameter": 100,
-    "discontinued": false
+    "gtin": "8595632830023",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/cpe-hg100-red-hood-transparent?variant=4962677620765"
+      }
+    ]
+  },
+  {
+    "uuid": "0a792ee5-5763-457c-baf7-44ed41697a7f",
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632831020",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/cpe-hg100-red-hood-transparent?variant=4962677653533"
+      }
+    ]
   }
 ]

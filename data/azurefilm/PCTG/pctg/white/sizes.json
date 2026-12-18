@@ -3,6 +3,23 @@
     "uuid": "bb93d9f2-ee20-4877-8fc8-d33ac9e3ddaf",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "empty_spool_weight": 164
+    "empty_spool_weight": 164,
+    "gtin": "3830063544305",
+    "article_number": "FC171-9010"
+  },
+  {
+    "uuid": "f2ac37f6-21f2-4c60-9ac6-a09a5926ab57",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063543674",
+    "article_number": "FCR171-9010",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pctg-refill-white"
+      }
+    ]
   }
 ]

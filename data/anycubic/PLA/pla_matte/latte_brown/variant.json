@@ -1,0 +1,10 @@
+{
+  "uuid": "e8b2f2c9-6a8d-4a31-b046-01243bbc2ef6",
+  "id": "latte_brown",
+  "name": "Latte Brown",
+  "color_hex": "#E2C6A5",
+  "discontinued": false,
+  "traits": {
+    "matte": true
+  }
+}

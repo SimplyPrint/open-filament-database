@@ -1,0 +1,10 @@
+{
+  "uuid": "2e4540dd-72af-44b4-b73a-e67e63f75bb3",
+  "id": "sakura_pink",
+  "name": "Sakura Pink",
+  "color_hex": "#F4C1E1",
+  "discontinued": false,
+  "traits": {
+    "matte": true
+  }
+}

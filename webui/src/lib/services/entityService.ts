@@ -111,13 +111,20 @@ export async function deleteEntity(
  * @param existing - The current entity data
  * @param formData - New data from the form
  * @param preserveFields - Fields to always keep from existing data
+ * @param clearFields - Optional fields the form owns: left out of formData means the
+ *   user cleared them, so they're removed instead of kept from existing data
  */
 export function mergeEntityData<T extends Record<string, unknown>>(
 	existing: T,
 	formData: Partial<T>,
-	preserveFields: (keyof T)[] = ['id', 'slug'] as (keyof T)[]
+	preserveFields: (keyof T)[] = ['id', 'slug'] as (keyof T)[],
+	clearFields: (keyof T)[] = []
 ): T {
 	const merged = { ...existing, ...formData };
+
+	for (const field of clearFields) {
+		if (!(field in formData)) delete merged[field];
+	}
 
 	for (const field of preserveFields) {
 		if (existing[field] !== undefined) {

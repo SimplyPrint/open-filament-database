@@ -9,7 +9,14 @@ from datetime import datetime, timedelta, timezone
 
 import pytest
 
-from ofd.automerge.eligibility import LATER, REQUIRED_CONTEXTS, Snapshot, evaluate, review_items
+from ofd.automerge.eligibility import (
+    LATER,
+    REQUIRED_CONTEXTS,
+    TERMS_CONTEXT,
+    Snapshot,
+    evaluate,
+    review_items,
+)
 from ofd.automerge.proof import Leaf
 
 SHA = "a" * 40
@@ -325,3 +332,44 @@ def test_mechanical_data_is_merged_unless_its_sheet_disagrees():
     failures = {i.id: i.detail for i in evaluate(snapshot, at_merge=True).failures}
     assert list(failures) == ["E22"] and "2530 is not in source_quote" in failures["E22"]
     assert "E22" in [i.id for i in review_items(snapshot) if not i.ok]
+
+
+def test_the_review_comment_leaves_out_the_contribution_terms():
+    """Ticking the box only edits the description, which doesn't re-run the AI review,
+    so the comment would keep saying the terms are missing. The check still holds."""
+    snapshot = copy.deepcopy(green())
+    snapshot.pr["body"] = "No terms here."
+    assert "E23" not in [i.id for i in review_items(snapshot)]
+    assert [i.id for i in evaluate(snapshot, at_merge=True).failures] == ["E23"]
+
+
+@pytest.mark.parametrize("state", ["failure", "pending", "cancelled"])
+def test_the_contribution_terms_check_is_left_to_e23(state):
+    """The check lags behind a description edit; E23 reads the description itself."""
+    snapshot = copy.deepcopy(green())
+    snapshot.checks[TERMS_CONTEXT] = state
+    snapshot.ruleset_contexts.append(TERMS_CONTEXT)
+    result = evaluate(snapshot, at_merge=True)
+    assert result.eligible, [(i.id, i.detail) for i in result.failures]
+
+    snapshot.pr["body"] = "No terms here."
+    assert [i.id for i in evaluate(snapshot, at_merge=True).failures] == ["E23"]
+
+
+@pytest.mark.parametrize(
+    ("state", "ok"),
+    [
+        ("success", True),
+        ("neutral", True),
+        ("skipped", True),
+        ("pending", False),
+        ("failure", False),
+    ],
+)
+def test_only_green_or_grey_checks_pass(state, ok):
+    """Grey is skipped or neutral. ``check_states`` maps cancelled (and any other
+    conclusion) to failure, so a cancelled check holds the PR too."""
+    snapshot = copy.deepcopy(green())
+    snapshot.checks["Some other workflow"] = state
+    e16 = next(i for i in evaluate(snapshot, at_merge=True).items if i.id == "E16")
+    assert e16.ok is ok

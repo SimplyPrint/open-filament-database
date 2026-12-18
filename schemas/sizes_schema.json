@@ -33,6 +33,7 @@
             "diameter": {
                 "type": "number",
                 "description": "The diameter of the filament (in mm)",
+                "exclusiveMinimum": 0,
                 "default": 1.75
             },
             "spool_refill": {
@@ -198,7 +199,9 @@
                         },
                         "url": {
                             "type": "string",
-                            "$ref": "#/definitions/string_limit"
+                            "description": "The product page's full address, starting with http:// or https://",
+                            "pattern": "^https?://[^\\s/?#:.@]+(\\.[^\\s/?#:.@]+)+(:[0-9]+)?([/?#]\\S*)?$",
+                            "maxLength": 1000
                         },
                         "spool_refill": {
                             "type": "boolean",

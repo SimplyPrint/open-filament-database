@@ -1,6 +1,6 @@
 /**
- * Trait configuration for filament variants.
- * Derived from the variant JSON schema via API (x-category, x-label fields).
+ * Trait configuration for filaments and their variants.
+ * Derived from schemas/traits_schema.json via API (x-category, x-label fields).
  */
 
 import { fetchEntitySchema } from '$lib/services/schemaService';
@@ -17,12 +17,19 @@ export interface TraitCategory {
 }
 
 /**
- * Build trait categories from a variant schema object.
+ * Build trait categories from the traits schema (or an older variant schema that
+ * nested the traits under properties.traits).
  * Reads x-category, x-label, and description from each trait property.
  */
 export function buildTraitCategories(schema: any): Record<string, TraitCategory> {
-	const categoryLabels: Record<string, string> = schema['x-trait-categories'] || {};
-	const traitProps = schema?.properties?.traits?.properties || {};
+	const categoryLabels: Record<string, string> = schema?.['x-trait-categories'] || {};
+	// traits_schema.json (which has x-trait-categories) lists the traits as its own
+	// properties. An old variant schema nested them; a new one only $refs them, so it
+	// yields nothing rather than its own fields.
+	const traitProps =
+		schema?.properties?.traits?.properties ||
+		(schema?.['x-trait-categories'] ? schema?.properties : null) ||
+		{};
 
 	const categories: Record<string, TraitCategory> = {};
 
@@ -55,20 +62,21 @@ let _categories: Record<string, TraitCategory> = {};
 let _loaded = false;
 
 /**
- * Load trait configuration from the variant schema API.
+ * Load trait configuration from the traits schema API.
  * Must be called once before using sync accessors.
  * Safe to call multiple times (cached after first load).
  */
 export async function loadTraitConfig(): Promise<void> {
 	if (_loaded) return;
-	const schema = await fetchEntitySchema('variant');
+	// A deployed API older than traits_schema.json still has them in the variant schema.
+	const schema = (await fetchEntitySchema('traits')) ?? (await fetchEntitySchema('variant'));
 	if (schema) {
 		_categories = buildTraitCategories(schema);
 		_loaded = true;
 	}
 }
 
-/** Trait categories derived from the variant schema. Call loadTraitConfig() first. */
+/** Trait categories derived from the traits schema. Call loadTraitConfig() first. */
 export function getTraitCategories(): Record<string, TraitCategory> {
 	return _categories;
 }

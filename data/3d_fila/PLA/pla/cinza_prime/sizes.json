@@ -1,0 +1,39 @@
+[
+  {
+    "uuid": "592a3be7-a94a-4716-ac8d-94f7c69dd4ec",
+    "filament_weight": 75,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-cinza-prime/"
+      }
+    ]
+  },
+  {
+    "uuid": "692693df-6fc0-48ea-9520-21da41d824bf",
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-cinza-prime/"
+      }
+    ]
+  },
+  {
+    "uuid": "6a69330c-b629-4d59-a612-9d088e941a8d",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-cinza-prime/"
+      }
+    ]
+  }
+]

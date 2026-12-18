@@ -1,0 +1,9 @@
+{
+  "uuid": "c4c3abbd-babe-4cf0-b3df-ef333ae730fc",
+  "id": "gold_24k",
+  "name": "Gold 24K",
+  "color_hex": "#EBA728",
+  "traits": {
+    "silk": true
+  }
+}

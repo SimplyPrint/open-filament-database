@@ -1,0 +1,10 @@
+{
+  "uuid": "44ae7377-00f9-4644-b847-ab2d5d417902",
+  "id": "ice_blue",
+  "name": "Ice Blue",
+  "color_hex": "#8AD8ED",
+  "discontinued": false,
+  "traits": {
+    "matte": true
+  }
+}

@@ -3,6 +3,23 @@
     "uuid": "7932ad22-71e9-4dbd-8d66-8a99a04056d2",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "empty_spool_weight": 164
+    "empty_spool_weight": 164,
+    "gtin": "3830063545357",
+    "article_number": "FC171-7001"
+  },
+  {
+    "uuid": "4b69f9a5-4a00-4df8-95d6-7f513bd0a4bd",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544770",
+    "article_number": "FCR171-7001",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pctg-refill-grey"
+      }
+    ]
   }
 ]

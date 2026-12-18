@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063546835",
     "article_number": "FM171-6027"
+  },
+  {
+    "uuid": "77a809f1-4c0d-4fcd-8dd7-745c3532ab16",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546767",
+    "article_number": "FMR171-6027",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-matte-hs-refill-mint"
+      }
+    ]
   }
 ]

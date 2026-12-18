@@ -598,6 +598,9 @@ def export_api(
                         sizes_data.append(size_dict)
 
                     var_data = entity_to_dict(var)
+                    # What variant.json itself says, so the web editor edits the overrides
+                    # rather than the resolved `traits` (webui foldCloudTraits).
+                    var_data["own_traits"] = var.get("own_traits", {})
                     var_data["sizes"] = sizes_data
                     write_json(variants_path / f"{var['slug']}.json", var_data)
                     variant_count += 1

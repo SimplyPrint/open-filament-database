@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "fe96e71c-c7ff-4cc5-ac57-cdb1ca731814",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063544299",
+    "article_number": "FG171-9011",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-moon-light"
+      }
+    ]
+  },
+  {
+    "uuid": "66bd02c5-c803-4da2-9de4-7d2c7d5cf5ad",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547276",
+    "article_number": "FGR171-9011",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-refill-hyper-speed-moon-light"
+      }
+    ]
+  }
+]

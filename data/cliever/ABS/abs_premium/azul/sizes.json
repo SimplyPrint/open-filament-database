@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "a84e5482-ec99-4231-8756-c307875971a9",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "empty_spool_weight": 200,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-abs/abs-azul-1-75mm-1-kg-colecao-potencia"
+      }
+    ]
+  }
+]

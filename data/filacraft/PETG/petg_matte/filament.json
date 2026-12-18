@@ -1,0 +1,14 @@
+{
+  "uuid": "69e7a7ab-b2ca-4c32-a5f2-1e3e2b978396",
+  "id": "petg_matte",
+  "name": "PETG Matte",
+  "diameter_tolerance": 0.03,
+  "density": 1.27,
+  "min_print_temperature": 255,
+  "max_print_temperature": 260,
+  "min_bed_temperature": 65,
+  "max_bed_temperature": 75,
+  "min_print_speed": 40,
+  "max_print_speed": 250,
+  "discontinued": false
+}

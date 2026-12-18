@@ -1,0 +1,10 @@
+{
+  "uuid": "1882e1f7-4cdc-4371-a431-28190ff3b4bf",
+  "id": "dark_blue",
+  "name": "Dark Blue",
+  "color_hex": "#375172",
+  "discontinued": false,
+  "traits": {
+    "matte": true
+  }
+}

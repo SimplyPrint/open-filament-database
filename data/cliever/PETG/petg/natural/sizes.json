@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "9b146bd1-7877-4298-91f9-10fac22e916b",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-petg/petg-natural-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

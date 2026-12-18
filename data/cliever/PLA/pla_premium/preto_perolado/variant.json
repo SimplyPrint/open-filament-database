@@ -1,0 +1,10 @@
+{
+  "uuid": "81039d18-5985-4bd5-a3b3-028edb6aa358",
+  "id": "preto_perolado",
+  "name": "Preto Perolado",
+  "color_hex": "#1C1D1C",
+  "discontinued": false,
+  "traits": {
+    "pearlescent": true
+  }
+}

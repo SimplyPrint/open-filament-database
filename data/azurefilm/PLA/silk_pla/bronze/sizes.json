@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "b21898f1-81af-4274-aa86-0bfcc4fd43c4",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063548792",
+    "article_number": "FL171-3001",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-bronze-4"
+      }
+    ]
+  },
+  {
+    "uuid": "da63eb92-8852-4e1b-9cc3-f03e32791426",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547962",
+    "article_number": "FLR171-3001",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-bronze"
+      }
+    ]
+  }
+]

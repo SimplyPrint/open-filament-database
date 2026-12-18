@@ -2,6 +2,23 @@
   {
     "uuid": "75db7b8b-2dbf-4381-8f32-84dcb202921b",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063540963",
+    "article_number": "FG171-5015T"
+  },
+  {
+    "uuid": "e4b90e2c-7d89-4503-92ca-7c6b0153cfb5",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547160",
+    "article_number": "FGR171-5015T",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-refill-blue-transparent"
+      }
+    ]
   }
 ]

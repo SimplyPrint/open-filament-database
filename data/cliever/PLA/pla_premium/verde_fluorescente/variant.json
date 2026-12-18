@@ -1,0 +1,10 @@
+{
+  "uuid": "5a8d2d18-a54c-498d-b334-43e329ace545",
+  "id": "verde_fluorescente",
+  "name": "Verde Fluorescente",
+  "color_hex": "#16A429",
+  "discontinued": false,
+  "traits": {
+    "neon": true
+  }
+}

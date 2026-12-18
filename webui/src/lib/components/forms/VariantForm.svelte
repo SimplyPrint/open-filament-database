@@ -15,13 +15,14 @@
 		SizeCard,
 		TextField,
 		FormFieldRow,
-		SustainabilityEditor
+		SustainabilityEditor,
+		TraitPicker
 	} from '$lib/components/form-fields';
 	import { pruneEntry, pruneSustainability } from '$lib/utils/sustainability';
 	import { fetchEntitySchema } from '$lib/services/schemaService';
-	import { TRAIT_CATEGORIES, findTraitByKey } from '$lib/config/traitConfig';
-	import { PlusIcon, CloseIcon, CubeIcon, ChevronDownIcon } from '$lib/components/icons';
-	import { toggleSetItem } from '$lib/utils/setHelpers';
+	import { findTraitByKey } from '$lib/config/traitConfig';
+	import { PlusIcon, CubeIcon } from '$lib/components/icons';
+	import { ownTraits, trueKeys, type TraitMap } from '$lib/utils/traits';
 	import {
 		detectSuggestedTraits,
 		loadTraitRules,
@@ -97,10 +98,12 @@
 		 * field, so the recycled-trait check reads the effective value.
 		 */
 		filamentSustainability?: Sustainability;
+		/** The parent filament's traits, which this colour inherits unless it overrides them. */
+		filamentTraits?: TraitMap;
 		sharedLinkOwners?: Record<string, string[]>;
 	}
 
-	let { variant = null, schema: externalSchema, onSubmit, saving = false, draftKey, filamentName, materialType, siblingFibers = [], siblingNames = [], siblingTraits = [], sharedLinkOwners = {}, filamentSustainability }: Props = $props();
+	let { variant = null, schema: externalSchema, onSubmit, saving = false, draftKey, filamentName, materialType, siblingFibers = [], siblingNames = [], siblingTraits = [], sharedLinkOwners = {}, filamentSustainability, filamentTraits = {} }: Props = $props();
 
 	type ColorStandards = {
 		ral: string;
@@ -115,7 +118,7 @@
 		sizes: SizeWithId[];
 		nextSizeId: number;
 		nextLinkId: number;
-		selectedTraits: string[];
+		traits: TraitMap;
 		colorStandards: ColorStandards;
 		sustainability?: Sustainability;
 	};
@@ -239,13 +242,7 @@
 			}
 			formData = initializeFormData(preparedSchema, variant, config.hiddenFields, config.fieldMappings, config.typeOverrides);
 			initializeSizes();
-			selectedTraits = new Set(
-				variant?.traits
-					? Object.entries(variant.traits)
-							.filter(([_, v]) => v === true)
-							.map(([k]) => k)
-					: []
-			);
+			traits = cloneTraits(variant);
 			colorStandards = initializeColorStandards(variant?.color_standards);
 			sustainability = cloneSustainability(variant?.sustainability);
 		}
@@ -253,17 +250,17 @@
 
 	// ==================== TRAITS HANDLING ====================
 
-	// Traits state - set of selected trait keys (restored from draft if present)
-	let selectedTraits = $state<Set<string>>(
-		new Set(
-			initialDraft?.selectedTraits ??
-			(variant?.traits
-				? Object.entries(variant.traits)
-						.filter(([_, v]) => v === true)
-						.map(([k]) => k)
-				: [])
-		)
-	);
+	// The variant's own traits (restored from draft if present). `true` adds a trait for
+	// this colour, `false` turns off one the filament sets; anything else is inherited.
+	function cloneTraits(entity: { traits?: unknown } | null | undefined): TraitMap {
+		return { ...ownTraits(entity) };
+	}
+	let traits = $state<TraitMap>(initialDraft?.traits ?? cloneTraits(variant));
+
+	// Keys this colour effectively carries: the filament's, overridden by its own.
+	let selectedTraits = $derived(new Set(trueKeys({ ...filamentTraits, ...traits })));
+	// Inherited traits this colour turned off on purpose: never suggest them back.
+	let turnedOff = $derived(new Set(Object.keys(traits).filter((k) => traits[k] === false)));
 
 	// ==================== COLOR STANDARDS HANDLING ====================
 
@@ -308,65 +305,6 @@
 		}
 	});
 
-	// Trait search/filter
-	let traitSearch = $state('');
-	let expandedCategories = $state<Set<string>>(new Set(['appearance']));
-
-	// Dropdown state for traits
-	let showTraitDropdown = $state(false);
-	let addButtonRef = $state<HTMLSpanElement | null>(null);
-	let dropdownPosition = $state({ top: 0, right: 0 });
-
-	// Filter traits by search
-	let filteredCategories = $derived.by(() => {
-		if (!traitSearch.trim()) return TRAIT_CATEGORIES;
-
-		const search = traitSearch.toLowerCase();
-		const filtered: typeof TRAIT_CATEGORIES = {};
-
-		for (const [catKey, category] of Object.entries(TRAIT_CATEGORIES)) {
-			const matchingTraits = category.traits.filter(
-				(t) => t.label.toLowerCase().includes(search) || t.description.toLowerCase().includes(search)
-			);
-			if (matchingTraits.length > 0) {
-				filtered[catKey] = { ...category, traits: matchingTraits };
-			}
-		}
-		return filtered;
-	});
-
-	// Toggle category expansion
-	function toggleCategory(catKey: string) {
-		expandedCategories = toggleSetItem(expandedCategories, catKey);
-	}
-
-	// Toggle dropdown
-	function toggleTraitDropdown(event: MouseEvent) {
-		if (!showTraitDropdown && addButtonRef) {
-			const rect = addButtonRef.getBoundingClientRect();
-			dropdownPosition = {
-				top: rect.bottom + 4,
-				right: window.innerWidth - rect.right
-			};
-		}
-		showTraitDropdown = !showTraitDropdown;
-		if (showTraitDropdown) {
-			traitSearch = '';
-		}
-	}
-
-	// Remove trait
-	function removeTrait(key: string) {
-		selectedTraits.delete(key);
-		selectedTraits = new Set(selectedTraits);
-	}
-
-	// Add trait from dropdown.
-	function addTrait(key: string) {
-		selectedTraits.add(key);
-		selectedTraits = new Set(selectedTraits);
-	}
-
 	// ==================== FIBER CONFLICT GUARD ====================
 	// A filament can't mix carbon fiber and glass fiber across its variants. The guard
 	// is deliberately reactive rather than pre-emptive: every trait stays selectable,
@@ -384,7 +322,7 @@
 	// ==================== TRAIT SUGGESTIONS ====================
 	// Two independent signals, shown as one list:
 	//   - the name (silk_pla, PA6-CF, "Glow in the Dark Green"), via the shared
-	//     `x-trait-rules` table in the variant schema; and
+	//     table in `schemas/trait_rules.json`; and
 	//   - the siblings — a trait every other colour of this filament carries is
 	//     almost certainly right for this one too (99.3% across the current tree).
 	// Like the other form nudges, the banner disappears once the suggested traits
@@ -396,11 +334,15 @@
 
 	// Trait keys suggested by the current name context.
 	let nameSuggestions = $derived(
-		detectSuggestedTraits(traitRules, materialType, filamentName, formData?.name)
+		detectSuggestedTraits(traitRules, materialType, filamentName, formData?.name).filter(
+			(k) => !turnedOff.has(k)
+		)
 	);
 
 	// Trait keys every sibling colour carries and this variant doesn't.
-	let siblingSuggestions = $derived(suggestTraitsFromSiblings(siblingTraits, selectedTraits));
+	let siblingSuggestions = $derived(
+		suggestTraitsFromSiblings(siblingTraits, selectedTraits).filter((k) => !turnedOff.has(k))
+	);
 
 	/** Why a trait is being suggested — shown on the chip so the nudge is arguable. */
 	let suggestionReasons = $derived.by(() => {
@@ -424,14 +366,22 @@
 		)
 	);
 
+	/** Adding a trait the filament already has just clears this colour's override. */
+	function withTrait(current: TraitMap, key: string): TraitMap {
+		if (filamentTraits[key] === true) {
+			const rest = { ...current };
+			delete rest[key];
+			return rest;
+		}
+		return { ...current, [key]: true };
+	}
+
 	function addSuggestion(key: string) {
-		selectedTraits.add(key);
-		selectedTraits = new Set(selectedTraits);
+		traits = withTrait(traits, key);
 	}
 
 	function addAllSuggestions() {
-		for (const key of pendingSuggestions) selectedTraits.add(key);
-		selectedTraits = new Set(selectedTraits);
+		traits = pendingSuggestions.reduce(withTrait, traits);
 	}
 
 	/** Other colours of this filament using this exact URL — drives the per-link hint. */
@@ -754,20 +704,16 @@
 			return sizeValue;
 		});
 
-		// Build traits object (only include true values)
-		const traitsData: Record<string, boolean> = {};
-		for (const trait of selectedTraits) {
-			traitsData[trait] = true;
-		}
+		// The variant's own traits, `false` overrides included. Undefined when empty so
+		// the spread in the parent page wipes removed ones.
+		const traitsData: TraitMap = $state.snapshot(traits);
 
 		// Build submit data using utility (handles field mappings automatically)
 		const submitData = buildSubmitData(preparedSchema, data, config.hiddenFields, config.fieldMappings, config.transforms);
 
 		// Add custom fields not handled by schema
 		submitData.sizes = sizesData;
-		if (Object.keys(traitsData).length > 0) {
-			submitData.traits = traitsData;
-		}
+		submitData.traits = Object.keys(traitsData).length > 0 ? traitsData : undefined;
 
 		// Include only color standards with non-empty values. Set to undefined when all
 		// blank so the spread in the parent page wipes any previously saved standards.
@@ -807,14 +753,12 @@
 			sizes,
 			nextSizeId,
 			nextLinkId,
-			selectedTraits: [...selectedTraits],
+			traits: $state.snapshot(traits),
 			colorStandards,
 			sustainability: $state.snapshot(sustainability)
 		});
 	});
 </script>
-
-<svelte:window onkeydown={(e) => { if (e.key === 'Escape' && showTraitDropdown) { e.stopImmediatePropagation(); showTraitDropdown = false; } }} />
 
 {#if !preparedSchema}
 	<div class="flex items-center justify-center h-32">
@@ -892,148 +836,54 @@
 
 		<!-- Traits Section -->
 		<div class="border-t pt-4 mt-2">
-			<div class="flex items-center justify-between mb-3">
-				<h3 class="text-sm font-medium text-foreground flex items-center">
-					Traits
-					<Tooltip text={SECTION_TOOLTIPS.traits} />
-				</h3>
-				<span bind:this={addButtonRef}>
-					<Button
-						variant="outline"
-						size="sm"
-						onclick={toggleTraitDropdown}
-						class="border-dashed"
-					>
-						<PlusIcon class="h-3 w-3" />
-						Add
-					</Button>
-				</span>
-			</div>
-
-			<!-- Fiber conflict guard: a filament can't mix carbon fiber and glass fiber -->
-			{#if fiberConflict}
-				<FixHint level="error" compact message={fiberConflict.message} class="mb-3" />
-			{/if}
-
-			<!-- Suggested traits, from the name and from the filament's other colours -->
-			{#if pendingSuggestions.length > 0}
-				<div class="mb-3 flex flex-col gap-2 rounded-md border border-primary/30 bg-primary/5 p-2.5">
-					<span class="text-xs text-foreground">This variant likely needs:</span>
-					<div class="flex flex-wrap gap-1.5">
-						{#each pendingSuggestions as key (key)}
-							{@const info = findTraitByKey(key)}
-							{@const reason = suggestionReasons.get(key)}
-							<Button
-								variant="outline"
-								size="sm"
-								onclick={() => addSuggestion(key)}
-								class="h-7 rounded-full border-primary/40 px-3 text-xs"
-								title={[info?.description, reason && `Suggested because ${reason}.`]
-									.filter(Boolean)
-									.join(' ')}
-							>
-								<PlusIcon class="h-3 w-3" />
-								{info?.label || key}
-								{#if reason}
-									<span class="ml-1 text-muted-foreground">— {reason}</span>
-								{/if}
-							</Button>
-						{/each}
-						{#if pendingSuggestions.length > 1}
-							<Button
-								variant="secondary"
-								size="sm"
-								onclick={addAllSuggestions}
-								class="h-7 rounded-full px-3 text-xs"
-							>
-								Add all
-							</Button>
-						{/if}
-					</div>
-				</div>
-			{/if}
-
-			<!-- Selected traits as tiles -->
-			<div class="flex flex-wrap gap-1.5">
-				{#each [...selectedTraits] as traitKey}
-					{@const traitInfo = findTraitByKey(traitKey)}
-					<Button
-						variant="secondary"
-						size="sm"
-						onclick={() => removeTrait(traitKey)}
-						class="h-7 rounded-full px-3 text-xs"
-						title="Click to remove: {traitInfo?.description}"
-					>
-						{traitInfo?.label || traitKey}
-						<CloseIcon class="h-3 w-3" />
-					</Button>
-				{/each}
-				{#if selectedTraits.size === 0}
-					<span class="text-xs text-muted-foreground">No traits selected</span>
+			<TraitPicker
+				bind:value={traits}
+				inherited={filamentTraits}
+				tooltip={SECTION_TOOLTIPS.traits}
+			>
+				<!-- Fiber conflict guard: a filament can't mix carbon fiber and glass fiber -->
+				{#if fiberConflict}
+					<FixHint level="error" compact message={fiberConflict.message} class="mb-3" />
 				{/if}
-			</div>
 
-			<!-- Dropdown menu -->
-			{#if showTraitDropdown}
-				<!-- svelte-ignore a11y_no_static_element_interactions a11y_click_events_have_key_events -->
-				<div class="fixed inset-0 z-[99]" onclick={() => (showTraitDropdown = false)}></div>
-				<div
-					class="fixed w-72 bg-popover border border-border rounded-lg shadow-lg z-100 max-h-80 overflow-hidden flex flex-col"
-					style="top: {dropdownPosition.top}px; right: {dropdownPosition.right}px;"
-					role="listbox"
-					aria-label="Select traits"
-				>
-					<div class="p-2 border-b border-border">
-						<input
-							type="text"
-							bind:value={traitSearch}
-							placeholder="Search traits..."
-							class="w-full px-2 py-1.5 text-sm bg-background text-foreground border border-border rounded focus:ring-1 focus:ring-ring focus:border-ring"
-						/>
-					</div>
-
-					<div class="overflow-y-auto flex-1 p-1">
-						{#each Object.entries(filteredCategories) as [catKey, category]}
-							{@const unselectedTraits = category.traits.filter((t) => !selectedTraits.has(t.key))}
-							{#if unselectedTraits.length > 0}
-								<div class="mb-1">
-									<Button
-										variant="ghost"
-										size="sm"
-										onclick={() => toggleCategory(catKey)}
-										class="w-full h-auto justify-between px-2 py-1.5 text-xs font-medium text-muted-foreground hover:text-foreground"
-									>
-										<span>{category.label}</span>
-										<ChevronDownIcon
-											class="h-3 w-3 transition-transform {expandedCategories.has(catKey) ? 'rotate-180' : ''}"
-										/>
-									</Button>
-									{#if expandedCategories.has(catKey)}
-										<div class="pl-2 py-1 space-y-0.5">
-											{#each unselectedTraits as trait}
-												<Button
-													variant="ghost"
-													size="sm"
-													onclick={() => addTrait(trait.key)}
-													class="w-full h-auto justify-start px-2 py-1 text-xs hover:bg-primary/10"
-													title={trait.description}
-												>
-													<PlusIcon class="h-3 w-3 text-muted-foreground" />
-													{trait.label}
-												</Button>
-											{/each}
-										</div>
+				<!-- Suggested traits, from the name and from the filament's other colours -->
+				{#if pendingSuggestions.length > 0}
+					<div class="mb-3 flex flex-col gap-2 rounded-md border border-primary/30 bg-primary/5 p-2.5">
+						<span class="text-xs text-foreground">This variant likely needs:</span>
+						<div class="flex flex-wrap gap-1.5">
+							{#each pendingSuggestions as key (key)}
+								{@const info = findTraitByKey(key)}
+								{@const reason = suggestionReasons.get(key)}
+								<Button
+									variant="outline"
+									size="sm"
+									onclick={() => addSuggestion(key)}
+									class="h-7 rounded-full border-primary/40 px-3 text-xs"
+									title={[info?.description, reason && `Suggested because ${reason}.`]
+										.filter(Boolean)
+										.join(' ')}
+								>
+									<PlusIcon class="h-3 w-3" />
+									{info?.label || key}
+									{#if reason}
+										<span class="ml-1 text-muted-foreground">— {reason}</span>
 									{/if}
-								</div>
+								</Button>
+							{/each}
+							{#if pendingSuggestions.length > 1}
+								<Button
+									variant="secondary"
+									size="sm"
+									onclick={addAllSuggestions}
+									class="h-7 rounded-full px-3 text-xs"
+								>
+									Add all
+								</Button>
 							{/if}
-						{/each}
-
-						{#if Object.keys(filteredCategories).length === 0}
-							<div class="text-center py-4 text-sm text-muted-foreground">No traits found</div>
-						{/if}
+						</div>
 					</div>
-				</div>
-			{/if}
+				{/if}
+			</TraitPicker>
 		</div>
 
 		<!-- Sustainability Section -->

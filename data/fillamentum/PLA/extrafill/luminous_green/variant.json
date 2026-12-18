@@ -1,0 +1,12 @@
+{
+  "uuid": "58eecc5b-194b-4964-a51f-3552ab9c55d8",
+  "id": "luminous_green",
+  "name": "Luminous Green",
+  "color_hex": "#00B51A",
+  "color_standards": {
+    "ral": "6038"
+  },
+  "traits": {
+    "neon": true
+  }
+}

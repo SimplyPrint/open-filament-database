@@ -4,9 +4,9 @@
   "material_class": "FFF",
   "default_slicer_settings": {
     "generic": {
-      "bed_temp": 60,
       "first_layer_bed_temp": 65,
       "first_layer_nozzle_temp": 220,
+      "bed_temp": 60,
       "nozzle_temp": 210
     }
   }

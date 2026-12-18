@@ -209,5 +209,23 @@ describe('Entity Service', () => {
 
 			expect(result.slug).toBe('new-slug');
 		});
+
+		it('should drop clear fields the form left out', () => {
+			const existing = { id: 'test', name: 'Old', website: 'https://hijacked.example', source: 'x' };
+			const formData = { name: 'New' };
+
+			const result = mergeEntityData(existing, formData, ['id'], ['website']);
+
+			expect('website' in result).toBe(false);
+			expect(result.source).toBe('x');
+		});
+
+		it('should keep clear fields the form sent', () => {
+			const existing = { id: 'test', website: 'https://old.example' };
+
+			const result = mergeEntityData(existing, { website: 'https://new.example' }, ['id'], ['website']);
+
+			expect(result.website).toBe('https://new.example');
+		});
 	});
 });

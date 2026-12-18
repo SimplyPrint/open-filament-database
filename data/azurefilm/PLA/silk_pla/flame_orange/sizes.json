@@ -2,6 +2,23 @@
   {
     "uuid": "76289fbc-844f-49f3-a496-35c70b07500b",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542684",
+    "article_number": "FL171-2010"
+  },
+  {
+    "uuid": "5195ecce-b224-4d32-9b6c-301546f482a6",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547887",
+    "article_number": "FLR171-2010",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-flame-orange"
+      }
+    ]
   }
 ]

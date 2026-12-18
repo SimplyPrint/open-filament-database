@@ -1,0 +1,39 @@
+[
+  {
+    "uuid": "fbffed34-b46b-4ef5-a91c-c94db7a2f5a2",
+    "filament_weight": 75,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-azul-cobalto-175mm/"
+      }
+    ]
+  },
+  {
+    "uuid": "d7f5be6e-d7d9-491c-8ff3-aa91c23c31fd",
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-azul-cobalto-175mm/"
+      }
+    ]
+  },
+  {
+    "uuid": "1d9af708-7f1f-4a1b-b0c3-7bce7c767ff7",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-azul-cobalto-175mm/"
+      }
+    ]
+  }
+]

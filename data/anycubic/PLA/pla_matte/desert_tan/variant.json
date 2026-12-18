@@ -1,0 +1,10 @@
+{
+  "uuid": "41b2e0fd-c64e-4788-8806-89f3aea01b62",
+  "id": "desert_tan",
+  "name": "Desert Tan",
+  "color_hex": "#DCCAA9",
+  "discontinued": false,
+  "traits": {
+    "matte": true
+  }
+}

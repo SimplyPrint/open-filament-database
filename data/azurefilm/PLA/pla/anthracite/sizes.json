@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063543643",
     "article_number": "FP171-7016"
+  },
+  {
+    "uuid": "7e8b55a6-c0d5-400a-a653-8addc57fe554",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547061",
+    "article_number": "FPR171-7016",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-anthracite"
+      }
+    ]
   }
 ]

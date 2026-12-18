@@ -1,0 +1,39 @@
+[
+  {
+    "uuid": "f5fcf1a1-f2c6-45cd-a81c-4a45e448054b",
+    "filament_weight": 75,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-rosa-salmao/"
+      }
+    ]
+  },
+  {
+    "uuid": "48508de5-a10a-487d-b473-38d4411eed7d",
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-rosa-salmao/"
+      }
+    ]
+  },
+  {
+    "uuid": "d3566ee4-8c26-494c-bc7b-d521a8597de5",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-rosa-salmao/"
+      }
+    ]
+  }
+]

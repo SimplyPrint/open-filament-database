@@ -31,7 +31,8 @@ interface ValidationResult {
 // --- Schema cache ---
 
 const SCHEMA_NAMES = ['brand', 'material', 'filament', 'variant', 'store', 'sizes', 'material_types'] as const;
-type SubSchemaName = 'sustainability' | 'mechanical';
+/** A sub-schema's name, `x` of a `./x_schema.json` reference (see SUB_SCHEMA_REF). */
+type SubSchemaName = string;
 type SchemaName = (typeof SCHEMA_NAMES)[number] | SubSchemaName;
 
 import { ENTITY_CONFIGS, SCHEMA_DIR } from './entityConfig';
@@ -124,68 +125,82 @@ function createAjvInstance(): Ajv {
 }
 
 /**
- * Recursively resolve external `$ref`s (e.g. `./material_types_schema.json`) by
- * inlining the referenced schema content. This avoids AJV's relative-URI
- * resolution issues when the referring schema has no `$id`.
+ * A schema's reference to a sibling file: `./traits_schema.json`, `traits_schema.json` or
+ * either with a `#/...` fragment. The name has no `/` or `.`, so a reference can never
+ * reach outside the schemas folder (or the API's schemas path) it is fetched from.
  */
-function resolveExternalRefs(schema: unknown, refMap: Record<string, object>): unknown {
-	if (typeof schema !== 'object' || schema === null) return schema;
-	if (Array.isArray(schema)) return schema.map((item) => resolveExternalRefs(item, refMap));
+const SUB_SCHEMA_REF = /^(?:\.\/)?([A-Za-z0-9_-]+)_schema\.json(?:#.*)?$/;
 
-	const obj = schema as Record<string, unknown>;
+/** Ajv needs an absolute base to resolve `./x_schema.json` against; nothing is fetched from it. */
+const SCHEMA_BASE_URI = 'https://schemas.openfilamentdatabase.invalid/';
 
-	// If this node is a $ref pointing to an external schema we know about, inline it
-	if (typeof obj.$ref === 'string' && obj.$ref in refMap) {
-		const resolved = { ...refMap[obj.$ref] } as Record<string, unknown>;
-		// Strip meta fields that shouldn't appear inside a definition
-		delete resolved.$id;
-		delete resolved.$schema;
-		return resolved;
+/** Every `./x_schema.json` reference in a schema, as sub-schema names. */
+function collectSubSchemaRefs(schema: unknown, found: Set<SubSchemaName> = new Set()) {
+	if (typeof schema !== 'object' || schema === null) return found;
+	if (Array.isArray(schema)) {
+		for (const item of schema) collectSubSchemaRefs(item, found);
+		return found;
 	}
-
-	const result: Record<string, unknown> = {};
-	for (const [key, value] of Object.entries(obj)) {
-		result[key] = resolveExternalRefs(value, refMap);
+	for (const [key, value] of Object.entries(schema)) {
+		const match = key === '$ref' && typeof value === 'string' ? SUB_SCHEMA_REF.exec(value) : null;
+		if (match) found.add(match[1]);
+		else collectSubSchemaRefs(value, found);
 	}
-	return result;
+	return found;
 }
 
 /**
- * An optional sub-schema (sustainability, mechanical), never fatal: it is not prefetched,
- * so a deployed API that predates it cannot block every submission. Falls back to the
- * checkout's copy, then to `permissive` (CI's ofd-validator still checks the data in full).
+ * A schema another one refers to. One of SCHEMA_NAMES (e.g. material_types) is required,
+ * so a failure is reported, as for the entity's own schema. Any other sub-schema is
+ * optional: a deployed API that predates one must not block every submission, so it
+ * falls back to the checkout's copy, then to a schema that accepts anything (CI's
+ * ofd-validator still checks the data in full). The fallback is cached like a fetched
+ * schema, so a missing one isn't requested again for every entity in a submission.
  */
-async function fetchSubSchema(name: SubSchemaName, permissive: object): Promise<object> {
+async function fetchSubSchema(name: SubSchemaName): Promise<object> {
+	if ((SCHEMA_NAMES as readonly string[]).includes(name)) return fetchSchema(name);
 	try {
 		return await fetchSchema(name);
 	} catch {
+		let schema: object = {};
 		try {
-			const content = await fs.readFile(`${SCHEMA_DIR}/${name}_schema.json`, 'utf-8');
-			return JSON.parse(content);
+			schema = JSON.parse(await fs.readFile(`${SCHEMA_DIR}/${name}_schema.json`, 'utf-8'));
 		} catch {
-			return permissive;
+			// No copy here either: accept anything.
 		}
+		schemaCache.set(name, { schema, fetchedAt: Date.now() });
+		return schema;
 	}
 }
 
+/**
+ * Compile an entity's schema with every sub-schema it refers to, directly or through
+ * another sub-schema. The references are found in the schemas themselves rather than
+ * listed here, so a sub-schema the API starts serving works without an editor
+ * redeploy (#1023).
+ */
 async function compileValidator(entityType: SchemaName) {
 	const ajv = createAjvInstance();
+	const withId = (schema: object, name: SchemaName) => ({
+		...schema,
+		$id: `${SCHEMA_BASE_URI}${name}_schema.json`
+	});
 
-	// Inline external $refs so AJV never needs to resolve relative URIs
-	const [materialTypesSchema, sustainabilitySchema, mechanicalSchema] = await Promise.all([
-		fetchSchema('material_types'),
-		fetchSubSchema('sustainability', { type: 'object' }),
-		fetchSubSchema('mechanical', { type: 'array' })
-	]);
-	const refMap: Record<string, object> = {
-		'./material_types_schema.json': materialTypesSchema,
-		'./sustainability_schema.json': sustainabilitySchema,
-		'./mechanical_schema.json': mechanicalSchema
-	};
+	const root = await fetchSchema(entityType);
+	const loaded = new Set<SchemaName>([entityType]);
+	let pending = [...collectSubSchemaRefs(root)].filter((name) => !loaded.has(name));
+	while (pending.length > 0) {
+		for (const name of pending) loaded.add(name);
+		const schemas = await Promise.all(pending.map((name) => fetchSubSchema(name)));
+		const next = new Set<SchemaName>();
+		schemas.forEach((schema, i) => {
+			ajv.addSchema(withId(schema, pending[i]));
+			for (const name of collectSubSchemaRefs(schema)) if (!loaded.has(name)) next.add(name);
+		});
+		pending = [...next];
+	}
 
-	const rawSchema = await fetchSchema(entityType);
-	const schema = resolveExternalRefs(rawSchema, refMap);
-	return ajv.compile(schema as object);
+	return ajv.compile(withId(root, entityType));
 }
 
 // --- Sanitization ---

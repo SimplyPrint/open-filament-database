@@ -28,10 +28,10 @@ from ofd.automerge.eligibility import (
     AUTOMERGE_LABEL_COLOR,
     AUTOMERGE_LABEL_DESCRIPTION,
     DELAY_MINUTES,
-    IGNORED_CONTEXTS,
-    SELF_CONTEXT,
+    PASSING,
     Eligibility,
     Snapshot,
+    counted_checks,
     evaluate,
 )
 from ofd.automerge.proof import (
@@ -46,6 +46,7 @@ from ofd.automerge.proof import (
     verify_finding,
 )
 from ofd.brand_claims import CLAIMS_FILE, brands_touched, load_claims
+from ofd.contribution_terms import TERMS_PATH
 from ofd.enrich.verify import Fetcher
 from ofd.review import github
 from ofd.review.gitdata import TreeReader, changed_files, raw_diff
@@ -59,6 +60,18 @@ LGTM_MESSAGE = (
     "00:00 Danish time :D"
 )
 REVIEW_ARTIFACT = "ai-review-{pr}"
+# Posted once per PR, when unticked contribution terms (E23) are all that keeps it from
+# auto-merging. Found again by the marker, which stays after the box is ticked.
+TERMS_MARKER = "<!-- ofd-automerge:contribution-terms -->"
+TERMS_WARNING = (
+    f"{TERMS_MARKER}\n"
+    "This pull request could merge on its own, but the contribution terms haven't been "
+    "accepted, so auto-merge skips it. Please add this line to the description and "
+    "tick it:\n\n"
+    "- [x] I agree to the [contribution terms](https://github.com/SimplyPrint/"
+    f"open-filament-database/blob/main/{TERMS_PATH})\n\n"
+    "Auto-merge looks again when you edit the description."
+)
 # GitHub computes ``mergeable`` lazily and starts over after every push to main: the
 # first read after one is null for a few seconds. Ask again before judging E18.
 MERGEABLE_TRIES = 6
@@ -122,23 +135,62 @@ def download_review(repo: str, number: int, head_sha: str) -> dict | None:
     return None
 
 
+# How strongly a state speaks for its name when two checks share it: a failure or a
+# pending run anywhere holds the name, and among passing ones a real success beats a
+# grey one, the way GitHub lets a skipped twin through a required check.
+_STATE_WEIGHT = {"failure": 4, "pending": 3, "success": 2, "neutral": 1, "skipped": 0}
+
+
+def _check_runs(repo: str, sha: str) -> list[dict]:
+    """Every check run on ``sha``, past the first 100. The response wraps its list in
+    ``check_runs``, so ``github.api_list`` can't page it."""
+    runs: list[dict] = []
+    page = 1
+    while True:
+        body = github.api(f"repos/{repo}/commits/{sha}/check-runs?per_page=100&page={page}")
+        batch = (body or {}).get("check_runs", [])
+        runs += batch
+        if len(batch) < 100:
+            return runs
+        page += 1
+
+
+def _run_state(run: dict) -> str:
+    if run.get("status") != "completed":
+        return "pending"
+    state = run.get("conclusion") or "failure"
+    return state if state in ("success", "neutral", "skipped") else "failure"
+
+
 def check_states(repo: str, sha: str) -> dict[str, str]:
-    """Check-run and status name -> success | neutral | skipped | pending | failure."""
-    states: dict[str, str] = {}
-    runs = github.api(f"repos/{repo}/commits/{sha}/check-runs?per_page=100") or {}
-    for run in runs.get("check_runs", []):
-        if run.get("status") != "completed":
-            state = "pending"
-        else:
-            state = run.get("conclusion") or "failure"
-            if state not in ("success", "neutral", "skipped"):
-                state = "failure"
-        # The newest run of a name wins.
-        states[run["name"]] = state
+    """Check-run and status name -> success | neutral | skipped | pending | failure.
+
+    A check is its app plus its name, and its newest run is the one that counts:
+    GitHub lists the newest first, and a re-run that passed must not stay hidden
+    behind the failure it replaced (#992). Ids only grow; a check suite would not do
+    as the key, since a re-run can land in a new one. Two different checks (or a
+    check and a commit status) that share a name are then merged by
+    ``_STATE_WEIGHT``, so neither can hide the other's failure.
+    """
+    newest: dict[tuple, dict] = {}
+    for run in _check_runs(repo, sha):
+        key = ((run.get("app") or {}).get("id"), run["name"])
+        order = (run.get("id") or 0, run.get("started_at") or "")
+        if key not in newest or order >= (
+            newest[key].get("id") or 0,
+            newest[key].get("started_at") or "",
+        ):
+            newest[key] = run
+    found: list[tuple[str, str]] = [(name, _run_state(run)) for (_, name), run in newest.items()]
+    # The combined status already keeps only the newest status of each context.
     combined = github.api(f"repos/{repo}/commits/{sha}/status?per_page=100") or {}
     for status in combined.get("statuses", []):
         state = status.get("state")
-        states[status["context"]] = state if state in ("success", "pending") else "failure"
+        found.append((status["context"], state if state in ("success", "pending") else "failure"))
+    states: dict[str, str] = {}
+    for name, state in found:
+        if name not in states or _STATE_WEIGHT[state] > _STATE_WEIGHT[states[name]]:
+            states[name] = state
     return states
 
 
@@ -390,6 +442,31 @@ def sync_label(
         log(f"#{number}: couldn't {action} the `{AUTOMERGE_LABEL}` label: {exc}")
 
 
+def terms_last_blocker(result: Eligibility, checks: dict[str, str]) -> bool:
+    """True when only the contribution terms (E23) keep ``result`` from being eligible.
+
+    Checks that are merely still running don't count: nothing re-evaluates an idle PR
+    once they finish, so waiting for them would mean never warning.
+    """
+    failed = {i.id for i in result.failures}
+    if checks_only_pending(checks):
+        failed.discard("E16")
+    return failed == {"E23"}
+
+
+def warn_terms_once(repo: str, number: int) -> None:
+    """Ask for the contribution terms in a comment, unless this PR already has one.
+
+    Like the label, a convenience: a failure is logged and never fails the evaluation.
+    """
+    try:
+        if github.find_marker_comment(repo, number, TERMS_MARKER):
+            return
+        github.api(f"repos/{repo}/issues/{number}/comments", "POST", {"body": TERMS_WARNING})
+    except Exception as exc:
+        log(f"#{number}: couldn't post the contribution terms warning: {exc}")
+
+
 # --- entry points -----------------------------------------------------------------
 
 
@@ -414,6 +491,12 @@ def evaluate_pr(
         record.write(repo, result, previous, cfg["mode"])
         labelled = AUTOMERGE_LABEL in {label.get("name") for label in fresh.get("labels", [])}
         sync_label(repo, number, result.eligible, cfg["mode"], labelled)
+        if (
+            cfg["mode"] == "on"
+            and not result.eligible
+            and terms_last_blocker(result, snapshot.checks)
+        ):
+            warn_terms_once(repo, number)
     for item in result.items:
         log(f"#{number}: {'ok ' if item.ok else 'NO '} {item.id} {item.detail}")
     return result
@@ -440,14 +523,8 @@ def _merge_reason(snapshot: Snapshot, repo_dir: Path) -> str:
 
 
 def checks_only_pending(checks: dict[str, str]) -> bool:
-    """True when every check that isn't green is merely still running."""
-    not_green = [
-        state
-        for name, state in checks.items()
-        if name != SELF_CONTEXT
-        and name not in IGNORED_CONTEXTS
-        and state not in ("success", "neutral", "skipped")
-    ]
+    """True when every check that isn't green or grey is merely still running."""
+    not_green = [state for state in counted_checks(checks).values() if state not in PASSING]
     return bool(not_green) and all(state == "pending" for state in not_green)
 
 

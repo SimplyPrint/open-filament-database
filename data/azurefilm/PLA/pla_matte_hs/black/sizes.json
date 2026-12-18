@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063544107",
     "article_number": "FM171-9005"
+  },
+  {
+    "uuid": "e0eb5c72-6642-4b64-9be0-2d2b03185c80",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546743",
+    "article_number": "FMR171-9005",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-matte-hs-refill-black"
+      }
+    ]
   }
 ]

@@ -1,0 +1,10 @@
+{
+  "uuid": "8e014ea3-89a6-479e-bdde-29be78803c62",
+  "id": "sky_blue",
+  "name": "Sky Blue",
+  "color_hex": "#7ECCEE",
+  "discontinued": false,
+  "traits": {
+    "matte": true
+  }
+}

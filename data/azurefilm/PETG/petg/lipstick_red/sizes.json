@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "76e2d87e-599d-4b8a-b191-9e3209f6e2fe",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063545432",
+    "article_number": "FG171-3002",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-lipstick-red"
+      }
+    ]
+  },
+  {
+    "uuid": "32d04298-1d39-4c1d-b38c-97ad1f3df238",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544367",
+    "article_number": "FGR171-3002",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-refill-lipstick-red"
+      }
+    ]
+  }
+]

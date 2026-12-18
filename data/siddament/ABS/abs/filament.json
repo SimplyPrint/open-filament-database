@@ -23,9 +23,9 @@
       "profile_name": "Siddament ABS (all versions)"
     },
     "generic": {
-      "bed_temp": 100,
       "first_layer_bed_temp": 100,
       "first_layer_nozzle_temp": 260,
+      "bed_temp": 100,
       "nozzle_temp": 270
     }
   }

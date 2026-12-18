@@ -1,0 +1,17 @@
+[
+  {
+    "uuid": "9bbf22a0-db9a-4c7f-95e6-6b4b1e277066",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "cardboard",
+    "empty_spool_weight": 250,
+    "spool_core_diameter": 100,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "microcenter",
+        "url": "https://microcenter.com/product/503781/inland-175mm-petg-3d-printer-filament-1kg-(22-lbs)-plastic-spool-yellow"
+      }
+    ]
+  }
+]

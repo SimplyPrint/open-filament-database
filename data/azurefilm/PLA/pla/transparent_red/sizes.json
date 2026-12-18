@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "215a1bf9-a849-4b40-8db5-b3594411682c",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063540130",
+    "article_number": "FP171-3020T",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-red-transparent"
+      }
+    ]
+  }
+]

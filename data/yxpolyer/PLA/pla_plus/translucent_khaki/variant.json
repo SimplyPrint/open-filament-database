@@ -1,0 +1,9 @@
+{
+  "uuid": "0d45cfd5-c075-41af-94ce-89a70d89bb1c",
+  "id": "translucent_khaki",
+  "name": "Translucent Khaki",
+  "color_hex": "#7C6549",
+  "traits": {
+    "translucent": true
+  }
+}

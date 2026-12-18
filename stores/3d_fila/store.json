@@ -1,0 +1,14 @@
+{
+  "uuid": "7a480a20-356a-4659-9ca3-4f23d2b0e33b",
+  "id": "3d_fila",
+  "name": "3D Fila",
+  "storefront_url": "https://3dfila.com.br/",
+  "logo": "logo.png",
+  "ships_from": [
+    "BR"
+  ],
+  "ships_to": [
+    "BR"
+  ],
+  "source": "https://3dfila.com.br/"
+}

@@ -29,6 +29,7 @@ from ofd.review.model import DEFAULT_BUDGET_USD, DEFAULT_MODEL, ModelError, run_
 from ofd.review.suggest import SCHEMAS_DIR, indent_of, render_json, schema_errors
 from ofd.review.sustainability import brand_site_names
 from ofd.scripts.style_data import build_key_order_map, sort_json_keys
+from ofd.traits import has_trait, own_traits
 from ofd.validation.data_quality import _check_recycled_trait, _check_sustainability
 
 HERE = Path(__file__).parent
@@ -114,7 +115,8 @@ def _recycled_pct(filament: dict) -> float | None:
 
 def _set_recycled_traits(root: Path, filament_file: Path, filament: dict, report, key_order):
     """Rule 6: positive recycled content needs ``traits.recycled`` on the colours that
-    inherit it. Colours that override ``recycled_content`` themselves are left alone."""
+    inherit it. Colours that override ``recycled_content`` themselves are left alone, and
+    so are colours that already carry the trait, on their own or from the filament."""
     if not (_recycled_pct(filament) or 0) > 0:
         return
     for variant_file in sorted(filament_file.parent.glob("*/variant.json")):
@@ -122,10 +124,9 @@ def _set_recycled_traits(root: Path, filament_file: Path, filament: dict, report
         variant = json.loads(text)
         if "recycled_content" in (variant.get("sustainability") or {}):
             continue
-        traits = variant.get("traits") if isinstance(variant.get("traits"), dict) else {}
-        if traits.get("recycled") is True:
+        if has_trait(filament, variant, "recycled"):
             continue
-        variant["traits"] = {**traits, "recycled": True}
+        variant["traits"] = {**own_traits(variant), "recycled": True}
         _write(variant_file, text, variant, "variant", key_order)
         report["derived"].append(
             {"path": str(variant_file.relative_to(root)), "pointer": "/traits/recycled"}

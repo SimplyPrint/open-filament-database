@@ -2,6 +2,23 @@
   {
     "uuid": "98018f3c-40e4-4576-9917-01984636b48a",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063541977",
+    "article_number": "FG171-5015"
+  },
+  {
+    "uuid": "4aaa488b-eea8-463e-9ffc-3a96ac4c5b67",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544374",
+    "article_number": "FGR171-5015",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-refill-blue-1"
+      }
+    ]
   }
 ]

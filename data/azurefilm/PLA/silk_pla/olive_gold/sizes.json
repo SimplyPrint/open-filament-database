@@ -2,6 +2,23 @@
   {
     "uuid": "6cbd19b9-b09f-469f-8248-4826e707cc87",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542677",
+    "article_number": "FL171-6003"
+  },
+  {
+    "uuid": "7e27c125-1c0c-483d-99f9-336f1cefad08",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547894",
+    "article_number": "FLR171-6003",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-olive-gold"
+      }
+    ]
   }
 ]

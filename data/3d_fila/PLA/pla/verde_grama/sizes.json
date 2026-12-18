@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "5dee308d-5569-4e19-bc48-b2e3391264ff",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-verde-grama-175mm/"
+      }
+    ]
+  }
+]

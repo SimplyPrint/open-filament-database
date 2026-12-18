@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "d722edda-956a-47c4-95fb-a23f8522a40d",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla/pla-laranja-fluorescente-premium-1-75mm-1-kg-cliever-novo-tom"
+      }
+    ]
+  }
+]

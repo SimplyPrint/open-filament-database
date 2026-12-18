@@ -1,0 +1,50 @@
+[
+  {
+    "uuid": "7c6e1b8a-9798-4f41-874a-f75899d42ec9",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632811015",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-white?variant=941570635"
+      }
+    ]
+  },
+  {
+    "uuid": "ccec9489-0ab2-4d4f-b68c-02869e6368d3",
+    "filament_weight": 2500,
+    "diameter": 1.75,
+    "gtin": "8595632811190",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-white?variant=29540527276130"
+      }
+    ]
+  },
+  {
+    "uuid": "d7c014e1-271b-4875-bdde-e0c7b693294f",
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632812012",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-white?variant=941570639"
+      }
+    ]
+  },
+  {
+    "uuid": "dc1e84d6-2e30-4edc-bf18-b2411dbe07a8",
+    "filament_weight": 2500,
+    "diameter": 2.85,
+    "gtin": "8595632812197",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-traffic-white?variant=29540527407202"
+      }
+    ]
+  }
+]

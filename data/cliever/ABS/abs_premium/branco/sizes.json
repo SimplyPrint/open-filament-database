@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "84d74ce8-a1c4-4159-a05e-485d33fb9e78",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "empty_spool_weight": 200,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-abs/abs-branco-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

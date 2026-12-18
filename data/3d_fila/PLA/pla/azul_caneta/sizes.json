@@ -1,0 +1,39 @@
+[
+  {
+    "uuid": "4db06c4e-1836-43dc-b7bb-2c3e81002136",
+    "filament_weight": 75,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-azul-caneta/"
+      }
+    ]
+  },
+  {
+    "uuid": "e5638d65-c4f0-40d2-9b7e-5770895a1c1c",
+    "filament_weight": 500,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-azul-caneta/"
+      }
+    ]
+  },
+  {
+    "uuid": "fb9e013d-7df5-4bf7-831b-125dfaf175aa",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "3d_fila",
+        "url": "https://3dfila.com.br/produto/filamento-pla-azul-caneta/"
+      }
+    ]
+  }
+]

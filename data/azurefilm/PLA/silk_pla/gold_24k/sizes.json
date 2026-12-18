@@ -1,0 +1,17 @@
+[
+  {
+    "uuid": "e8b0ed9d-5376-42bd-92b3-df389d1af948",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063548983",
+    "article_number": "FLR171-1037",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-24k-gold"
+      }
+    ]
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "537e15f1-e031-4edc-a705-22b95dafb62f",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla/pla-branco-gesso-premium-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

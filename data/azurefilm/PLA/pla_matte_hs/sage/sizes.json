@@ -4,6 +4,22 @@
     "filament_weight": 1000,
     "diameter": 1.75,
     "empty_spool_weight": 195,
+    "gtin": "3830063546842",
     "article_number": "FM171-6021"
+  },
+  {
+    "uuid": "eb0783f9-c3f3-4a39-88d4-103ef0172b65",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546774",
+    "article_number": "FMR171-6021",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-matte-hs-refill-sage"
+      }
+    ]
   }
 ]

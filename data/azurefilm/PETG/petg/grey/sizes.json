@@ -2,6 +2,23 @@
   {
     "uuid": "d2d1aaf0-f15d-4608-b617-3c8bf02c9767",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063541991",
+    "article_number": "FG171-7001"
+  },
+  {
+    "uuid": "227ec9d0-ff96-43f2-ab97-271c71fa6f8b",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544381",
+    "article_number": "FGR171-7001",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-refill-grey"
+      }
+    ]
   }
 ]

@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "c892916e-e9a7-4062-b964-a8e537f1022a",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "8595632800422",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-chocolate-brown-1kg?variant=54274601025862"
+      }
+    ]
+  },
+  {
+    "uuid": "d6cc3d95-8b47-4766-bba1-d04920aa38b5",
+    "filament_weight": 1000,
+    "diameter": 2.85,
+    "gtin": "8595632836919",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/pla-extrafill-chocolate-brown-1kg?variant=56949414330694"
+      }
+    ]
+  }
+]

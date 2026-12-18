@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "c3183da6-b53a-4187-a16c-d68e149c2a10",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632822042",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/hips-extrafill-traffic-black?variant=31162121650274"
+      }
+    ]
+  },
+  {
+    "uuid": "47ea6893-0864-45ee-86cd-a1af2aa9e7f5",
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632823049",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/hips-extrafill-traffic-black?variant=31162121683042"
+      }
+    ]
+  }
+]

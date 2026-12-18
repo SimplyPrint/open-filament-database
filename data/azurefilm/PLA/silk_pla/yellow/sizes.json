@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "8f469490-6da5-4b0a-a157-1fd3a53cbb09",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063542158",
+    "article_number": "FL171-1021",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-yellow-1"
+      }
+    ]
+  },
+  {
+    "uuid": "19e47280-bd94-4f4c-b59b-3ba87a80b659",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547931",
+    "article_number": "FLR171-1021",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-yellow"
+      }
+    ]
+  }
+]

@@ -24,9 +24,9 @@
       "profile_name": "Siddament TPU 95A (non-HF)"
     },
     "generic": {
-      "bed_temp": 35,
       "first_layer_bed_temp": 35,
       "first_layer_nozzle_temp": 230,
+      "bed_temp": 35,
       "nozzle_temp": 230
     }
   }

@@ -1,0 +1,12 @@
+{
+  "uuid": "57a0a596-60c4-4ca8-8d52-8ccb9f35c008",
+  "id": "jayo_pla_wood_filaments",
+  "name": "Jayo PLA Wood Filaments",
+  "diameter_tolerance": 0.02,
+  "density": 1.23,
+  "min_print_temperature": 200,
+  "max_print_temperature": 220,
+  "min_bed_temperature": 50,
+  "max_bed_temperature": 65,
+  "discontinued": false
+}

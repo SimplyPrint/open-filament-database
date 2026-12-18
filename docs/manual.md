@@ -46,9 +46,7 @@ Every entity (brand, material, filament, variant, and each spool in `sizes.json`
 If you're working locally and want to preview or manage these IDs, use the [`ofd uuid`](validation.md#canonical-uuids) commands (e.g. `ofd uuid assign`, `ofd uuid find <uuid>`).
 
 ### Moved / former UUIDs (`moved_from`)
-When data is merged or moved, one entity's `uuid` can be retired in favour of another's. To keep old references working, the surviving entity carries an optional **`moved_from`** array listing the former UUIDs that now resolve to it — so a consumer that stored the old UUID can still find the current entity (`ofd uuid find <old-uuid>` redirects to it, and the build emits an `api/v1/uuid-index.json` redirect map for offline consumers).
-
-**You never write `moved_from` by hand either.** It is managed by tooling: the `merge_data` / `deduplicate_data` scripts record a deleted entity's UUID onto its survivor automatically, and `ofd uuid check` enforces that every `moved_from` entry is a valid, unique UUID that doesn't collide with a live one.
+When data is merged or moved, the surviving entity lists the retired UUIDs in `moved_from`, so old references still resolve. **You never write it by hand either**: the merge scripts fill it in. Details: [validation guide](validation.md#moved--former-uuids-moved_from).
 
 ## 🏷️ Adding a Brand
 
@@ -68,11 +66,12 @@ When data is merged or moved, one entity's `uuid` can be retired in favour of an
    **Required fields:**
    - `id` — must match the folder name
    - `name` — display name as shown by the manufacturer
-   - `website` — the manufacturer's official site. If it also publishes on other domains, such as a separate shop or blog, use a list with the main site first: `["https://prusament.com/", "https://www.prusa3d.com/"]`. Sources on any of them count as the brand's own.
    - `logo` — the logo filename (must be `logo.png`, `logo.jpg`, or `logo.svg`)
    - `origin` — ISO 3166-1 alpha-2 country code (e.g. `US`, `DE`, `CN`), optionally with a region suffix like `US-CA`, **or** the literal string `"Unknown"`. An empty string is **not** valid.
 
-   **Optional:** `source` — free-text note describing where the data came from (e.g. another database).
+   **Optional:**
+   - `website` — the manufacturer's official site. If it also publishes on other domains, such as a separate shop or blog, use a list with the main site first: `["https://prusament.com/", "https://www.prusa3d.com/"]`. Sources on any of them count as the brand's own. Leave it out when the brand has no site of its own (Amazon-only brands with no brand store, or a site that's gone); never fill it with a search page or a dead or hijacked domain.
+   - `source` — free-text note describing where the data came from (e.g. another database).
 
 ## 🧪 Adding a Material Type
 1. Inside the brand folder, create a folder named after the material type (e.g. `PLA`, `PETG`, `ABS`)
@@ -119,7 +118,8 @@ A filament represents a **product line** (e.g. "Silk PLA", "Glow PLA"), **not a 
    - Hardware: `min_nozzle_diameter`
    - Documents: `data_sheet_url`, `safety_sheet_url`
    - Lifecycle: `discontinued` (boolean)
-   - Slicer integration: `slicer_ids` (PrusaSlicer / BambuStudio / OrcaSlicer / Cura native IDs) and `slicer_settings` (per-slicer profile names, IDs, and temperature overrides)
+   - Traits: `traits` — the traits every colour of this filament has (e.g. `"silk": true` on a Silk PLA line). Each colour inherits them; see [traits on a variant](#variantjson) for overriding one.
+   - Slicer integration: `slicer_settings` (per-slicer profile names, IDs, and temperature overrides, plus cross-slicer temperatures under `generic`). Keys are slicer names such as `orcaslicer` or `prusaslicer`; the accepted list is `definitions.slicer_key` in [`schemas/filament_schema.json`](../schemas/filament_schema.json), synced daily from [slicer-profiles-db](https://github.com/SimplyPrint/slicer-profiles-db). `slicer_ids` (slicer-native IDs keyed the same way) is legacy; use `slicer_settings.<slicer>.id` instead.
    - Sustainability: `sustainability` — sourced recycled / bio-based content, carbon footprints and relative claims. See [🌱 Sustainability data](#-sustainability-data); every figure needs a source.
    - Mechanical data: `mechanical` — sourced tensile, flexural, impact and heat deflection values from the data sheet, per print direction. See [🔩 Mechanical data](#-mechanical-data); every value needs a source.
 
@@ -151,7 +151,7 @@ Inside the filament folder, create a folder named with the variant `id` (e.g. `l
 - `transmission_distance` — number, mm; the transmission distance (TD) used for HueForge prints and lithophanes. Use the manufacturer's published value where available
 - `color_standards` — object with any of `ral`, `ncs`, `pantone`, `bs`, `munsell`
 - `sustainability` — overrides the filament's `sustainability` **per field** (see [🌱 Sustainability data](#-sustainability-data))
-- `traits` — **an object** mapping trait names to booleans, **not** an array of strings. Available traits include `silk`, `matte`, `glow`, `translucent`, `transparent`, `recycled`, `biodegradable`, `abrasive`, `glitter`, `iridescent`, `temperature_color_change`, `gradual_color_change`, `coextruded`, the `contains_*` family (carbon, glass, wood, metal, …), the `imitates_*` family, `esd_safe`, `self_extinguishing`, and many more. See the schema for the complete enumeration.
+- `traits` — **an object** mapping trait names to booleans, **not** an array of strings. It overrides the filament's `traits`: a colour inherits every trait its filament sets, `true` adds one just for this colour, and `false` turns off one the filament sets (e.g. `"matte": false` for the one glossy colour of a matte line). Put a trait every colour shares on the filament instead of repeating it here. Available traits (full list in [`schemas/traits_schema.json`](../schemas/traits_schema.json)) include `silk`, `matte`, `glow`, `translucent`, `transparent`, `recycled`, `biodegradable`, `abrasive`, `glitter`, `iridescent`, `temperature_color_change`, `gradual_color_change`, `coextruded`, the `contains_*` family (carbon, glass, wood, metal, …), the `imitates_*` family, `esd_safe`, `self_extinguishing`, and many more.
 
 ### sizes.json
 A JSON **array** of one or more size objects. At minimum:
@@ -163,7 +163,7 @@ A JSON **array** of one or more size objects. At minimum:
 
 **Required per entry:**
 - `filament_weight` — number, grams (default 1000)
-- `diameter` — number, mm (typically `1.75` or `2.85`)
+- `diameter` — number, mm, above 0 (typically `1.75` or `2.85`)
 
 **Optional per entry:**
 - Spool geometry: `empty_spool_weight`, `spool_core_diameter`, `container_width`, `container_outer_diameter`, `container_hole_diameter`
@@ -174,7 +174,7 @@ A JSON **array** of one or more size objects. At minimum:
 - `discontinued` — boolean
 - `purchase_links` — array of purchase entries:
   - `store_id` — required; must match a folder under `/stores`
-  - `url` — required; product page URL
+  - `url` — required; the full product page URL, starting with `http://` or `https://`
   - `ships_from` / `ships_to` — optional per-link override (string or array of country codes)
 
 > **Note:** there is no `is_affiliate` field on purchase links. Affiliate handling is implicit in the store entry and the URL itself.
@@ -188,7 +188,7 @@ Sustainability figures are used to calculate the CO₂ footprint of prints, and 
 3. **Primary sources first**: the brand's own site, PDF, blog or declaration. A retailer or press copy of the brand's text is allowed only when the original can't be reached; mark it `source_type: "secondary"`.
 4. **Never store** offsets or tree planting, "carbon neutral" / "climate neutral" / "CO₂ neutral", "eco-friendly", "most sustainable", or biodegradability marketing. The EU Empowering Consumers Directive bans offset-based and generic green claims, and these fields end up in consumer marketing. The schema has nowhere to put them on purpose.
 5. **No estimates in `data/`.** Generic per-material defaults are a different kind of data and live in [`reference/`](../reference), never in a brand's filament.
-6. **Recycled content needs the trait.** `recycled_content.pct > 0` requires `traits.recycled: true` on the affected variants (an error otherwise). The reverse only warns, and only once the filament or variant has a `sustainability` block.
+6. **Recycled content needs the trait.** `recycled_content.pct > 0` requires `traits.recycled: true` on the affected variants or their filament (an error otherwise). The reverse only warns, and only once the filament or variant has a `sustainability` block.
 
 `ofd validate` enforces rules 2, 6 and the number-in-quote part of rule 1, and rejects percentages outside 0–100 and dates in the future.
 
@@ -326,12 +326,11 @@ Stores are referenced by `purchase_links[].store_id` and live under `/stores`.
    **Required:**
    - `id` — must match the folder name
    - `name` — display name
-   - `storefront_url` — homepage URL
    - `logo` — `logo.png`, `logo.jpg`, or `logo.svg`
    - `ships_from` — country code string or array of country codes (e.g. `"US"` or `["US", "CA"]`). Use an empty array `[]` if unknown.
    - `ships_to` — same shape as `ships_from`. Use `[]` if unknown.
 
-   **Optional:** `source` — free-text data-source note.
+   **Optional:** `storefront_url` — homepage URL (leave it out when the store has no site of its own); `source` — free-text data-source note.
 
    > **Note:** there is no `storefront_affiliate_link` field in the store schema.
 

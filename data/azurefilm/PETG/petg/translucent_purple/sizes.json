@@ -2,6 +2,23 @@
   {
     "uuid": "6a1896c3-c282-4b1d-afe3-1223555458ea",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542851",
+    "article_number": "FG171-4005T"
+  },
+  {
+    "uuid": "2c3173ab-94b7-455f-8e5f-6c5226f308f1",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547207",
+    "article_number": "FGR171-4005T",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-refill-purple-transparent"
+      }
+    ]
   }
 ]

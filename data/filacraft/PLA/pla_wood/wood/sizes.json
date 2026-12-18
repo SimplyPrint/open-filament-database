@@ -1,0 +1,17 @@
+[
+  {
+    "uuid": "e54a19fc-a24a-439e-8106-957cdb981b4c",
+    "filament_weight": 850,
+    "diameter": 1.75,
+    "container_material": "plastic",
+    "empty_spool_weight": 225,
+    "article_number": "PLA-175-850G-WOOD",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "filacraft",
+        "url": "https://filacraft.lt/en/products/pla-3d-plastikas-1-75-mm-0-850-kg-wood?variant=53344263897427"
+      }
+    ]
+  }
+]

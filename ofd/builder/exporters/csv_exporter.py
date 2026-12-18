@@ -55,6 +55,7 @@ _KEY_ORDER = {
         "dry_time",
         "enclosure",
         "discontinued",
+        "traits",
         "sustainability",
         "mechanical",
     ],

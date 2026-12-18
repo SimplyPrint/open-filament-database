@@ -2,6 +2,23 @@
   {
     "uuid": "1ee92ca6-fc53-47f3-9f55-73c8f0ce2b1f",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542400",
+    "article_number": "FL171-5015"
+  },
+  {
+    "uuid": "0f785524-beff-4d0e-8143-ad1a93416521",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547955",
+    "article_number": "FLR171-5015",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-refill-sky-blue"
+      }
+    ]
   }
 ]

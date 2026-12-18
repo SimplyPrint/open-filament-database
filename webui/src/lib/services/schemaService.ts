@@ -138,7 +138,8 @@ export function getFieldDescription(
 export function extractTraitsFromSchema(schema: any): Record<string, { description: string }> {
 	const traits: Record<string, { description: string }> = {};
 
-	// Traits live inside properties.traits.properties in the variant schema
+	// traits_schema.json has the traits as its own properties; an older variant schema
+	// nested them under properties.traits.properties.
 	const traitProps = schema?.properties?.traits?.properties || schema?.properties || {};
 
 	for (const [key, value] of Object.entries(traitProps)) {
@@ -164,7 +165,8 @@ export const SCHEMA_NAMES = {
 	store: 'store_schema.json',
 	materialTypes: 'material_types_schema.json',
 	sustainability: 'sustainability_schema.json',
-	mechanical: 'mechanical_schema.json'
+	mechanical: 'mechanical_schema.json',
+	traits: 'traits_schema.json'
 } as const;
 
 /**
@@ -179,7 +181,8 @@ export const ENTITY_ROUTES = {
 	store: 'store',
 	materialTypes: 'material_types',
 	sustainability: 'sustainability',
-	mechanical: 'mechanical'
+	mechanical: 'mechanical',
+	traits: 'traits'
 } as const;
 
 export type SchemaName = keyof typeof SCHEMA_NAMES;

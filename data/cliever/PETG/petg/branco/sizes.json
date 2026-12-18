@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "2d4157b5-1d1c-4e95-ad0b-585b8a4a7195",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-petg/petg-branco-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

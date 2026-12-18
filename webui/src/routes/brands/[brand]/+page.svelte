@@ -185,7 +185,9 @@
 			const updatedBrand = mergeEntityData(
 				brand as unknown as Record<string, unknown>,
 				{ ...data, logo: logoFilename },
-				['id', 'slug']
+				['id', 'slug'],
+				// website is optional: clearing it in the form must remove it, not keep the old one
+				['website']
 			) as unknown as Brand;
 			if (!updatedBrand.slug) updatedBrand.slug = brandId;
 

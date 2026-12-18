@@ -1,0 +1,26 @@
+[
+  {
+    "uuid": "796e41c1-713f-4dcb-91f3-5f82f9e763ce",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "gtin": "8595632811053",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-sky-blue?variant=941568435"
+      }
+    ]
+  },
+  {
+    "uuid": "21919ef7-3eb7-4b15-bac7-7a384b88c23d",
+    "filament_weight": 750,
+    "diameter": 2.85,
+    "gtin": "8595632812050",
+    "purchase_links": [
+      {
+        "store_id": "fillamentum",
+        "url": "https://shop.fillamentum.com/products/abs-extrafill-sky-blue?variant=941568439"
+      }
+    ]
+  }
+]

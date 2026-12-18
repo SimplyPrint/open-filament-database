@@ -2,6 +2,22 @@
   {
     "uuid": "521ae2df-a4a9-4693-9af2-c9466f2170b5",
     "filament_weight": 750,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "article_number": "FW171-0000"
+  },
+  {
+    "uuid": "68db9f41-af51-41b8-aa36-ded80aea00c4",
+    "filament_weight": 750,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063545906",
+    "article_number": "FWR171-0000",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/refill-lumberlay-pine"
+      }
+    ]
   }
 ]

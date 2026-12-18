@@ -233,6 +233,42 @@ def test_trait_hint_from_name(repo):
     assert findings[0].level == "hint"  # a research lead for the model, never posted
 
 
+def test_inherited_trait_satisfies_the_name_hint(repo):
+    repo.write(f"{PLA}/silk/filament.json", filament("silk", traits={"silk": True}))
+    base = repo.commit()
+    repo.write(
+        f"{PLA}/silk/gold/variant.json", {"id": "gold", "name": "Gold", "color_hex": "#FFD700"}
+    )
+    head = repo.commit()
+    assert rules(review(repo, base, head)[1]) == []
+
+
+def test_new_filament_hint_skips_traits_every_colour_has(repo):
+    base = repo.commit()
+    repo.write(f"{PLA}/silk/filament.json", filament("silk"))
+    for colour in ("gold", "red"):
+        repo.write(
+            f"{PLA}/silk/{colour}/variant.json",
+            {
+                "id": colour,
+                "name": colour.title(),
+                "color_hex": "#FFD700",
+                "traits": {"silk": True},
+            },
+        )
+    head = repo.commit()
+    assert "trait_from_name" not in rules(review(repo, base, head)[1])
+
+
+def test_new_filament_hint_without_colours(repo):
+    base = repo.commit()
+    repo.write(f"{PLA}/silk/filament.json", filament("silk"))
+    head = repo.commit()
+    findings = review(repo, base, head)[1]
+    assert rules(findings) == ["trait_from_name"]
+    assert "filament" in findings[0].message
+
+
 def test_material_stats_ignore_small_samples(repo):
     repo.write(f"{PLA}/basic/filament.json", filament(**TEMPLATE))
     sha = repo.commit()

@@ -2,6 +2,8 @@
   {
     "uuid": "9e3c15a4-beb6-46a2-8932-22a6fd6670d2",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063542257",
+    "article_number": "FL171-2000"
   }
 ]

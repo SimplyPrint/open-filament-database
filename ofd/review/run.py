@@ -530,8 +530,9 @@ def automerge_status(repo: str, result: dict, pr: dict) -> dict:
     """The Auto-merge checklist as it stands for this review, from ``evaluate`` itself.
 
     Same snapshot the Auto-merge check builds, from what the review already has; only
-    ``eligibility.LATER`` (other checks, mergeability, merge-time checks) is left out,
-    so the comment's line can't promise a merge the check won't do (#835).
+    ``eligibility.LATER`` (other checks, mergeability, merge-time checks, the
+    contribution terms) is left out, so the comment's line can't promise a merge the
+    check won't do (#835) or go stale when the terms box is ticked later.
     """
     # Imported here: ofd.automerge.merge imports this module.
     from ofd.automerge.eligibility import Snapshot, review_items

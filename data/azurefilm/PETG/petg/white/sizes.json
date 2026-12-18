@@ -2,11 +2,28 @@
   {
     "uuid": "82ec500b-6b86-499a-a59c-d7843b91ecfc",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "3830063540932",
+    "article_number": "FG171-9010"
   },
   {
     "uuid": "fd79a286-7bbd-4dc7-8f5c-5120f2e67e60",
     "filament_weight": 2100,
     "diameter": 1.75
+  },
+  {
+    "uuid": "3b71f157-0cb4-4b67-a921-0421c72b38d0",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063544404",
+    "article_number": "FGR171-9010",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-refill-white"
+      }
+    ]
   }
 ]

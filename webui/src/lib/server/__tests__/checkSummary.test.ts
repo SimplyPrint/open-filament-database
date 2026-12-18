@@ -38,6 +38,48 @@ describe('getCheckSummary', () => {
 		expect(summary.blocking).toEqual([]);
 	});
 
+	it('counts only the newest run of each check', async () => {
+		// GitHub lists runs newest first: ticking the terms box re-runs the check.
+		respond(
+			[
+				{ id: 30, name: 'Contribution terms', status: 'completed', conclusion: 'success' },
+				{ id: 21, name: 'webui', status: 'in_progress', conclusion: null },
+				{ id: 20, name: 'webui', status: 'completed', conclusion: 'success' },
+				{ id: 10, name: 'Contribution terms', status: 'completed', conclusion: 'failure' }
+			],
+			green
+		);
+		const summary = await getCheckSummary('t', 'o', 'r', 'sha');
+		expect(summary.failed).toEqual([]);
+		expect(summary.pending).toEqual(['webui']);
+		expect(summary.passed).toBe(1 + MERGE_GATES.length);
+	});
+
+	it('falls back to list order (newest first) for runs without an id', async () => {
+		respond(
+			[
+				{ name: 'Validate data', status: 'completed', conclusion: 'success' },
+				{ name: 'Validate data', status: 'completed', conclusion: 'failure' }
+			],
+			green
+		);
+		const summary = await getCheckSummary('t', 'o', 'r', 'sha');
+		expect(summary.failed).toEqual([]);
+		expect(summary.passed).toBe(1 + MERGE_GATES.length);
+	});
+
+	it("keeps another app's same-name check apart", async () => {
+		respond(
+			[
+				{ id: 2, name: 'build', status: 'completed', conclusion: 'success', app: { id: 1 } },
+				{ id: 1, name: 'build', status: 'completed', conclusion: 'failure', app: { id: 9 } }
+			],
+			green
+		);
+		const summary = await getCheckSummary('t', 'o', 'r', 'sha');
+		expect(summary.failed).toEqual(['build']);
+	});
+
 	it('blocks on a pending or failed gate', async () => {
 		respond(
 			[],

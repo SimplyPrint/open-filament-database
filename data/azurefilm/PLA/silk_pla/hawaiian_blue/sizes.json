@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "8dad31b7-2807-4231-bcf9-ff1d97e4bd86",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063544190",
+    "article_number": "FL171-5021",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-silk-hawaiian-blue"
+      }
+    ]
+  }
+]

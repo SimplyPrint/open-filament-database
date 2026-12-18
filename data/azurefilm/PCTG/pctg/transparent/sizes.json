@@ -3,6 +3,23 @@
     "uuid": "56f0358b-261b-4ec5-8f81-1ce39f59e635",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "empty_spool_weight": 164
+    "empty_spool_weight": 164,
+    "gtin": "3830063542127",
+    "article_number": "FC171-0000"
+  },
+  {
+    "uuid": "c76159da-8e1a-48d4-b82d-d66fe52b3d16",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063542660",
+    "article_number": "FCR171-0000",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pctg-refill-transparent"
+      }
+    ]
   }
 ]

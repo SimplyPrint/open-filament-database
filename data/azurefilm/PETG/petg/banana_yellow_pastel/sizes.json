@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "6b49175e-0a50-4ffe-9bed-fcaae983a075",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063544954",
+    "article_number": "FG171-1016",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-banana-yellow-pastel"
+      }
+    ]
+  },
+  {
+    "uuid": "506933ef-af57-4d6a-a9ab-4b6a7372f780",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063547283",
+    "article_number": "FGR171-1016",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-refill-hyper-speed-pastel-banana-yellow"
+      }
+    ]
+  }
+]

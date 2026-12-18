@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "412d11f9-6746-4f0c-9548-2d42e7085da0",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "cliever",
+        "url": "https://www.cliever.com.br/filamento/filamento-pla/pla-preto-premium-1-75mm-1-kg-cliever"
+      }
+    ]
+  }
+]

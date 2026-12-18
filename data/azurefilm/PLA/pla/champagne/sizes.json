@@ -6,5 +6,20 @@
     "empty_spool_weight": 195,
     "gtin": "3830063544725",
     "article_number": "FP171-1015"
+  },
+  {
+    "uuid": "3f298f9c-6231-4b42-9216-6d841c56bcf6",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063545104",
+    "article_number": "FPR171-1015",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/pla-refill-champagne"
+      }
+    ]
   }
 ]

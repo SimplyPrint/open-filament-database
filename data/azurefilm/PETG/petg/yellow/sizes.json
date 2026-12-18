@@ -1,0 +1,30 @@
+[
+  {
+    "uuid": "18319953-b887-47af-ac23-72519604865d",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "3830063541557",
+    "article_number": "FG171-1021",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-yellow"
+      }
+    ]
+  },
+  {
+    "uuid": "0db171de-f9b0-412c-838b-960fc28bf7a2",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "spool_refill": true,
+    "container_material": "refill",
+    "gtin": "3830063546910",
+    "article_number": "FGR171-1021",
+    "purchase_links": [
+      {
+        "store_id": "3djake",
+        "url": "https://www.3djake.com/azurefilm/petg-hyper-speed-refill-yellow"
+      }
+    ]
+  }
+]
