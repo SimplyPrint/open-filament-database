@@ -1,10 +1,11 @@
 {
+  "uuid": "0e1622c8-ebac-4129-8573-365e0f530f56",
   "id": "pc_cf",
   "name": "PC-CF",
   "diameter_tolerance": 0.04,
   "density": 1.16,
   "traits": {
-    "contains_carbon_fiber": true,
-    "abrasive": true
+    "abrasive": true,
+    "contains_carbon_fiber": true
   }
 }
