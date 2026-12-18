@@ -3,6 +3,7 @@
     "uuid": "0ffa5ff9-a787-4951-8407-6f829594c74d",
     "filament_weight": 1000,
     "diameter": 1.75,
+    "gtin": "810031295906",
     "purchase_links": [
       {
         "store_id": "overture3d",
