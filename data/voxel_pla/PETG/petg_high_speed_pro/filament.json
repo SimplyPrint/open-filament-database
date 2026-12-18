@@ -1,0 +1,13 @@
+{
+  "id": "petg_high_speed_pro",
+  "name": "PETG+ High Speed (Pro)",
+  "diameter_tolerance": 0.02,
+  "density": 1.24,
+  "min_print_temperature": 230,
+  "max_print_temperature": 270,
+  "min_bed_temperature": 70,
+  "max_bed_temperature": 85,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PLA_pro_Technical_Data_Sheet.pdf?v=1661454587",
+  "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PLA_pro_Safety_Data_Sheet.pdf?v=1661461606",
+  "discontinued": false
+}

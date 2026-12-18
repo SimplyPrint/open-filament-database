@@ -1,0 +1,9 @@
+{
+  "id": "rose_red",
+  "name": "Rose Red",
+  "color_hex": "#F0046C",
+  "discontinued": false,
+  "traits": {
+    "silk": true
+  }
+}

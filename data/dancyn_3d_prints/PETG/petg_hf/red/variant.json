@@ -1,0 +1,9 @@
+{
+  "id": "red",
+  "name": "Red",
+  "color_hex": "#EF002B",
+  "discontinued": false,
+  "traits": {
+    "high_flow": true
+  }
+}

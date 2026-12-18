@@ -1,0 +1,9 @@
+{
+  "id": "purple_crabapple",
+  "name": "Purple Crabapple",
+  "color_hex": "#BB64C3",
+  "discontinued": false,
+  "traits": {
+    "high_flow": true
+  }
+}

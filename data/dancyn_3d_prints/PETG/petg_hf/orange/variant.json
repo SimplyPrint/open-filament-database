@@ -1,0 +1,9 @@
+{
+  "id": "orange",
+  "name": "Orange",
+  "color_hex": "#ED3810",
+  "discontinued": false,
+  "traits": {
+    "high_flow": true
+  }
+}

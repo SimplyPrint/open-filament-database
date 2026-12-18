@@ -1,0 +1,13 @@
+{
+  "id": "tough_pro_pla",
+  "name": "Tough Pro PLA+",
+  "diameter_tolerance": 0.02,
+  "density": 1.24,
+  "min_print_temperature": 205,
+  "max_print_temperature": 220,
+  "min_bed_temperature": 45,
+  "max_bed_temperature": 60,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_Tough_Pro_PLA_Plus_Technical_DataSheet.pdf?v=1736973837",
+  "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_TOUGH_PRO_PLA_US_MSDS.pdf?v=1727207717",
+  "discontinued": false
+}
