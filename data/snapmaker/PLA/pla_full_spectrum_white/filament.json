@@ -1,0 +1,27 @@
+{
+  "id": "pla_full_spectrum_white",
+  "name": "PLA Full Spectrum (White Edition)",
+  "diameter_tolerance": 0.03,
+  "density": 1.238,
+  "min_print_temperature": 190,
+  "max_print_temperature": 230,
+  "min_bed_temperature": 25,
+  "max_bed_temperature": 70,
+  "min_chamber_temperature": 25,
+  "max_chamber_temperature": 45,
+  "max_print_speed": 250,
+  "dry_temperature": 55,
+  "dry_time": 6,
+  "min_nozzle_diameter": 0.2,
+  "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+(White+Edition)+Technical+Data+Sheet+V1.0.1.pdf",
+  "traits": {
+    "translucent": true
+  },
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFDSrzZ8",
+      "id": "OFOPU1xv",
+      "profile_name": "Snapmaker PLA Full Spectrum"
+    }
+  }
+}

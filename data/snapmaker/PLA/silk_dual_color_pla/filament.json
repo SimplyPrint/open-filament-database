@@ -10,5 +10,9 @@
   "max_bed_temperature": 70,
   "min_chamber_temperature": 25,
   "max_chamber_temperature": 45,
+  "min_print_speed": 50,
+  "max_print_speed": 150,
+  "dry_temperature": 55,
+  "dry_time": 6,
   "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+Silk+Dual-Color+PLA+Technical+Data+Sheet.pdf"
 }
