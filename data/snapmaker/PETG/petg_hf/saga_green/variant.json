@@ -1,0 +1,8 @@
+{
+  "id": "saga_green",
+  "name": "Saga Green",
+  "color_hex": "#A3B2A4",
+  "traits": {
+    "high_flow": true
+  }
+}

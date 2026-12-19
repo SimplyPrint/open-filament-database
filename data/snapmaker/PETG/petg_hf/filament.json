@@ -8,6 +8,11 @@
     "max_print_temperature": 260,
     "min_bed_temperature": 60,
     "max_bed_temperature": 80,
+    "max_print_speed": 300,
+    "min_fan_speed": 20,
+    "max_fan_speed": 40,
+    "dry_temperature": 65,
+    "dry_time": 6,
     "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
     "slicer_settings": {
         "orcaslicer": {

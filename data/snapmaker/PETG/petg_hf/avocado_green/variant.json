@@ -1,0 +1,8 @@
+{
+  "id": "avocado_green",
+  "name": "Avocado Green",
+  "color_hex": "#436E42",
+  "traits": {
+    "high_flow": true
+  }
+}

@@ -11,6 +11,10 @@
     "max_bed_temperature": 60,
     "min_chamber_temperature": 25,
     "max_chamber_temperature": 45,
+    "min_print_speed": 30,
+    "max_print_speed": 50,
+    "dry_temperature": 70,
+    "dry_time": 6,
     "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+TPU+90A+Technical+Data+Sheet+V1.0.0.pdf",
     "slicer_settings": {
         "orcaslicer": {

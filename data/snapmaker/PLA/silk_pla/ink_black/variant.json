@@ -1,0 +1,8 @@
+{
+  "id": "ink_black",
+  "name": "Ink Black",
+  "color_hex": "#363538",
+  "traits": {
+    "silk": true
+  }
+}
