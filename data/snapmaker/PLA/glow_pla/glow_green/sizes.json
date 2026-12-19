@@ -6,11 +6,7 @@
     "purchase_links": [
       {
         "store_id": "snapmaker",
-        "url": "https://shop.snapmaker.com/products/glow-in-the-dark-green-pla-filament-1kg"
-      },
-      {
-        "store_id": "3djake",
-        "url": "https://www.3djake.com/snapmaker/pla-glow-in-the-dark-green-1"
+        "url": "https://shop.snapmaker.com/products/pla-glow-filament-1kg"
       }
     ]
   }

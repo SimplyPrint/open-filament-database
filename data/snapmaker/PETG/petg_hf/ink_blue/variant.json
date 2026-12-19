@@ -1,0 +1,8 @@
+{
+  "id": "ink_blue",
+  "name": "Ink Blue",
+  "color_hex": "#1A4E8A",
+  "traits": {
+    "high_flow": true
+  }
+}

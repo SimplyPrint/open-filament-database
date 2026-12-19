@@ -1,0 +1,8 @@
+{
+  "id": "aquamarine",
+  "name": "Aquamarine",
+  "color_hex": "#53EECA",
+  "traits": {
+    "high_flow": true
+  }
+}

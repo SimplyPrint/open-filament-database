@@ -1,0 +1,8 @@
+{
+  "id": "ocean_blue",
+  "name": "Ocean Blue",
+  "color_hex": "#4EC3E0",
+  "traits": {
+    "high_flow": true
+  }
+}
