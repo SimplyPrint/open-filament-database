@@ -3,5 +3,6 @@
   "id": "tpu_95a_high_flow",
   "name": "TPU-95A High-Flow",
   "diameter_tolerance": 0.02,
-  "density": 1.24
+  "density": 1.24,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-tpu-95a-high-flow-tds-v1.pdf"
 }

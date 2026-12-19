@@ -3,5 +3,6 @@
   "id": "pla_thermochromic",
   "name": "PLA Thermochromic",
   "diameter_tolerance": 0.02,
-  "density": 1.24
+  "density": 1.24,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-pla-thermochromic-tds-v1.pdf"
 }

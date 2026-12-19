@@ -3,5 +3,6 @@
   "id": "petg_ht",
   "name": "PETG HT",
   "diameter_tolerance": 0.02,
-  "density": 1.27
+  "density": 1.27,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-petg-ht-tds-v1.pdf"
 }
