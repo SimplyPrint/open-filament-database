@@ -1,30 +1,30 @@
 {
-  "uuid": "b6f9f0c7-eb48-4945-b16f-9418b9dd3b1f",
-  "id": "petg_translucent",
-  "name": "PETG Translucent",
-  "diameter_tolerance": 0.03,
-  "density": 1.3,
-  "min_print_temperature": 240,
-  "max_print_temperature": 260,
-  "min_bed_temperature": 60,
-  "max_bed_temperature": 85,
-  "min_chamber_temperature": 25,
-  "max_chamber_temperature": 50,
-  "min_print_speed": 50,
-  "max_print_speed": 150,
-  "min_fan_speed": 0,
-  "max_fan_speed": 60,
-  "dry_temperature": 65,
-  "dry_time": 6,
-  "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+Translucent+Technical+Data+Sheet+V1.0.0.pdf",
-  "traits": {
-    "translucent": true
-  },
-  "slicer_settings": {
-    "orcaslicer": {
-      "generic_id": "OFYPdQJh",
-      "id": "OFW8lqnb",
-      "profile_name": "Snapmaker PETG Translucent"
+    "uuid": "b6f9f0c7-eb48-4945-b16f-9418b9dd3b1f",
+    "id": "petg_translucent",
+    "name": "PETG Translucent",
+    "diameter_tolerance": 0.03,
+    "density": 1.3,
+    "min_print_temperature": 240,
+    "max_print_temperature": 260,
+    "min_bed_temperature": 60,
+    "max_bed_temperature": 85,
+    "min_chamber_temperature": 25,
+    "max_chamber_temperature": 50,
+    "min_print_speed": 50,
+    "max_print_speed": 150,
+    "min_fan_speed": 0,
+    "max_fan_speed": 60,
+    "dry_temperature": 65,
+    "dry_time": 6,
+    "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+Translucent+Technical+Data+Sheet+V1.0.0.pdf",
+    "traits": {
+        "translucent": true
+    },
+    "slicer_settings": {
+        "orcaslicer": {
+            "generic_id": "OFYPdQJh",
+            "id": "OFW8lqnb",
+            "profile_name": "Snapmaker PETG Translucent"
+        }
     }
-  }
 }
