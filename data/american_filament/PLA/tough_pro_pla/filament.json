@@ -10,5 +10,51 @@
   "max_bed_temperature": 60,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_Tough_Pro_PLA_Plus_Technical_DataSheet.pdf?v=1736973837",
   "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_TOUGH_PRO_PLA_US_MSDS.pdf?v=1727207717",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 40,
+      "unit": "MPa",
+      "standard": "D638",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_Tough_Pro_PLA_Plus_Technical_DataSheet.pdf?v=1736973837",
+      "source_quote": "Tensile Strength, psi (MPa) 5,802 (40) 4,641 (32) 3,481 (24) D638",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 24,
+      "unit": "MPa",
+      "standard": "D638",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_Tough_Pro_PLA_Plus_Technical_DataSheet.pdf?v=1736973837",
+      "source_quote": "Tensile Strength, psi (MPa) 5,802 (40) 4,641 (32) 3,481 (24) D638",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 73,
+      "unit": "MPa",
+      "standard": "D790",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_Tough_Pro_PLA_Plus_Technical_DataSheet.pdf?v=1736973837",
+      "source_quote": "Flexural strength, psi (MPa) 10,588 (73) 7,106 (49) 6,672 (46) D790",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "Z",
+      "value": 46,
+      "unit": "MPa",
+      "standard": "D790",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_Tough_Pro_PLA_Plus_Technical_DataSheet.pdf?v=1736973837",
+      "source_quote": "Flexural strength, psi (MPa) 10,588 (73) 7,106 (49) 6,672 (46) D790",
+      "retrieved": "2026-12-19"
+    }
+  ]
 }
