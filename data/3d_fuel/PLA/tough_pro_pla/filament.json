@@ -4,11 +4,129 @@
     "name": "Tough Pro PLA+",
     "diameter_tolerance": 0.02,
     "density": 1.22,
-    "min_print_temperature": 220,
+    "min_print_temperature": 230,
     "max_print_temperature": 250,
     "min_bed_temperature": 0,
     "max_bed_temperature": 60,
+    "min_print_speed": 60,
+    "max_print_speed": 250,
+    "dry_temperature": 50,
+    "enclosure": "not_needed",
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0027/5339/6848/files/TDS-3DFuel-Pro-PLA.pdf?v=1600971750",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 40,
+            "unit": "MPa",
+            "standard": "D638",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0027/5339/6848/files/TDS-3DFuel-Pro-PLA.pdf?v=1600971750",
+            "source_quote": "Tensile Strength, psi (MPa) 5,802 (40) 4,641 (32) 3,481 (24) D638",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 24,
+            "unit": "MPa",
+            "standard": "D638",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0027/5339/6848/files/TDS-3DFuel-Pro-PLA.pdf?v=1600971750",
+            "source_quote": "Tensile Strength, psi (MPa) 5,802 (40) 4,641 (32) 3,481 (24) D638",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 2865,
+            "unit": "MPa",
+            "standard": "D638",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0027/5339/6848/files/TDS-3DFuel-Pro-PLA.pdf?v=1600971750",
+            "source_quote": "Tensile Modulus, kpsi (MPa) 416 (2,865) 355 (2,447) 359 (2,477) D638",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "Z",
+            "value": 2477,
+            "unit": "MPa",
+            "standard": "D638",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0027/5339/6848/files/TDS-3DFuel-Pro-PLA.pdf?v=1600971750",
+            "source_quote": "Tensile Modulus, kpsi (MPa) 416 (2,865) 355 (2,447) 359 (2,477) D638",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 73,
+            "unit": "MPa",
+            "standard": "D790",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0027/5339/6848/files/TDS-3DFuel-Pro-PLA.pdf?v=1600971750",
+            "source_quote": "Flexural Strength, psi (MPa) 10,588 (73) 7,106 (49) 6,672 (46) D790",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "Z",
+            "value": 46,
+            "unit": "MPa",
+            "standard": "D790",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0027/5339/6848/files/TDS-3DFuel-Pro-PLA.pdf?v=1600971750",
+            "source_quote": "Flexural Strength, psi (MPa) 10,588 (73) 7,106 (49) 6,672 (46) D790",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 2414,
+            "unit": "MPa",
+            "standard": "D790",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0027/5339/6848/files/TDS-3DFuel-Pro-PLA.pdf?v=1600971750",
+            "source_quote": "Flexural Modulus, kpsi (MPa) 350 (2,414) 287 (1,979) 341 (2,352) D790",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "Z",
+            "value": 2352,
+            "unit": "MPa",
+            "standard": "D790",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0027/5339/6848/files/TDS-3DFuel-Pro-PLA.pdf?v=1600971750",
+            "source_quote": "Flexural Modulus, kpsi (MPa) 350 (2,414) 287 (1,979) 341 (2,352) D790",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "3D-Fuel Tough Pro PLA+"
