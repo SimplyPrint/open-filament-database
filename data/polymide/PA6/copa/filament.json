@@ -65,7 +65,7 @@
       "standard": "ISO 527, GB/T 1040",
       "source_type": "primary",
       "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
-      "source_quote": "2703 ± 259 MPa Young’s modulus",
+      "source_quote": "Young’s modulus (X-Y) ISO 527, GB/T 1040 2703 ± 259 MPa",
       "retrieved": "2026-12-18"
     },
     {
@@ -88,7 +88,7 @@
       "standard": "ISO 527, GB/T 1040",
       "source_type": "primary",
       "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
-      "source_quote": "78.0 ± 0.7 MPa Tensile strength",
+      "source_quote": "Tensile strength (X-Y) ISO 527, GB/T 1040 78.0 ± 0.7 MPa",
       "retrieved": "2026-12-18"
     },
     {
@@ -111,7 +111,7 @@
       "standard": "ISO 527, GB/T 1040",
       "source_type": "primary",
       "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
-      "source_quote": "12.7 ± 2.1 % Elongation at break",
+      "source_quote": "Elongation at break (X-Y) ISO 527, GB/T 1040 12.7 ± 2.1 %",
       "retrieved": "2026-12-18"
     },
     {
@@ -134,7 +134,7 @@
       "standard": "ISO 178, GB/T 9341",
       "source_type": "primary",
       "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
-      "source_quote": "2510 ± 25 MPa Bending modulus",
+      "source_quote": "Bending modulus (X-Y) ISO 178, GB/T 9341 2510 ± 25 MPa",
       "retrieved": "2026-12-18"
     },
     {
@@ -146,7 +146,7 @@
       "standard": "ISO 178, GB/T 9341",
       "source_type": "primary",
       "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
-      "source_quote": "109.8 ± 1.3 MPa Bending strength",
+      "source_quote": "Bending strength (X-Y) ISO 178, GB/T 9341 109.8 ± 1.3 MPa",
       "retrieved": "2026-12-18"
     },
     {
@@ -158,7 +158,7 @@
       "standard": "ISO 179, GB/T 1043",
       "source_type": "primary",
       "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
-      "source_quote": "6.9 ± 1.4 kJ/m2 Notched Charpy impact",
+      "source_quote": "Notched Charpy impact strength (X-Y) ISO 179, GB/T 1043 6.9 ± 1.4 kJ/m2",
       "retrieved": "2026-12-18"
     }
   ]
