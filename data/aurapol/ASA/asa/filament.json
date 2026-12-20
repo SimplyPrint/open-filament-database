@@ -42,7 +42,7 @@
       "direction": "unknown",
       "value": 94,
       "unit": "°C",
-      "standard": "ASTM D1525 (5kg",
+      "standard": "ASTM D1525 (5kg, 50°C/h)",
       "source_type": "primary",
       "source_url": "https://drive.google.com/file/d/1uRyFoDU5oKPin-766e1G5F5EYdUCpCdX/view",
       "source_quote": "Vicat softening temperature ASTM D1525 (5kg, 50°C/h) 94°C",
