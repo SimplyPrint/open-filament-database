@@ -7,5 +7,159 @@
   "min_print_temperature": 250,
   "max_print_temperature": 270,
   "min_bed_temperature": 25,
-  "max_bed_temperature": 50
+  "max_bed_temperature": 50,
+  "min_print_speed": 50,
+  "max_print_speed": 200,
+  "dry_temperature": 100,
+  "dry_time": 8,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 180,
+      "unit": "°C",
+      "standard": "ISO 306, GB/T 1633",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Vicat softening temperature ISO 306, GB/T 1633 180 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 70,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Heat deflection temperature ISO 75 1.8MPa 70 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 111,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Heat deflection temperature ISO 75 0.45MPa 111 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 2703,
+      "plus_minus": 259,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Young’s modulus (X-Y) ISO 527, GB/T 1040 2703 ± 259 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 2209,
+      "plus_minus": 59,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Young’s modulus (Z) 2209 ± 59 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 78,
+      "plus_minus": 0.7,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Tensile strength (X-Y) ISO 527, GB/T 1040 78.0 ± 0.7 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 45.8,
+      "plus_minus": 1.5,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Tensile strength (Z) 45.8 ± 1.5 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 12.7,
+      "plus_minus": 2.1,
+      "unit": "%",
+      "standard": "ISO 527, GB/T 1040",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Elongation at break (X-Y) ISO 527, GB/T 1040 12.7 ± 2.1 %",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 1.3,
+      "plus_minus": 0.1,
+      "unit": "%",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Elongation at break (Z) 1.3 ± 0.1 %",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2510,
+      "plus_minus": 25,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Bending modulus (X-Y) ISO 178, GB/T 9341 2510 ± 25 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 109.8,
+      "plus_minus": 1.3,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Bending strength (X-Y) ISO 178, GB/T 9341 109.8 ± 1.3 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 6.9,
+      "plus_minus": 1.4,
+      "unit": "kJ/m2",
+      "standard": "ISO 179, GB/T 1043",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyMide_CoPA_TDS_V5.4.pdf?v=1731960892",
+      "source_quote": "Notched Charpy impact strength (X-Y) ISO 179, GB/T 1043 6.9 ± 1.4 kJ/m2",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
