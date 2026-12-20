@@ -1,11 +1,12 @@
 [
   {
+    "uuid": "b1390389-c471-4051-9a47-ca0477351408",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "gtin": "618996754359",
-    "container_outer_diameter": 224,
     "container_width": 66,
+    "container_outer_diameter": 224,
     "container_hole_diameter": 51,
+    "gtin": "618996754359",
     "purchase_links": [
       {
         "store_id": "microcenter",

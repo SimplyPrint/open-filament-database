@@ -1,12 +1,13 @@
 [
   {
+    "uuid": "3a3d4e7f-6289-43ac-8a18-e5f27192e89d",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "gtin": "618996772506",
-    "container_outer_diameter": 216,
-    "container_width": 66,
-    "container_hole_diameter": 51,
     "container_material": "cardboard",
+    "container_width": 66,
+    "container_outer_diameter": 216,
+    "container_hole_diameter": 51,
+    "gtin": "618996772506",
     "purchase_links": [
       {
         "store_id": "microcenter",
