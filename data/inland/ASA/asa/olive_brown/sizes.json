@@ -1,0 +1,17 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "618996772520",
+    "container_outer_diameter": 216,
+    "container_width": 66,
+    "container_hole_diameter": 51,
+    "container_material": "cardboard",
+    "purchase_links": [
+      {
+        "store_id": "microcenter",
+        "url": "https://www.microcenter.com/product/675738/inland-175mm-asa-3d-printer-filament-10-kg-(22-lbs)-cardboard-spool-olive-brown"
+      }
+    ]
+  }
+]
