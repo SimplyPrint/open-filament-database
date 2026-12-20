@@ -9,6 +9,91 @@
   "max_print_temperature": 260,
   "min_bed_temperature": 70,
   "max_bed_temperature": 90,
+  "max_print_speed": 300,
+  "min_fan_speed": 10,
+  "max_fan_speed": 40,
   "enclosure": "not_needed",
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/2719/6506/files/3DPC_Budget_PETG_1.75mm_TDS.pdf"
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/2719/6506/files/3DPC_Budget_PETG_1.75mm_TDS.pdf",
+  "mechanical": [
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 8.2,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/2719/6506/files/3DPC_Budget_PETG_1.75mm_TDS.pdf",
+      "source_quote": "Elongation at Break 8.2 % ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 79,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/2719/6506/files/3DPC_Budget_PETG_1.75mm_TDS.pdf",
+      "source_quote": "Flexural Strength 79 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2158,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/2719/6506/files/3DPC_Budget_PETG_1.75mm_TDS.pdf",
+      "source_quote": "Flexural Modulus 2158 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 4.2,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/2719/6506/files/3DPC_Budget_PETG_1.75mm_TDS.pdf",
+      "source_quote": "Charpy Impact Strength 4.2 kJ/m² ISO 179",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "Z",
+      "value": 2.8,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/2719/6506/files/3DPC_Budget_PETG_1.75mm_TDS.pdf",
+      "source_quote": "Layer Adhesion — Impact Strength (Z direction) ¹ 2.8 kJ/m² ISO 179",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 77,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/2719/6506/files/3DPC_Budget_PETG_1.75mm_TDS.pdf",
+      "source_quote": "Vicat Softening Temperature 77 °C ISO 306",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 68.4,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/2719/6506/files/3DPC_Budget_PETG_1.75mm_TDS.pdf",
+      "source_quote": "Heat Deflection Temperature (0.45 MPa) 68.4 °C ISO 75",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
