@@ -8,5 +8,120 @@
   "max_print_temperature": 210,
   "min_bed_temperature": 80,
   "max_bed_temperature": 80,
-  "data_sheet_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=152"
+  "dry_temperature": 60,
+  "data_sheet_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=152",
+  "mechanical": [
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 45,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=152",
+      "source_quote": "Résistance au choc CHARPY Non entaillé, 23°C, injection plastique ISO 179-1eU 45,0 kJ/m²",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 4,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=152",
+      "source_quote": "Résistance au choc CHARPY Entaillé, 23°C, injection plastique ISO 179-1eA 4,0 kJ/m²",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 2,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=152",
+      "source_quote": "Allongement en Traction A la rupture (5 mm/Min), 23°C, injection plastique ISO 527 2,0 %",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 50,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=152",
+      "source_quote": "Contrainte en traction A la rupture (5 mm/Min), 23°C, injection plastique ISO 527 50 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3500,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=152",
+      "source_quote": "Module élastique Traction (1 mm/Min), 23°C, injection plastique ISO 527 3500 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=152",
+      "source_quote": "Vicat - Point de ramollissement 50 N (120°C/h), injection plastique ISO 306 60 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 105,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=152",
+      "source_quote": "HDT - Température de fléchissement sous charge 0,45 MPa, injection plastique ISO 75 105 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=152",
+      "source_quote": "HDT - Température de fléchissement sous charge 1,81 MPa, injection plastique ISO 75 60 °C",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
