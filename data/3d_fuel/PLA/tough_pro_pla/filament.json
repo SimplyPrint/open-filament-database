@@ -11,6 +11,7 @@
     "min_print_speed": 60,
     "max_print_speed": 250,
     "dry_temperature": 50,
+    "enclosure": "not_needed",
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0027/5339/6848/files/TDS-3DFuel-Pro-PLA.pdf?v=1600971750",
     "mechanical": [
         {
