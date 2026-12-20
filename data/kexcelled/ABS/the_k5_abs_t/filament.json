@@ -19,13 +19,12 @@
       "direction": "unknown",
       "value": 91,
       "unit": "°C",
-      "standard": "ISO 75 0.45MPa",
       "specimen": {
         "process": "printed"
       },
       "source_type": "primary",
       "source_url": "https://cdn.shopify.com/s/files/1/0958/0111/4939/files/THE_K5_ABS_T_TDS.pdf?v=1778553398",
-      "source_quote": "Heat deflection temperature(HDT)2 91℃ ISO 75",
+      "source_quote": "Heat deflection temperature(HDT)2 91℃",
       "retrieved": "2026-12-18"
     },
     {
@@ -33,13 +32,13 @@
       "direction": "unknown",
       "value": 100,
       "unit": "°C",
-      "standard": "ISO 306",
+      "standard": "ISO306",
       "specimen": {
         "process": "printed"
       },
       "source_type": "primary",
       "source_url": "https://cdn.shopify.com/s/files/1/0958/0111/4939/files/THE_K5_ABS_T_TDS.pdf?v=1778553398",
-      "source_quote": "Vicat softening temperature(VST)3 100℃ ISO 306",
+      "source_quote": "Vicat softening temperature(VST)3 100℃",
       "retrieved": "2026-12-18"
     }
   ]
