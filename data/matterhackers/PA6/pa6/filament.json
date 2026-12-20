@@ -8,5 +8,21 @@
   "max_print_temperature": 260,
   "min_bed_temperature": 65,
   "max_bed_temperature": 65,
-  "data_sheet_url": "https://www.matterhackers.com/r/RczMCr"
+  "min_print_speed": 30,
+  "max_print_speed": 150,
+  "dry_temperature": 75,
+  "dry_time": 8,
+  "data_sheet_url": "https://www.matterhackers.com/r/RczMCr",
+  "mechanical": [
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 34,
+      "unit": "%",
+      "source_type": "primary",
+      "source_url": "https://www.matterhackers.com/r/RczMCr",
+      "source_quote": "Tensile Elongation Flexural Modulus Flexural Peak Stress Notched Izod Impact 1.14 5 - 15 102°C 5260 Yield PSI 34%",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

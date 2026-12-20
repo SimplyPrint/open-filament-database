@@ -9,5 +9,52 @@
   "max_print_temperature": 240,
   "min_bed_temperature": 60,
   "max_bed_temperature": 80,
-  "data_sheet_url": "https://www.matterhackers.com/r/XNT7Rt"
+  "dry_temperature": 90,
+  "data_sheet_url": "https://www.matterhackers.com/r/XNT7Rt",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 17.2,
+      "unit": "MPa",
+      "standard": "ASTM D412",
+      "source_type": "primary",
+      "source_url": "https://www.matterhackers.com/r/XNT7Rt",
+      "source_quote": "Tensile Strength 17.2 MPa ASTM D412",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 22.75,
+      "unit": "MPa",
+      "standard": "ASTM D412",
+      "source_type": "primary",
+      "source_url": "https://www.matterhackers.com/r/XNT7Rt",
+      "source_quote": "Tensile Modulus 22.75 MPa ASTM D412",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 550,
+      "unit": "%",
+      "standard": "ASTM D412",
+      "source_type": "primary",
+      "source_url": "https://www.matterhackers.com/r/XNT7Rt",
+      "source_quote": "Tensile Elongation 550% ASTM D412",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 37.2,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "source_type": "primary",
+      "source_url": "https://www.matterhackers.com/r/XNT7Rt",
+      "source_quote": "Flexural Modulus 37.2 MPa ASTM D790",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
