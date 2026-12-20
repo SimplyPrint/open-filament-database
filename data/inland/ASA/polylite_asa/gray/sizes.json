@@ -1,0 +1,16 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "618996741588",
+    "container_outer_diameter": 200,
+    "container_width": 52,
+    "container_hole_diameter": 55,
+    "purchase_links": [
+      {
+        "store_id": "microcenter",
+        "url": "https://www.microcenter.com/product/633296/inland-175mm-gray-asa-3d-printer-filament-1kg-spool-(22-lbs)"
+      }
+    ]
+  }
+]

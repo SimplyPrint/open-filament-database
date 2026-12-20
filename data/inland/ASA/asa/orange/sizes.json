@@ -1,0 +1,16 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "618996754335",
+    "container_outer_diameter": 224,
+    "container_width": 66,
+    "container_hole_diameter": 51,
+    "purchase_links": [
+      {
+        "store_id": "microcenter",
+        "url": "https://www.microcenter.com/product/660560/inland-175mm-orange-asa-3d-printer-filament-1kg-spool-(22-lbs)"
+      }
+    ]
+  }
+]
