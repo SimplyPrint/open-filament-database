@@ -9,6 +9,64 @@
     "min_bed_temperature": 0,
     "max_bed_temperature": 50,
     "data_sheet_url": "https://ninjatek.com/wp-content/uploads/Cheetah-TDS.pdf",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "unknown",
+            "value": 39,
+            "unit": "MPa",
+            "standard": "ASTM D638",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://ninjatek.com/wp-content/uploads/Cheetah-TDS.pdf",
+            "source_quote": "Tensile Strength, Ultimate ASTM D638 5,650 psi 39 Mpa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "unknown",
+            "value": 26,
+            "unit": "MPa",
+            "standard": "ASTM D638",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://ninjatek.com/wp-content/uploads/Cheetah-TDS.pdf",
+            "source_quote": "Tensile Modulus ASTM D638 3,800 psi 26 Mpa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "unknown",
+            "value": 580,
+            "unit": "%",
+            "standard": "ASTM D638",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://ninjatek.com/wp-content/uploads/Cheetah-TDS.pdf",
+            "source_quote": "Elongation at Break ASTM D638 580% 580%",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 49,
+            "unit": "°C",
+            "standard": "ASTM D648",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://ninjatek.com/wp-content/uploads/Cheetah-TDS.pdf",
+            "source_quote": "Heat Deflection Temperature (HDT) @ 66psi/ 0.45 MPa ASTM D648 120° F 49° C",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "NinjaTek Cheetah TPU"
