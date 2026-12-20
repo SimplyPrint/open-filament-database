@@ -8,5 +8,79 @@
   "max_print_temperature": 240,
   "min_bed_temperature": 0,
   "max_bed_temperature": 30,
-  "data_sheet_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf"
+  "min_print_speed": 10,
+  "max_print_speed": 35,
+  "data_sheet_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 20.6,
+      "unit": "MPa",
+      "standard": "ISO 527-2/1B",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
+      "source_quote": "20,6 MPaModule en traction - tensile modulus",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 6.34,
+      "unit": "MPa",
+      "standard": "ISO 527-2/1B",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
+      "source_quote": "6,34 MPaContrainte de rupture à la traction - tensile strenght",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 330,
+      "unit": "%",
+      "standard": "ISO 527-2/1B",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
+      "source_quote": "330 %Allongement à la rupture - elongation at break",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 24.4,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
+      "source_quote": "24,4 MPaModule de flexion – flexural modulus",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 8.1,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1/1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
+      "source_quote": "8,1 kJ/m²Choc Charpy (entaillé) -Charpy Impact Strength (notched)",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
