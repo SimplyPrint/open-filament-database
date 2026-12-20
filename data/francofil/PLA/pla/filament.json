@@ -8,5 +8,93 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 40,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf"
+  "min_print_speed": 30,
+  "max_print_speed": 100,
+  "data_sheet_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2612,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
+      "source_quote": "Module en traction - tensile modulus 2612 MPA ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 51,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
+      "source_quote": "Contrainte de rupture à la traction - tensile strenght 51 MPA ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 2.5,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
+      "source_quote": "Allongement à la rupture - elongation at break 2,5 % ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 100,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
+      "source_quote": "Contrainte à la flexion - flexural strength @23°C 100 MPA ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 4960,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
+      "source_quote": "Module de flexion – flexural modulus 4960 MPA ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 2.6,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
+      "source_quote": "Choc Charpy (entaillé) - Charpy Impact Strength (notched) @23°C 2,6 KJ/m² ISO 179-1",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

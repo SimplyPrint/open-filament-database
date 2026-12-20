@@ -8,5 +8,93 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 90,
   "max_bed_temperature": 110,
-  "data_sheet_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-ASA.pdf"
+  "min_print_speed": 30,
+  "max_print_speed": 100,
+  "data_sheet_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-ASA.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 1502,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-ASA.pdf",
+      "source_quote": "Module en traction - tensile modulus 1502 MPA ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 30.8,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-ASA.pdf",
+      "source_quote": "Limite de rupture à la traction - tensile strenght 30,8 MPA ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 4.9,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-ASA.pdf",
+      "source_quote": "Allongement à la rupture - elongation at break 4,9 % ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 1514,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-ASA.pdf",
+      "source_quote": "Module de flexion – flexural modulus 1514 MPA ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 19.2,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-ASA.pdf",
+      "source_quote": "Choc Charpy entaillé (t° ambiante) - Notched Charpy Impact (room t°) 19,2 kJ/m² ISO 179-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 87.3,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-ASA.pdf",
+      "source_quote": "HDT – HDT (1,80 MPa) 87,3°C ISO 75",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
