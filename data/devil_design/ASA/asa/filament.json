@@ -8,5 +8,29 @@
   "max_print_temperature": 240,
   "min_bed_temperature": 90,
   "max_bed_temperature": 100,
-  "data_sheet_url": "https://devildesign.com/download/ASA_-_product_card.pdf"
+  "data_sheet_url": "https://devildesign.com/download/ASA_-_product_card.pdf",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 96,
+      "unit": "°C",
+      "standard": "ASTM D1525",
+      "source_type": "primary",
+      "source_url": "https://devildesign.com/download/ASA_-_product_card.pdf",
+      "source_quote": "Vicat Softening Temperature 96°C ASTM D1525",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 20,
+      "unit": "%",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://devildesign.com/download/ASA_-_product_card.pdf",
+      "source_quote": "Tensile Elongation - Break 20% ASTM D638",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
