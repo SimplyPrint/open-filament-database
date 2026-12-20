@@ -8,5 +8,65 @@
   "max_print_temperature": 210,
   "min_bed_temperature": 45,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PLA_pro_Technical_Data_Sheet.pdf"
+  "min_fan_speed": 100,
+  "max_fan_speed": 100,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PLA_pro_Technical_Data_Sheet.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 47,
+      "unit": "MPa",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PLA_pro_Technical_Data_Sheet.pdf",
+      "source_quote": "Tensile Strength GB/T 1040 47 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 7,
+      "unit": "%",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PLA_pro_Technical_Data_Sheet.pdf",
+      "source_quote": "Elongation at Break GB/T 1040 7 %",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 95,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PLA_pro_Technical_Data_Sheet.pdf",
+      "source_quote": "Flexural Strength GB/T 9341 95 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 3580,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PLA_pro_Technical_Data_Sheet.pdf",
+      "source_quote": "Flexural Modulus GB/T 9341 3580 MPa",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
