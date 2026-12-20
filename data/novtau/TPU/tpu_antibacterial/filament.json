@@ -3,5 +3,6 @@
   "id": "tpu_antibacterial",
   "name": "TPU Antibacterial",
   "diameter_tolerance": 0.02,
-  "density": 1.24
+  "density": 1.24,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-tpu-antibacterial-tds-v1.pdf"
 }

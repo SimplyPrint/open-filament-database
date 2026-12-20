@@ -3,5 +3,6 @@
   "id": "pa6_cf",
   "name": "PA6-CF",
   "diameter_tolerance": 0.02,
-  "density": 1.04
+  "density": 1.04,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-pa6-cf-tds-v1.pdf"
 }

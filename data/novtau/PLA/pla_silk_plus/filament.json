@@ -3,5 +3,6 @@
   "id": "pla_silk_plus",
   "name": "PLA Silk+",
   "diameter_tolerance": 0.02,
-  "density": 1.24
+  "density": 1.24,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-pla-silk-plus-tds-v1.pdf"
 }

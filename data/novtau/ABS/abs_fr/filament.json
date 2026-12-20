@@ -3,5 +3,6 @@
   "id": "abs_fr",
   "name": "ABS FR",
   "diameter_tolerance": 0.02,
-  "density": 1.04
+  "density": 1.04,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-abs-fr-tds-v1.pdf"
 }

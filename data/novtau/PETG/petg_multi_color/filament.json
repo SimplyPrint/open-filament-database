@@ -3,5 +3,6 @@
   "id": "petg_multi_color",
   "name": "PETG Multi-Color",
   "diameter_tolerance": 0.02,
-  "density": 1.27
+  "density": 1.27,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-petg-multi-color-tds-v1.pdf"
 }

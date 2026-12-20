@@ -3,5 +3,6 @@
   "id": "abs_esd",
   "name": "ABS ESD",
   "diameter_tolerance": 0.02,
-  "density": 1.04
+  "density": 1.04,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-abs-esd-tds-v1.pdf"
 }
