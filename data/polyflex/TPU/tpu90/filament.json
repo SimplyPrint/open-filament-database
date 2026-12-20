@@ -9,8 +9,42 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 25,
   "max_bed_temperature": 60,
+  "min_print_speed": 30,
+  "max_print_speed": 70,
   "dry_temperature": 70,
   "dry_time": 8,
   "enclosure": "not_needed",
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyFlex_TPU90_TDS_EN_V5.4.pdf"
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyFlex_TPU90_TDS_EN_V5.4.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 30.1,
+      "plus_minus": 2.4,
+      "unit": "MPa",
+      "standard": "ISO 37, GB/T 528",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyFlex_TPU90_TDS_EN_V5.4.pdf",
+      "source_quote": "Tensile strength (X-Y) ISO 37, GB/T 528 30.1 ± 2.4 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 592.1,
+      "plus_minus": 32.9,
+      "unit": "%",
+      "standard": "ISO 37, GB/T 528",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyFlex_TPU90_TDS_EN_V5.4.pdf",
+      "source_quote": "Elongation at break (X-Y) ISO 37, GB/T 528 592.1 ± 32.9 %",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
