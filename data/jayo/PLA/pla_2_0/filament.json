@@ -19,7 +19,98 @@
   "dry_temperature": 50,
   "dry_time": 6,
   "min_nozzle_diameter": 0.4,
-  "data_sheet_url": "https://media.sunlu.com/prod/20260327/81b1d361-0bd9-4783-ba0f-283a311c6870.pdf?filename=TDS](https://media.sunlu.com/prod/20260327/81b1d361-0bd9-4783-ba0f-283a311c6870.pdf?filename=TDS",
-  "safety_sheet_url": "https://3d.nice-cdn.com/upload/file/PLA_Meta.pdf](https://3d.nice-cdn.com/upload/file/PLA_Meta.pdf",
-  "discontinued": false
+  "data_sheet_url": "https://media.sunlu.com/prod/20260327/81b1d361-0bd9-4783-ba0f-283a311c6870.pdf?filename=TDS",
+  "safety_sheet_url": "https://3d.nice-cdn.com/upload/file/PLA_Meta.pdf",
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 46,
+      "plus_minus": 5,
+      "unit": "MPa",
+      "standard": "ISO 527/2 50 mm/min",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/81b1d361-0bd9-4783-ba0f-283a311c6870.pdf?filename=TDS",
+      "source_quote": "(X-Y) Tensile Strength ISO 527/2 50 mm/min MPa 46±5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 10,
+      "plus_minus": 2.5,
+      "unit": "%",
+      "standard": "ISO 527/2 50 mm/min",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/81b1d361-0bd9-4783-ba0f-283a311c6870.pdf?filename=TDS",
+      "source_quote": "(X-Y) Elongation at break ISO 527/2 50 mm/min % 10±2.5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 83,
+      "plus_minus": 5,
+      "unit": "MPa",
+      "standard": "ISO 178 2 mm/min",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/81b1d361-0bd9-4783-ba0f-283a311c6870.pdf?filename=TDS",
+      "source_quote": "(X-Y) Flexural Strength ISO 178 2 mm/min MPa 83±5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2750,
+      "plus_minus": 200,
+      "unit": "MPa",
+      "standard": "ISO 178 2 mm/min",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/81b1d361-0bd9-4783-ba0f-283a311c6870.pdf?filename=TDS",
+      "source_quote": "(X-Y) Flexural Modulus ISO 178 2 mm/min MPa 2750±200",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "XY",
+      "value": 56,
+      "plus_minus": 3,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/81b1d361-0bd9-4783-ba0f-283a311c6870.pdf?filename=TDS",
+      "source_quote": "(X-Y) Heat Distortion (HDT) ISO 75 0.45 MPa ℃ 56±3",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 54,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/81b1d361-0bd9-4783-ba0f-283a311c6870.pdf?filename=TDS",
+      "source_quote": "Vicat Softening Temp. ISO 306 5kg, 50℃/h ℃ 54",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
