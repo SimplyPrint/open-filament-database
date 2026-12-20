@@ -8,6 +8,80 @@
   "max_print_temperature": 260,
   "min_bed_temperature": 60,
   "max_bed_temperature": 80,
+  "min_fan_speed": 20,
+  "max_fan_speed": 20,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PETG_pro_Technical_Data_Sheet.pdf",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 52.5,
+      "unit": "MPa",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PETG_pro_Technical_Data_Sheet.pdf",
+      "source_quote": "Tensile Strength (X-Y) GB/T 1040 52.5 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 46.8,
+      "unit": "MPa",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PETG_pro_Technical_Data_Sheet.pdf",
+      "source_quote": "Tensile Strength (Z) GB/T 1040 46.8 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 83,
+      "unit": "%",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PETG_pro_Technical_Data_Sheet.pdf",
+      "source_quote": "Elongation at Break GB/T 1040 83 %",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 58.5,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PETG_pro_Technical_Data_Sheet.pdf",
+      "source_quote": "Flexural Strength GB/T 9341 58.5 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 1072,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PETG_pro_Technical_Data_Sheet.pdf",
+      "source_quote": "Flexural Modulus GB/T 9341 1072 MPa",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
