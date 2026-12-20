@@ -8,8 +8,67 @@
   "max_print_temperature": 265,
   "min_bed_temperature": 105,
   "max_bed_temperature": 115,
+  "min_fan_speed": 0,
+  "max_fan_speed": 30,
   "dry_temperature": 80,
   "dry_time": 3,
   "enclosure": "recommended",
-  "data_sheet_url": "https://drive.google.com/file/d/1uRyFoDU5oKPin-766e1G5F5EYdUCpCdX/view"
+  "data_sheet_url": "https://drive.google.com/file/d/1uRyFoDU5oKPin-766e1G5F5EYdUCpCdX/view",
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 96,
+      "unit": "°C",
+      "standard": "ASTM D648 (4.6 kg)",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/file/d/1uRyFoDU5oKPin-766e1G5F5EYdUCpCdX/view",
+      "source_quote": "Heat deflection temperature ASTM D648 (4.6 kg) 96°C",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 86,
+      "unit": "°C",
+      "standard": "ASTM D648 (18.6 kg)",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/file/d/1uRyFoDU5oKPin-766e1G5F5EYdUCpCdX/view",
+      "source_quote": "Heat deflection temperature ASTM D648 (18.6 kg) 86°C",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 94,
+      "unit": "°C",
+      "standard": "ASTM D1525 (5kg, 50°C/h)",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/file/d/1uRyFoDU5oKPin-766e1G5F5EYdUCpCdX/view",
+      "source_quote": "Vicat softening temperature ASTM D1525 (5kg, 50°C/h) 94°C",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 1726,
+      "unit": "MPa",
+      "standard": "ASTM D638 (1mm/min)",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/file/d/1uRyFoDU5oKPin-766e1G5F5EYdUCpCdX/view",
+      "source_quote": "Tensile modulus (3.2mm) ASTM D638 (1mm/min) 1726 Mpa",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 35,
+      "unit": "%",
+      "standard": "ASTM D638 (50mm/min)",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/file/d/1uRyFoDU5oKPin-766e1G5F5EYdUCpCdX/view",
+      "source_quote": "Tensile elongation (3.2 mm/break) ASTM D638 (50mm/min) 35 %",
+      "retrieved": "2026-12-19"
+    }
+  ]
 }
