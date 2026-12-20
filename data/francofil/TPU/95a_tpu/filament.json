@@ -23,7 +23,7 @@
       },
       "source_type": "primary",
       "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPU-95A.pdf",
-      "source_quote": "Module en traction - tensile modulus 134 MPa ISO 527-2/1B",
+      "source_quote": "134 MPaModule en traction - tensile modulus",
       "retrieved": "2026-12-18"
     },
     {
@@ -37,7 +37,7 @@
       },
       "source_type": "primary",
       "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPU-95A.pdf",
-      "source_quote": "Limite de rupture à la traction - tensile strength 20,4 MPa ISO 527-2/1B",
+      "source_quote": "20,4 MPaLimite de rupture à la traction - tensile strength",
       "retrieved": "2026-12-18"
     },
     {
@@ -51,7 +51,7 @@
       },
       "source_type": "primary",
       "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPU-95A.pdf",
-      "source_quote": "Allongement à la rupture - elongation at break 237 % ISO 527-2/1B",
+      "source_quote": "237 %Allongement à la rupture - elongation at break",
       "retrieved": "2026-12-18"
     },
     {
@@ -65,7 +65,7 @@
       },
       "source_type": "primary",
       "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPU-95A.pdf",
-      "source_quote": "Module de flexion – flexural modulus 43 MPa ISO 178",
+      "source_quote": "43 MPaModule de flexion – flexural modulus",
       "retrieved": "2026-12-18"
     }
   ]

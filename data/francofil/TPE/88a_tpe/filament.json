@@ -23,7 +23,7 @@
       },
       "source_type": "primary",
       "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
-      "source_quote": "Module en traction - tensile modulus 20,6 MPa ISO 527-2/1B",
+      "source_quote": "20,6 MPaModule en traction - tensile modulus",
       "retrieved": "2026-12-18"
     },
     {
@@ -37,7 +37,7 @@
       },
       "source_type": "primary",
       "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
-      "source_quote": "Contrainte de rupture à la traction - tensile strenght 6,34 MPa ISO 527-2/1B",
+      "source_quote": "6,34 MPaContrainte de rupture à la traction - tensile strenght",
       "retrieved": "2026-12-18"
     },
     {
@@ -51,21 +51,7 @@
       },
       "source_type": "primary",
       "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
-      "source_quote": "Allongement à la rupture - elongation at break 330 % ISO 527-2/1B",
-      "retrieved": "2026-12-18"
-    },
-    {
-      "property": "flexural_strength",
-      "direction": "unknown",
-      "value": 1.8,
-      "unit": "MPa",
-      "standard": "ISO 178",
-      "specimen": {
-        "process": "printed"
-      },
-      "source_type": "primary",
-      "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
-      "source_quote": "Contrainte à la flexion - flexural strength @23°C 1,80 MPa ISO 178",
+      "source_quote": "330 %Allongement à la rupture - elongation at break",
       "retrieved": "2026-12-18"
     },
     {
@@ -79,7 +65,7 @@
       },
       "source_type": "primary",
       "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
-      "source_quote": "Module de flexion – flexural modulus 24,4 MPa ISO 178",
+      "source_quote": "24,4 MPaModule de flexion – flexural modulus",
       "retrieved": "2026-12-18"
     },
     {
@@ -93,7 +79,7 @@
       },
       "source_type": "primary",
       "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
-      "source_quote": "Choc Charpy (entaillé) - Charpy Impact Strength (notched) @23°C 8,1 kJ/m² ISO 179-1/1eA",
+      "source_quote": "8,1 kJ/m²Choc Charpy (entaillé) -Charpy Impact Strength (notched)",
       "retrieved": "2026-12-18"
     }
   ]
