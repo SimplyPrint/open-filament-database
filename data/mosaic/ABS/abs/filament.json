@@ -11,5 +11,51 @@
   "dry_temperature": 70,
   "dry_time": 6,
   "enclosure": "recommended",
-  "data_sheet_url": "https://mosaicmfg.com/wp-content/uploads/2026/01/MMTDS-ABS.pdf"
+  "data_sheet_url": "https://mosaicmfg.com/wp-content/uploads/2026/01/MMTDS-ABS.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 38.24,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://mosaicmfg.com/wp-content/uploads/2026/01/MMTDS-ABS.pdf",
+      "source_quote": "Tensile Strength, Break ISO 527 38.24 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2213,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://mosaicmfg.com/wp-content/uploads/2026/01/MMTDS-ABS.pdf",
+      "source_quote": "Tensile Modulus ISO 527 2213 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 5.58,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://mosaicmfg.com/wp-content/uploads/2026/01/MMTDS-ABS.pdf",
+      "source_quote": "Elongation at Break ISO 527 5.58%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 97.9,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://mosaicmfg.com/wp-content/uploads/2026/01/MMTDS-ABS.pdf",
+      "source_quote": "Heat Deflection Temp. ISO 75 1.8MPa) 97.9°C",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
