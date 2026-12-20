@@ -10,5 +10,40 @@
   "max_bed_temperature": 60,
   "dry_temperature": 50,
   "dry_time": 6,
-  "data_sheet_url": "https://drive.google.com/file/d/1lMZzndGU3eidKYi9jWhx-IDMQcEBbeH1/view"
+  "data_sheet_url": "https://drive.google.com/file/d/1lMZzndGU3eidKYi9jWhx-IDMQcEBbeH1/view",
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 58,
+      "unit": "°C",
+      "standard": "ISO 75-1",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/file/d/1lMZzndGU3eidKYi9jWhx-IDMQcEBbeH1/view",
+      "source_quote": "Heat deflection temperature ISO 75-1 amorphous (HDT B, 0.45MPa) 58°C",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 50,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/file/d/1lMZzndGU3eidKYi9jWhx-IDMQcEBbeH1/view",
+      "source_quote": "Tensile strenght ISO 527-1 50 MPa",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3500,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/file/d/1lMZzndGU3eidKYi9jWhx-IDMQcEBbeH1/view",
+      "source_quote": "Tensile modulus ISO 527-1 3500 Mpa",
+      "retrieved": "2026-12-19"
+    }
+  ]
 }

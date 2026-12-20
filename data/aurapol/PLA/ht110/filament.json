@@ -8,5 +8,40 @@
   "max_print_temperature": 250,
   "min_bed_temperature": 40,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://drive.google.com/file/d/1jEsZI7amOxS-VA3SDtHMkaqvoH3HZBO7/view"
+  "data_sheet_url": "https://drive.google.com/file/d/1jEsZI7amOxS-VA3SDtHMkaqvoH3HZBO7/view",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 110,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/file/d/1jEsZI7amOxS-VA3SDtHMkaqvoH3HZBO7/view",
+      "source_quote": "Softening temperature (VST) * ISO 306 110°C",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 49,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/file/d/1jEsZI7amOxS-VA3SDtHMkaqvoH3HZBO7/view",
+      "source_quote": "Tensile strenght ISO 527 49 MPa",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3300,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/file/d/1jEsZI7amOxS-VA3SDtHMkaqvoH3HZBO7/view",
+      "source_quote": "Tensile modulus ISO 527 3300 Mpa",
+      "retrieved": "2026-12-19"
+    }
+  ]
 }
