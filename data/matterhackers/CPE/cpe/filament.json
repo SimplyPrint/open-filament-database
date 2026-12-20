@@ -8,5 +8,30 @@
   "max_print_temperature": 240,
   "min_bed_temperature": 65,
   "max_bed_temperature": 65,
-  "data_sheet_url": "https://www.matterhackers.com/r/Awk9Mv"
+  "dry_temperature": 50,
+  "data_sheet_url": "https://www.matterhackers.com/r/Awk9Mv",
+  "mechanical": [
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 10,
+      "unit": "%",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://www.matterhackers.com/r/Awk9Mv",
+      "source_quote": "Tensile Elongation 10% ASTM D638, Type IV",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 71,
+      "unit": "°C",
+      "standard": "ASTM D648",
+      "source_type": "primary",
+      "source_url": "https://www.matterhackers.com/r/Awk9Mv",
+      "source_quote": "Heat Deflection Temperature 71°C ASTM D648 at 66 PSI",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
