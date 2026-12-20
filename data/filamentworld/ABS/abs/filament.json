@@ -8,7 +8,55 @@
     "max_print_temperature": 240,
     "min_bed_temperature": 90,
     "max_bed_temperature": 100,
+    "min_print_speed": 40,
+    "max_print_speed": 100,
+    "min_fan_speed": 0,
+    "max_fan_speed": 25,
     "data_sheet_url": "https://filamentworld.de/fact-sheets/Filamentworld_ABS_Datenblatt.pdf",
+    "mechanical": [
+        {
+            "property": "flexural_strength",
+            "direction": "unknown",
+            "value": 73,
+            "unit": "MPa",
+            "standard": "ASTM D790",
+            "specimen": {
+                "process": "moulded"
+            },
+            "source_type": "primary",
+            "source_url": "https://filamentworld.de/fact-sheets/Filamentworld_ABS_Datenblatt.pdf",
+            "source_quote": "Biegefestigkeit 73 MPa ASTM D790 3,2 mm, 15 mm/min",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "unknown",
+            "value": 2450,
+            "unit": "MPa",
+            "standard": "ASTM D790",
+            "specimen": {
+                "process": "moulded"
+            },
+            "source_type": "primary",
+            "source_url": "https://filamentworld.de/fact-sheets/Filamentworld_ABS_Datenblatt.pdf",
+            "source_quote": "Biege-E-Modul 2450 MPa ASTM D790 3,2 mm, 15 mm/min",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 93,
+            "unit": "°C",
+            "standard": "ASTM D1525",
+            "specimen": {
+                "process": "moulded"
+            },
+            "source_type": "primary",
+            "source_url": "https://filamentworld.de/fact-sheets/Filamentworld_ABS_Datenblatt.pdf",
+            "source_quote": "Vicat-Erweichungstemperatur 93 °C ASTM D1525",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "Filamentworld ABS"
