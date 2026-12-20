@@ -17,8 +17,27 @@
   "enclosure": "required",
   "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
   "slicer_settings": {
+    "prusaslicer": {
+      "profile_name": "Snapmaker ASA"
+    },
     "orcaslicer": {
+      "generic_id": "OFLPAxz3",
       "id": "OF1d7c3A",
+      "profile_name": "Snapmaker ASA"
+    },
+    "elegooslicer": {
+      "generic_id": "GFB98",
+      "id": "2742961008",
+      "profile_name": "Snapmaker ASA"
+    },
+    "crealityprint": {
+      "generic_id": "GFB98",
+      "id": "2742961008",
+      "profile_name": "Snapmaker ASA"
+    },
+    "anycubicslicer": {
+      "generic_id": "GFB98",
+      "id": "2742961008",
       "profile_name": "Snapmaker ASA"
     }
   }

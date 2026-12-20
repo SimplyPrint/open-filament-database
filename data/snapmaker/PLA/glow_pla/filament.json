@@ -1,31 +1,31 @@
 {
-  "uuid": "66d1991b-1cc7-4987-a186-1f5f3db6fba8",
-  "id": "glow_pla",
-  "name": "PLA Glow",
-  "diameter_tolerance": 0.03,
-  "density": 1.26,
-  "min_print_temperature": 200,
-  "max_print_temperature": 230,
-  "min_bed_temperature": 25,
-  "max_bed_temperature": 70,
-  "min_chamber_temperature": 25,
-  "max_chamber_temperature": 45,
-  "max_print_speed": 200,
-  "min_fan_speed": 80,
-  "max_fan_speed": 80,
-  "dry_temperature": 55,
-  "dry_time": 8,
-  "min_nozzle_diameter": 0.4,
-  "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Glow+Technical+Data+Sheet+V1.0.2.pdf",
-  "traits": {
-    "glow": true,
-    "abrasive": true
-  },
-  "slicer_settings": {
-    "orcaslicer": {
-      "generic_id": "OFDSrzZ8",
-      "id": "OFfD87Gy",
-      "profile_name": "Snapmaker PLA Glow"
+    "uuid": "66d1991b-1cc7-4987-a186-1f5f3db6fba8",
+    "id": "glow_pla",
+    "name": "PLA Glow",
+    "diameter_tolerance": 0.03,
+    "density": 1.26,
+    "min_print_temperature": 200,
+    "max_print_temperature": 230,
+    "min_bed_temperature": 25,
+    "max_bed_temperature": 70,
+    "min_chamber_temperature": 25,
+    "max_chamber_temperature": 45,
+    "max_print_speed": 200,
+    "min_fan_speed": 80,
+    "max_fan_speed": 80,
+    "dry_temperature": 55,
+    "dry_time": 8,
+    "min_nozzle_diameter": 0.4,
+    "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Glow+Technical+Data+Sheet+V1.0.2.pdf",
+    "traits": {
+        "glow": true,
+        "abrasive": true
+    },
+    "slicer_settings": {
+        "orcaslicer": {
+            "generic_id": "OFDSrzZ8",
+            "id": "OFfD87Gy",
+            "profile_name": "Snapmaker PLA Glow"
+        }
     }
-  }
 }

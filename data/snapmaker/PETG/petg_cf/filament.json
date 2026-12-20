@@ -20,9 +20,27 @@
     "contains_carbon_fiber": true
   },
   "slicer_settings": {
+    "prusaslicer": {
+      "profile_name": "Snapmaker PETG-CF"
+    },
     "orcaslicer": {
-      "generic_id": "OFoYSJKi",
+      "generic_id": "OFYPdQJh",
       "id": "OFOwQuZM",
+      "profile_name": "Snapmaker PETG-CF"
+    },
+    "elegooslicer": {
+      "generic_id": "GFG99",
+      "id": "10425112260",
+      "profile_name": "Snapmaker PETG-CF"
+    },
+    "crealityprint": {
+      "generic_id": "GFG99",
+      "id": "1355502217",
+      "profile_name": "Snapmaker PETG-CF"
+    },
+    "anycubicslicer": {
+      "generic_id": "GFG99",
+      "id": "1355502217",
       "profile_name": "Snapmaker PETG-CF"
     }
   }
