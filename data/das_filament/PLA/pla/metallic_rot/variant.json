@@ -2,5 +2,6 @@
   "uuid": "3f054bca-4c06-43d5-9842-202ddafae8c6",
   "id": "metallic_rot",
   "name": "Metallic Rot",
-  "color_hex": "#AC1A17"
+  "color_hex": "#8F3C3C",
+  "discontinued": false
 }
