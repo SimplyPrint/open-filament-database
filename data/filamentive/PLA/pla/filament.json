@@ -21,5 +21,51 @@
       "retrieved": "2026-11-03",
       "notes": "Self-declared under ISO 14021 (Type II), dated 16 March 2026; footnote: based on the average of all colours as of declaration date. The rPLA category page says 'up to 50% recycled material', so individual colours may be lower. Sustainability Profile (July 2025) also states 'Recycled content: 50% (percentage by weight; based on supplier material declarations)'."
     }
-  }
+  },
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 53,
+      "unit": "MPa",
+      "standard": "D882",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/04/rPLA-TDS.pdf",
+      "source_quote": "Tensile Strength at Break D882 53 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3.5,
+      "unit": "GPa",
+      "standard": "D882",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/04/rPLA-TDS.pdf",
+      "source_quote": "Tensile Modulus D882 3.5 GPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 6,
+      "unit": "%",
+      "standard": "D882",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/04/rPLA-TDS.pdf",
+      "source_quote": "Tensile Elongation D882 6.00%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 83,
+      "unit": "MPa",
+      "standard": "D790",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/04/rPLA-TDS.pdf",
+      "source_quote": "Flexural Strength D790 83 MPa",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

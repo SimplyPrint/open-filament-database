@@ -27,5 +27,62 @@
       "retrieved": "2026-11-03",
       "notes": "Type set to unknown because sources conflict: the ISO 14021 declaration (March 2026) and PETg Sustainability Profile say post-industrial, while the rPETg TDS (Feb 2025) says 'Filamentive rPETg is made from recycled PET waste streams, such as plastic food containers and drinks bottles' (post-consumer). Self-declared ISO 14021 Type II; average of all colours."
     }
-  }
+  },
+  "mechanical": [
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 8.1,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/02/Filamentive_TDS_rPETg.pdf",
+      "source_quote": "Impact Strength ISO 179 8.1 kJ/m2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 22.7,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/02/Filamentive_TDS_rPETg.pdf",
+      "source_quote": "Strain at Break ISO 527 22.7%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2020,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/02/Filamentive_TDS_rPETg.pdf",
+      "source_quote": "Tensile Modulus ISO 527 2020 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2050,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/02/Filamentive_TDS_rPETg.pdf",
+      "source_quote": "Flexural Modulus ISO 178 2050 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 69,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/02/Filamentive_TDS_rPETg.pdf",
+      "source_quote": "Flexural Strength ISO 178 69 MPa",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
