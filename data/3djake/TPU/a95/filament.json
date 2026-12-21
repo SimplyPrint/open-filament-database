@@ -8,5 +8,40 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 60,
   "max_bed_temperature": 90,
-  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_TPU_A95_V2.pdf"
+  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_TPU_A95_V2.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 55,
+      "unit": "MPa",
+      "standard": "ASTM D-412",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_TPU_A95_V2.pdf",
+      "source_quote": "Tensile strength 55 MPa ASTM D-412",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 400,
+      "unit": "%",
+      "standard": "ASTM D-412",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_TPU_A95_V2.pdf",
+      "source_quote": "Ultimate Elongation 400 % ASTM D-412",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 95,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_TPU_A95_V2.pdf",
+      "source_quote": "VICAT A 95 °C ISO 306",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

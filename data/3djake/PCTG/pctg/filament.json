@@ -8,5 +8,51 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 90,
   "max_bed_temperature": 110,
-  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf"
+  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 46,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+      "source_quote": "Tensile strength at break 46 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 220,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+      "source_quote": "Elongation at break 220 % ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+      "source_quote": "Flexural Strength 60 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 1600,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+      "source_quote": "Flexural Modulus 1600 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

@@ -8,5 +8,62 @@
   "max_print_temperature": 250,
   "min_bed_temperature": 60,
   "max_bed_temperature": 90,
-  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/3DJake_easyPETG.pdf"
+  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/3DJake_easyPETG.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 53,
+      "unit": "MPa",
+      "standard": "ISO 527-2",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_easyPETG.pdf",
+      "source_quote": "Tensile strength 53 MPa ISO 527-2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 31,
+      "unit": "%",
+      "standard": "ISO 527-2",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_easyPETG.pdf",
+      "source_quote": "Elongation at break 31 % ISO 527-2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 71,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_easyPETG.pdf",
+      "source_quote": "Flexural Strength 71 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2190,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_easyPETG.pdf",
+      "source_quote": "Flexural E-Modulus 2190 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 78,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_easyPETG.pdf",
+      "source_quote": "VICAT A (VST) 78 °C* ISO 306",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

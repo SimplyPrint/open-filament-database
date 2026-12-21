@@ -8,5 +8,18 @@
   "max_print_temperature": 225,
   "min_bed_temperature": 35,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_Matt.pdf"
+  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_Matt.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3970,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_Matt.pdf",
+      "source_quote": "E-Modulus 3970 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
