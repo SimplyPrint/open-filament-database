@@ -1,47 +1,47 @@
 {
-  "uuid": "8f87d7e1-7edd-4b9a-8994-3832f1aba25b",
-  "id": "petg_cf",
-  "name": "PETG-CF",
-  "diameter_tolerance": 0.03,
-  "density": 1.28,
-  "min_print_temperature": 240,
-  "max_print_temperature": 270,
-  "min_bed_temperature": 60,
-  "max_bed_temperature": 85,
-  "min_chamber_temperature": 25,
-  "max_chamber_temperature": 50,
-  "max_print_speed": 200,
-  "dry_temperature": 65,
-  "dry_time": 8,
-  "min_nozzle_diameter": 0.4,
-  "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG-CF+Technical+Data+Sheet+V1.0.0.pdf",
-  "traits": {
-    "abrasive": true,
-    "contains_carbon_fiber": true
-  },
-  "slicer_settings": {
-    "prusaslicer": {
-      "profile_name": "Snapmaker PETG-CF"
+    "uuid": "8f87d7e1-7edd-4b9a-8994-3832f1aba25b",
+    "id": "petg_cf",
+    "name": "PETG-CF",
+    "diameter_tolerance": 0.03,
+    "density": 1.28,
+    "min_print_temperature": 240,
+    "max_print_temperature": 270,
+    "min_bed_temperature": 60,
+    "max_bed_temperature": 85,
+    "min_chamber_temperature": 25,
+    "max_chamber_temperature": 50,
+    "max_print_speed": 200,
+    "dry_temperature": 65,
+    "dry_time": 8,
+    "min_nozzle_diameter": 0.4,
+    "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG-CF+Technical+Data+Sheet+V1.0.0.pdf",
+    "traits": {
+        "abrasive": true,
+        "contains_carbon_fiber": true
     },
-    "orcaslicer": {
-      "generic_id": "OFYPdQJh",
-      "id": "OFOwQuZM",
-      "profile_name": "Snapmaker PETG-CF"
-    },
-    "elegooslicer": {
-      "generic_id": "GFG99",
-      "id": "10425112260",
-      "profile_name": "Snapmaker PETG-CF"
-    },
-    "crealityprint": {
-      "generic_id": "GFG99",
-      "id": "1355502217",
-      "profile_name": "Snapmaker PETG-CF"
-    },
-    "anycubicslicer": {
-      "generic_id": "GFG99",
-      "id": "1355502217",
-      "profile_name": "Snapmaker PETG-CF"
+    "slicer_settings": {
+        "prusaslicer": {
+            "profile_name": "Snapmaker PETG-CF"
+        },
+        "orcaslicer": {
+            "generic_id": "OFYPdQJh",
+            "id": "OFOwQuZM",
+            "profile_name": "Snapmaker PETG-CF"
+        },
+        "elegooslicer": {
+            "generic_id": "GFG99",
+            "id": "10425112260",
+            "profile_name": "Snapmaker PETG-CF"
+        },
+        "crealityprint": {
+            "generic_id": "GFG99",
+            "id": "1355502217",
+            "profile_name": "Snapmaker PETG-CF"
+        },
+        "anycubicslicer": {
+            "generic_id": "GFG99",
+            "id": "1355502217",
+            "profile_name": "Snapmaker PETG-CF"
+        }
     }
-  }
 }
