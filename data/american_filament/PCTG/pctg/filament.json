@@ -8,6 +8,85 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 70,
   "max_bed_temperature": 100,
+  "min_print_speed": 60,
+  "max_print_speed": 300,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
-  "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf"
+  "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_US_Material_Safety_Data_Sheet_-_MSDS.pdf",
+  "mechanical": [
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 84,
+      "unit": "%",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+      "source_quote": "Tensile strain at break % 84",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2175,
+      "unit": "MPa",
+      "standard": "ISO 527 -1/- 2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+      "source_quote": "Tensile Modulus ISO 527 -1/- 2 MPa 2175",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 1822,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+      "source_quote": "Flexural Modulus ISO 178 MPa 1822",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 61,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+      "source_quote": "Flexural Strength MPa 61",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 79,
+      "unit": "°C",
+      "standard": "ISO 306/A50",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+      "source_quote": "Vicat Softening Temperature ISO 306/A50 ºC 79",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 71,
+      "unit": "°C",
+      "standard": "ISO 75-1/-2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+      "source_quote": "Heat Deflection Temperature ISO 75-1/-2 0.45 MPa ºC 71",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 61,
+      "unit": "°C",
+      "standard": "ISO 75-1/-2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+      "source_quote": "Heat Deflection Temperature ISO 75-1/-2 0.45 MPa ºC 71 1.80 MPa ºC 61",
+      "retrieved": "2026-12-19"
+    }
+  ]
 }
