@@ -52,6 +52,7 @@
     "uuid": "3d61ec92-3fc5-404f-a687-a098921a2205",
     "filament_weight": 3000,
     "diameter": 1.75,
+    "gtin": "6938936712763",
     "purchase_links": [
       {
         "store_id": "polymaker",
