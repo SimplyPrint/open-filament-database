@@ -8,5 +8,52 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 75,
   "max_bed_temperature": 100,
-  "data_sheet_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa_cf.pdf"
+  "min_fan_speed": 0,
+  "max_fan_speed": 20,
+  "data_sheet_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa_cf.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 59,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa_cf.pdf",
+      "source_quote": "Tensile Strength at Break 59 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 2,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa_cf.pdf",
+      "source_quote": "Tensile Elongation at Break 2% ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 5.7,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa_cf.pdf",
+      "source_quote": "Impact strength - charpy method 5,7 kJ/m2 ISO 179",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 96,
+      "unit": "°C",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa_cf.pdf",
+      "source_quote": "VICAT 96°C D 1525",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

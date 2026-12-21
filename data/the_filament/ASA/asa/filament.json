@@ -8,5 +8,49 @@
   "max_print_temperature": 265,
   "min_bed_temperature": 75,
   "max_bed_temperature": 100,
-  "data_sheet_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa.pdf"
+  "min_fan_speed": 0,
+  "max_fan_speed": 20,
+  "data_sheet_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa.pdf",
+  "mechanical": [
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 34,
+      "unit": "%",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa.pdf",
+      "source_quote": "Tensile Elongation 34% D 638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 1870,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa.pdf",
+      "source_quote": "Tensile Modulus 1870 MPa D 638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 63,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa.pdf",
+      "source_quote": "Flexural Strength 63 MPa D 790",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 92,
+      "unit": "°C",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa.pdf",
+      "source_quote": "VICAT 92°C D 1525",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
