@@ -85,6 +85,7 @@
     "article_number": "PC1002020"
   },
   {
+    "uuid": "6d6b7d32-4fca-4d9a-a718-6e086821afef",
     "filament_weight": 1000,
     "diameter": 1.75,
     "container_material": "cardboard",

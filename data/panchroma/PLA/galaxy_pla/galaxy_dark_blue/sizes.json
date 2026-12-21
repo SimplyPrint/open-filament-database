@@ -28,6 +28,7 @@
     ]
   },
   {
+    "uuid": "82832dc2-515a-4695-aaad-eaa3f0fb8ce3",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": false,

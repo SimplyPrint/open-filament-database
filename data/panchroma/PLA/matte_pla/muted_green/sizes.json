@@ -78,6 +78,7 @@
     "article_number": "PC1002010"
   },
   {
+    "uuid": "37e60722-918a-4cef-885a-0258c4113ae0",
     "filament_weight": 1000,
     "diameter": 1.75,
     "container_material": "cardboard",

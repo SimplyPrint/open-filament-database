@@ -35,6 +35,7 @@
     ]
   },
   {
+    "uuid": "d3beb2ac-a23a-459c-b64b-c4da0c80f48a",
     "filament_weight": 1000,
     "diameter": 1.75,
     "container_material": "cardboard",

@@ -85,6 +85,7 @@
     "article_number": "PC1002005"
   },
   {
+    "uuid": "e54a6dc6-c511-47cf-a71d-8e07c5a552ba",
     "filament_weight": 1000,
     "diameter": 1.75,
     "container_material": "cardboard",

@@ -12,16 +12,19 @@
     ]
   },
   {
+    "uuid": "79bd7c73-b85a-42ee-9944-8963e01e8043",
     "filament_weight": 1000,
     "diameter": 1.75,
     "gtin": "6949550960027"
   },
   {
+    "uuid": "3462b599-555e-4ad2-b9e7-93eb67cd52a0",
     "filament_weight": 1000,
     "diameter": 1.75,
     "gtin": "6949551816354"
   },
   {
+    "uuid": "5936e15b-c693-46e8-ac48-9f1c3a7e319a",
     "filament_weight": 1000,
     "diameter": 1.75,
     "gtin": "6949551141272"

@@ -92,6 +92,7 @@
     "article_number": "CA04068"
   },
   {
+    "uuid": "e92d14b1-c54e-43e5-9660-21a1f05e90f4",
     "filament_weight": 1000,
     "diameter": 1.75,
     "spool_refill": false,

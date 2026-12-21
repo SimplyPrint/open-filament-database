@@ -93,21 +93,25 @@
     ]
   },
   {
+    "uuid": "66f2952f-f322-4460-9454-6d4ec0e7aa45",
     "filament_weight": 1000,
     "diameter": 1.75,
     "gtin": "6949551816637"
   },
   {
+    "uuid": "58a48f0f-24bd-4fdb-b925-03cdcdcf204d",
     "filament_weight": 1000,
     "diameter": 1.75,
     "gtin": "6949551816699"
   },
   {
+    "uuid": "e8292948-9b59-4f1e-8bdc-b29ce4aca43f",
     "filament_weight": 1000,
     "diameter": 1.75,
     "gtin": "6949550962052"
   },
   {
+    "uuid": "32cd4cbd-d25d-4db0-8a56-1664c3b97a42",
     "filament_weight": 1000,
     "diameter": 1.75,
     "gtin": "6949551816736"
