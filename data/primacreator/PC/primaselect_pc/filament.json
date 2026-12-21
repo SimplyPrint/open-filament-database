@@ -8,5 +8,24 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 80,
   "max_bed_temperature": 100,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/2424/8853/files/TDS_2025_Select_PC.pdf?v=1744205199"
+  "min_chamber_temperature": 60,
+  "max_chamber_temperature": 90,
+  "min_print_speed": 40,
+  "max_print_speed": 80,
+  "min_fan_speed": 0,
+  "max_fan_speed": 0,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/2424/8853/files/TDS_2025_Select_PC.pdf?v=1744205199",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 116,
+      "unit": "°C",
+      "standard": "ISO306",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/2424/8853/files/TDS_2025_Select_PC.pdf?v=1744205199",
+      "source_quote": "Vicat softening temperature(VST)3 116℃",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
