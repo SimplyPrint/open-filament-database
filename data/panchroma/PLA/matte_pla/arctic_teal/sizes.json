@@ -33,6 +33,7 @@
     "container_width": 117,
     "container_outer_diameter": 250,
     "container_hole_diameter": 55,
+    "gtin": "6938936702092",
     "purchase_links": [
       {
         "store_id": "polymaker",
@@ -82,5 +83,16 @@
     "container_material": "refill",
     "gtin": "6938936717829",
     "article_number": "CA04079"
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "cardboard",
+    "empty_spool_weight": 145,
+    "spool_core_diameter": 100,
+    "container_width": 66,
+    "container_outer_diameter": 200,
+    "container_hole_diameter": 55,
+    "gtin": "6938936708445"
   }
 ]
