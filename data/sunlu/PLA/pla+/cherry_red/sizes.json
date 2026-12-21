@@ -3,11 +3,17 @@
     "uuid": "06599c69-2733-4fd5-bbab-3c5f47318533",
     "filament_weight": 1000,
     "diameter": 1.75,
+    "gtin": "6949550959830",
     "purchase_links": [
       {
         "store_id": "sunlu",
         "url": "https://store.sunlu.com/products/over-6kg-bundle-sale-pla-and-pla-plus-pla-meta-macaron-filament1kg-roll"
       }
     ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "6949550960065"
   }
 ]

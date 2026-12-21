@@ -19,6 +19,7 @@
     "uuid": "99b34408-5411-4159-b85b-149cf96067ae",
     "filament_weight": 1000,
     "diameter": 1.75,
+    "gtin": "6949550958949",
     "purchase_links": [
       {
         "store_id": "sunlu",
@@ -80,5 +81,20 @@
     "uuid": "fca98dda-720a-421f-b807-00ee11818157",
     "filament_weight": 3000,
     "diameter": 2.85
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "6949550959274"
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "6949550960355"
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "6949550960614"
   }
 ]

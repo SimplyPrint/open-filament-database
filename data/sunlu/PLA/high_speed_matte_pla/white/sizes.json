@@ -19,5 +19,13 @@
         "url": "https://www.amazon.com/dp/B0F6T4LBX2"
       }
     ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "plastic",
+    "empty_spool_weight": 220,
+    "spool_core_diameter": 100,
+    "gtin": "6949575276585"
   }
 ]

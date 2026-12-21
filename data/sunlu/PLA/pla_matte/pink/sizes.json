@@ -16,5 +16,12 @@
         "url": "https://store.sunlu.com/products/over-6kg-bulk-sale-pla-matte-filament-neatly-wound-filament"
       }
     ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "empty_spool_weight": 170,
+    "spool_core_diameter": 54,
+    "gtin": "6949550961772"
   }
 ]

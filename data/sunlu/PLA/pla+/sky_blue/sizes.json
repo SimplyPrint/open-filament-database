@@ -3,6 +3,7 @@
     "uuid": "eca1dc4a-b555-4104-bf39-4f70400cb437",
     "filament_weight": 1000,
     "diameter": 1.75,
+    "gtin": "6949551137008",
     "purchase_links": [
       {
         "store_id": "sunlu",

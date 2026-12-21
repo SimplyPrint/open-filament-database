@@ -2,6 +2,17 @@
   {
     "uuid": "79f00b08-77e7-44f9-a508-59e793043d88",
     "filament_weight": 1000,
-    "diameter": 1.75
+    "diameter": 1.75,
+    "gtin": "6949551816446"
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "6949550962403"
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "gtin": "6949550962410"
   }
 ]
