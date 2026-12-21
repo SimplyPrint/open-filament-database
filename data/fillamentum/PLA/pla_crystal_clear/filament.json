@@ -23,5 +23,29 @@
       "retrieved": "2026-11-03",
       "notes": "Brand marketing declaration on the PLA Crystal Clear product page; no test method named."
     }
-  }
+  },
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 50,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Crystal-Clear_03012019.pdf",
+      "source_quote": "Tensile strength 50 MPa ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3500,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Crystal-Clear_03012019.pdf",
+      "source_quote": "Tensile modulus 3500 MPa ISO 527-1",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

@@ -8,8 +8,42 @@
     "max_print_temperature": 275,
     "min_bed_temperature": 70,
     "max_bed_temperature": 85,
+    "dry_temperature": 60,
     "data_sheet_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_CPE-HG100_03012019.pdf",
     "discontinued": false,
+    "mechanical": [
+        {
+            "property": "flexural_strength",
+            "direction": "unknown",
+            "value": 71,
+            "unit": "MPa",
+            "source_type": "primary",
+            "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_CPE-HG100_03012019.pdf",
+            "source_quote": "Flexural strength 71 MPa ASTM D790 1,27 mm/min",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "unknown",
+            "value": 1860,
+            "unit": "MPa",
+            "source_type": "primary",
+            "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_CPE-HG100_03012019.pdf",
+            "source_quote": "Flexural modulus 1860 MPa ASTM D790 1,27 mm/min",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 80,
+            "unit": "°C",
+            "standard": "ASTM D648",
+            "source_type": "primary",
+            "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_CPE-HG100_03012019.pdf",
+            "source_quote": "Heat distortion temperature 80 °C ASTM D648 0,455 MPa",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "Fillamentum CPE HG100"

@@ -20,5 +20,51 @@
       "retrieved": "2026-11-03",
       "notes": "Brand marketing declaration on the PLA Extrafill product page; no test method (ASTM D6866 / EN 16785) named."
     }
-  }
+  },
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3600,
+      "unit": "MPa",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Extrafill_03012019.pdf",
+      "source_quote": "Tensile modulus 3600 MPa ASTM D882",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 83,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Extrafill_03012019.pdf",
+      "source_quote": "Flexural strength 83 MPa ASTM D790",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 3800,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Extrafill_03012019.pdf",
+      "source_quote": "Flexural modulus 3800 MPa ASTM D790",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 55,
+      "unit": "°C",
+      "standard": "ASTM E2092",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Extrafill_03012019.pdf",
+      "source_quote": "Heat distortion temperature 55 °C ASTM E2092 0,45 MPa",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
