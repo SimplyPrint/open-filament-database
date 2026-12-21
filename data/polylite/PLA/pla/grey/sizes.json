@@ -42,6 +42,7 @@
     "filament_weight": 5000,
     "diameter": 1.75,
     "empty_spool_weight": 819,
+    "gtin": "6938936709183",
     "purchase_links": [
       {
         "store_id": "polymaker",
