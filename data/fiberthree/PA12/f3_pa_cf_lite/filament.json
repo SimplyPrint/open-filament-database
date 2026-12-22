@@ -8,5 +8,77 @@
   "max_print_temperature": 310,
   "min_bed_temperature": 0,
   "max_bed_temperature": 90,
-  "data_sheet_url": "https://www.fiberthree.de/downloads/F3-PA-CF-Lite_TDB_EN_v12-2024.pdf"
+  "data_sheet_url": "https://www.fiberthree.de/downloads/F3-PA-CF-Lite_TDB_EN_v12-2024.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 10000,
+      "unit": "MPa",
+      "standard": "ISO 527-2 Typ 1A",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.fiberthree.de/downloads/F3-PA-CF-Lite_TDB_EN_v12-2024.pdf",
+      "source_quote": "Modulus of Elasticity printed specimen x-y (0°) * DIN EN ISO 527-2 Typ 1A * MPa (N/mm²) 10000 10",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 90,
+      "unit": "MPa",
+      "standard": "ISO 527-2 Typ 1A",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.fiberthree.de/downloads/F3-PA-CF-Lite_TDB_EN_v12-2024.pdf",
+      "source_quote": "Tensile strength printed specimen x-y (0°) * DIN EN ISO 527-2 Typ 1A * MPa (N/mm²) 90 9",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 4.12,
+      "unit": "GPa",
+      "standard": "ISO 14125",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.fiberthree.de/downloads/F3-PA-CF-Lite_TDB_EN_v12-2024.pdf",
+      "source_quote": "Flexural modulus Ef printed specimen (+ 45°/-45°) DIN EN ISO 14125 (Method B) GPa (kN/mm²) 4,12",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 35,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.fiberthree.de/downloads/F3-PA-CF-Lite_TDB_EN_v12-2024.pdf",
+      "source_quote": "Impact strength printed specimen DIN EN ISO 179eU kJ/m² 35",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 4.03,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.fiberthree.de/downloads/F3-PA-CF-Lite_TDB_EN_v12-2024.pdf",
+      "source_quote": "Impact strength printed specimen (notched) DIN EN ISO 179eB kJ/m² 4,03",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

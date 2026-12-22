@@ -8,5 +8,36 @@
   "max_print_temperature": 310,
   "min_bed_temperature": 0,
   "max_bed_temperature": 0,
-  "data_sheet_url": "https://www.fiberthree.de/downloads/F3-PA-ESD_TDB_EN_v12-2024.pdf"
+  "max_chamber_temperature": 60,
+  "data_sheet_url": "https://www.fiberthree.de/downloads/F3-PA-ESD_TDB_EN_v12-2024.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 105,
+      "unit": "MPa",
+      "standard": "ISO 527-2 Typ 1A",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.fiberthree.de/downloads/F3-PA-ESD_TDB_EN_v12-2024.pdf",
+      "source_quote": "Tensile strength printed specimen x-y (0°) * DIN EN ISO 527-2 Typ 1A * MPa (N/mm²) 105 10",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 2.3,
+      "unit": "%",
+      "standard": "ISO 527-2 Typ 1A",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.fiberthree.de/downloads/F3-PA-ESD_TDB_EN_v12-2024.pdf",
+      "source_quote": "Elongation printed specimen (0°) DIN EN ISO 527-2 Typ 1A* % 2,3 1",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
