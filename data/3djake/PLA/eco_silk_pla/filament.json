@@ -8,5 +8,49 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 35,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_Silk_v1.1.pdf"
+  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_Silk_v1.1.pdf",
+  "mechanical": [
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 44.554,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_Silk_v1.1.pdf",
+      "source_quote": "Strain at break 44,554% ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 411.583,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_Silk_v1.1.pdf",
+      "source_quote": "E-Modulus 411,583 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 3.309,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_Silk_v1.1.pdf",
+      "source_quote": "Impact strength 3,309 kJ/ m² ISO 179",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

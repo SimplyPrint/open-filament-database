@@ -8,5 +8,84 @@
   "max_print_temperature": 250,
   "min_bed_temperature": 100,
   "max_bed_temperature": 110,
-  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/3DJake_ABS.pdf"
+  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/3DJake_ABS.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 49,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_ABS.pdf",
+      "source_quote": "Tensile strength 49 MPa ASTM D638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2350,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_ABS.pdf",
+      "source_quote": "Tensile E-Modulus 2350 MPa ASTM D638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 10,
+      "unit": "%",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_ABS.pdf",
+      "source_quote": "Elongation at break 10 % ASTM D638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 78,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_ABS.pdf",
+      "source_quote": "Flexural Strength 78 MPa ASTM D790",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2550,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_ABS.pdf",
+      "source_quote": "Flexural E-Modulus 2550 MPa ASTM D790",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 92,
+      "unit": "°C",
+      "standard": "ASTM D792",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_ABS.pdf",
+      "source_quote": "VICAT A (VST) 92 °C* ASTM D792",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 85,
+      "unit": "°C",
+      "standard": "ASTM D648",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/3DJake_ABS.pdf",
+      "source_quote": "HDT/B 85 °C ASTM D648",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

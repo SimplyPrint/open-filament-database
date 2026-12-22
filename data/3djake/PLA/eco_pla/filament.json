@@ -8,5 +8,29 @@
   "max_print_temperature": 215,
   "min_bed_temperature": 35,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_v1.4.pdf"
+  "data_sheet_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_v1.4.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3500,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_v1.4.pdf",
+      "source_quote": "Tensile modulus 3500 MPa ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 45,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_v1.4.pdf",
+      "source_quote": "Tensile strength 45 MPa ISO 527-1",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
