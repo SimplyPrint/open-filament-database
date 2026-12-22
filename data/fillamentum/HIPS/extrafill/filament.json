@@ -11,5 +11,95 @@
   "data_sheet_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_HIPS-Extrafill_03012019.pdf",
   "traits": {
     "limonene_soluble": true
-  }
+  },
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 26,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_HIPS-Extrafill_03012019.pdf",
+      "source_quote": "Tensile strength 26 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2000,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_HIPS-Extrafill_03012019.pdf",
+      "source_quote": "Tensile modulus 2000 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 40,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_HIPS-Extrafill_03012019.pdf",
+      "source_quote": "Flexural strength 40 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2100,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_HIPS-Extrafill_03012019.pdf",
+      "source_quote": "Flexural modulus 2100 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 17,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_HIPS-Extrafill_03012019.pdf",
+      "source_quote": "17 kJ/m2 ISO 179-1eA 23 °C, notched",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 85,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_HIPS-Extrafill_03012019.pdf",
+      "source_quote": "Heat distortion temperature 85 °C ISO 75 1,8 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 89,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_HIPS-Extrafill_03012019.pdf",
+      "source_quote": "89 °C ISO 75 0,45 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 88.5,
+      "unit": "°C",
+      "standard": "ISO 306 50 °C/h",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_HIPS-Extrafill_03012019.pdf",
+      "source_quote": "Vicat softening temperature 88,5 °C ISO 306 50 °C/h, 50 N",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

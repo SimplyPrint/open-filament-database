@@ -8,5 +8,73 @@
   "max_print_temperature": 280,
   "min_bed_temperature": 65,
   "max_bed_temperature": 110,
-  "data_sheet_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ASA-Extrafill_03012019.pdf"
+  "data_sheet_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ASA-Extrafill_03012019.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 40,
+      "unit": "MPa",
+      "standard": "ASTM D638 50 mm/min",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ASA-Extrafill_03012019.pdf",
+      "source_quote": "Tensile strength 40 MPa ASTM D638 50 mm/min",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 1726,
+      "unit": "MPa",
+      "standard": "ASTM D638 1 mm/min",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ASA-Extrafill_03012019.pdf",
+      "source_quote": "Tensile modulus 1726 MPa ASTM D638 1 mm/min",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 1814,
+      "unit": "MPa",
+      "standard": "ASTM D790 15 mm/min",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ASA-Extrafill_03012019.pdf",
+      "source_quote": "Flexural modulus 1814 MPa ASTM D790 15 mm/min",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 86,
+      "unit": "°C",
+      "standard": "ASTM D648",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ASA-Extrafill_03012019.pdf",
+      "source_quote": "Heat distortion temperature 86 °C ASTM D648 1,8 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 96,
+      "unit": "°C",
+      "standard": "ASTM D648",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ASA-Extrafill_03012019.pdf",
+      "source_quote": "96 °C ASTM D648 0,45 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 94,
+      "unit": "°C",
+      "standard": "ASTM D1525 50 °C/h",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ASA-Extrafill_03012019.pdf",
+      "source_quote": "Vicat softening temperature 94 °C ASTM D1525 50 °C/h, 5 kg",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
