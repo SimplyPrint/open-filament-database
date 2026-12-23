@@ -8,6 +8,8 @@
   "max_print_temperature": 265,
   "min_bed_temperature": 70,
   "max_bed_temperature": 90,
+  "min_fan_speed": 20,
+  "max_fan_speed": 50,
   "data_sheet_url": "https://www.nobufil.com/_files/ugd/c9047f_a5ac5d564c38475dbd82effe435d9f39.pdf",
   "sustainability": {
     "recycled_content": {
@@ -33,5 +35,105 @@
         "notes": "Datasheet says \"approx.\" 60%; no study, method, boundary or unit published."
       }
     ]
-  }
+  },
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 55,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_a5ac5d564c38475dbd82effe435d9f39.pdf",
+      "source_quote": "Tensile strength 55 59 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 59,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_a5ac5d564c38475dbd82effe435d9f39.pdf",
+      "source_quote": "Tensile strength 55 59 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 11.6,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_a5ac5d564c38475dbd82effe435d9f39.pdf",
+      "source_quote": "Elongation at break 11,6 17,3 % ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 17.3,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_a5ac5d564c38475dbd82effe435d9f39.pdf",
+      "source_quote": "Elongation at break 11,6 17,3 % ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 81,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_a5ac5d564c38475dbd82effe435d9f39.pdf",
+      "source_quote": "Flexural strength 81 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 3300,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_a5ac5d564c38475dbd82effe435d9f39.pdf",
+      "source_quote": "Flexural modulus 3300 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 93,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_a5ac5d564c38475dbd82effe435d9f39.pdf",
+      "source_quote": "HDT A 93 °C ISO 75",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
