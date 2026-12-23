@@ -8,10 +8,188 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 90,
   "max_bed_temperature": 105,
+  "min_print_speed": 50,
+  "max_print_speed": 200,
   "min_fan_speed": 0,
   "max_fan_speed": 0,
   "dry_temperature": 75,
   "dry_time": 6,
   "enclosure": "required",
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf"
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 120,
+      "unit": "°C",
+      "standard": "ISO 306, GB/T 1633",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Vicat softening temperature ISO 306, GB/T 1633 120 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 107,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Heat deflection temperature ISO 75 1.8MPa 107 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 111,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Heat deflection temperature ISO 75 0.45MPa 111 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 2497,
+      "plus_minus": 154,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Young’s modulus (X-Y) ISO 527, GB/T 1040 2497 ± 154 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 2371,
+      "plus_minus": 55,
+      "unit": "MPa",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Young’s modulus (Z) 2371 ± 55 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 69.1,
+      "plus_minus": 3,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Tensile strength (X-Y) ISO 527, GB/T 1040 69.1 ± 3.0 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 52.8,
+      "plus_minus": 1.7,
+      "unit": "MPa",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Tensile strength (Z) 52.8 ± 1.7 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 4.8,
+      "plus_minus": 0.9,
+      "unit": "%",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Elongation at break (X-Y) ISO 527, GB/T 1040 4.8 ± 0.9 %",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 2.7,
+      "plus_minus": 0.1,
+      "unit": "%",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Elongation at break (Z) 2.7 ± 0.1 %",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2640,
+      "plus_minus": 47,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Bending modulus (X-Y) ISO 178, GB/T 9341 2640 ± 47 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 106.1,
+      "plus_minus": 1.6,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Bending strength (X-Y) ISO 178, GB/T 9341 106.1 ± 1.6 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 4.1,
+      "plus_minus": 0.9,
+      "unit": "kJ/m2",
+      "standard": "ISO 179, GB/T 1043",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_PC_TDS_EN_V5.4.pdf",
+      "source_quote": "Notched Charpy impact strength (X-Y) ISO 179, GB/T 1043 4.1 ± 0.9 kJ/m2",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

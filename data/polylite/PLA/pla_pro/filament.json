@@ -8,10 +8,188 @@
     "max_print_temperature": 230,
     "min_bed_temperature": 30,
     "max_bed_temperature": 60,
+    "min_print_speed": 50,
+    "max_print_speed": 200,
     "dry_temperature": 55,
     "dry_time": 6,
     "enclosure": "not_needed",
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+    "mechanical": [
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 63,
+            "unit": "°C",
+            "standard": "ISO 306, GB/T 1633",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Vicat softening temperature ISO 306, GB/T 1633 63 °C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_18",
+            "direction": "unknown",
+            "value": 58,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Heat deflection temperature ISO 75 1.8MPa 58 °C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 59,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Heat deflection temperature ISO 75 0.45MPa 59 °C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 2932.2,
+            "plus_minus": 55.3,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Young’s modulus (X-Y) ISO 527, GB/T 1040 2932.2 ± 55.3 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "Z",
+            "value": 2633,
+            "plus_minus": 117.4,
+            "unit": "MPa",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Young’s modulus (Z) 2633.0 ± 117.4 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 49.8,
+            "plus_minus": 0.4,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Tensile strength (X-Y) ISO 527, GB/T 1040 49.8 ± 0.4 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 36.5,
+            "plus_minus": 0.6,
+            "unit": "MPa",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Tensile strength (Z) 36.5 ±0.6 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 6.3,
+            "plus_minus": 0.9,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Elongation at break (X-Y) ISO 527, GB/T 1040 6.3 ± 0.9 %",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 2.4,
+            "plus_minus": 0.3,
+            "unit": "%",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Elongation at break (Z) 2.4 ± 0.3 %",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 2933.8,
+            "plus_minus": 78.3,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Bending modulus (X-Y) ISO 178, GB/T 9341 2933.8 ± 78.3 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 77.9,
+            "plus_minus": 0.4,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Bending strength (X-Y) ISO 178, GB/T 9341 77.9 ± 0.4 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "XY",
+            "value": 17.1,
+            "plus_minus": 1.2,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polylite_PLA_Pro_TDS_EN_V5.4.pdf",
+            "source_quote": "Notched Charpy impact strength (X-Y) ISO 179, GB/T 1043 17.1 ±1.2 kJ/m2",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFDSrzZ8",
