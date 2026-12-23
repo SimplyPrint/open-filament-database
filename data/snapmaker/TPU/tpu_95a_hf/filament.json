@@ -13,7 +13,55 @@
     "max_print_speed": 200,
     "dry_temperature": 65,
     "dry_time": 6,
+    "min_nozzle_diameter": 0.4,
     "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+TPU+95A+HF+Technical+Data+Sheet+V1.0.2.pdf",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 18.64,
+            "plus_minus": 0.64,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+TPU+95A+HF+Technical+Data+Sheet+V1.0.2.pdf",
+            "source_quote": "Tensile Strength (Z) ISO 527, GB/T 1040 18.64 ± 0.64 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 459.25,
+            "plus_minus": 18.09,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+TPU+95A+HF+Technical+Data+Sheet+V1.0.2.pdf",
+            "source_quote": "Breaking Elongation Rate (Z) ISO 527, GB/T 1040 459.25 ± 18.09%",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 64.19,
+            "plus_minus": 3.17,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+TPU+95A+HF+Technical+Data+Sheet+V1.0.2.pdf",
+            "source_quote": "Bending Modulus (X-Y) ISO 178, GB/T 9341 64.19 ± 3.17 MPa",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFgbpcy9",

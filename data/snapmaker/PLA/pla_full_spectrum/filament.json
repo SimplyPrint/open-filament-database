@@ -20,6 +20,161 @@
   "traits": {
     "translucent": true
   },
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 63,
+      "unit": "°C",
+      "standard": "ISO 306, GB/T 1633",
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+Technical+Data+Sheet+V1.0.0.pdf",
+      "source_quote": "Vicat Softening Temperature ISO 306, GB/T 1633 63°C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 58,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+Technical+Data+Sheet+V1.0.0.pdf",
+      "source_quote": "Heat Deflection Temperature ISO 75, 1.8 MPa 58°C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+Technical+Data+Sheet+V1.0.0.pdf",
+      "source_quote": "Heat Deflection Temperature ISO 75, 0.45 MPa 60°C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 3426.9,
+      "plus_minus": 64.8,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+Technical+Data+Sheet+V1.0.0.pdf",
+      "source_quote": "Young's Modulus (X-Y) ISO 527, GB/T 1040 3426.9 ± 64.8 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 3064.9,
+      "plus_minus": 83.4,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+Technical+Data+Sheet+V1.0.0.pdf",
+      "source_quote": "Young's Modulus (Z) ISO 527, GB/T 1040 3064.9 ± 83.4 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 52.3,
+      "plus_minus": 0.3,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+Technical+Data+Sheet+V1.0.0.pdf",
+      "source_quote": "Tensile Strength (X-Y) ISO 527, GB/T 1040 52.3 ± 0.3 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 40.5,
+      "plus_minus": 0.5,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+Technical+Data+Sheet+V1.0.0.pdf",
+      "source_quote": "Tensile Strength (Z) ISO 527, GB/T 1040 40.5 ± 0.5 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 6.3,
+      "plus_minus": 0.6,
+      "unit": "%",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+Technical+Data+Sheet+V1.0.0.pdf",
+      "source_quote": "Breaking Elongation Rate (X-Y) ISO 527, GB/T 1040 6.3 ± 0.6%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 1.8,
+      "plus_minus": 0.1,
+      "unit": "%",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+Technical+Data+Sheet+V1.0.0.pdf",
+      "source_quote": "Breaking Elongation Rate (Z) ISO 527, GB/T 1040 1.8 ± 0.1%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 3230.9,
+      "plus_minus": 55.3,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+Technical+Data+Sheet+V1.0.0.pdf",
+      "source_quote": "Bending Modulus (X-Y) ISO 178, GB/T 9341 3230.9 ± 55.3 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 86.9,
+      "plus_minus": 1.2,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA+Full+Spectrum+Filament+Bundle+Technical+Data+Sheet+V1.0.0.pdf",
+      "source_quote": "Bending Strength (X-Y) ISO 178, GB/T 9341 86.9 ± 1.2 MPa",
+      "retrieved": "2026-12-18"
+    }
+  ],
   "slicer_settings": {
     "orcaslicer": {
       "generic_id": "OFDSrzZ8",
