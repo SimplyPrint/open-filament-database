@@ -8,6 +8,136 @@
   "max_print_temperature": 260,
   "min_bed_temperature": 50,
   "max_bed_temperature": 50,
+  "min_print_speed": 30,
+  "max_print_speed": 70,
   "data_sheet_url": "https://overture3d.com/cdn/shop/files/OVERTURE_EASY_NYLON_TDS_EN_V5.1_b6ce0042-6686-42dd-a5ab-696d2cc734b8.pdf",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 181.2,
+      "unit": "°C",
+      "standard": "ISO 306 GB/T 1633",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_EASY_NYLON_TDS_EN_V5.1_b6ce0042-6686-42dd-a5ab-696d2cc734b8.pdf",
+      "source_quote": "Vicat Softening temperature* ISO 306 GB/T 1633 181.2 (˚C)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 2349,
+      "plus_minus": 182,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "condition": "dry",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_EASY_NYLON_TDS_EN_V5.1_b6ce0042-6686-42dd-a5ab-696d2cc734b8.pdf",
+      "source_quote": "Young’s modulus (X-Y) ISO 527, GB/T 1040 2349 ± 182 (MPa)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 71.3,
+      "plus_minus": 2.1,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "condition": "dry",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_EASY_NYLON_TDS_EN_V5.1_b6ce0042-6686-42dd-a5ab-696d2cc734b8.pdf",
+      "source_quote": "Tensile strength (X-Y) ISO 527, GB/T 1040 71.3 ± 2.1 (MPa)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 50.3,
+      "plus_minus": 1.4,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "condition": "dry",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_EASY_NYLON_TDS_EN_V5.1_b6ce0042-6686-42dd-a5ab-696d2cc734b8.pdf",
+      "source_quote": "Tensile strength (Z) ISO 527, GB/T 1040 50.3 ± 1.4 (MPa)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 8.4,
+      "plus_minus": 0.9,
+      "unit": "%",
+      "standard": "ISO 527, GB/T 1040",
+      "condition": "dry",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_EASY_NYLON_TDS_EN_V5.1_b6ce0042-6686-42dd-a5ab-696d2cc734b8.pdf",
+      "source_quote": "Elongation at break (X-Y) ISO 527, GB/T 1040 8.4 ± 0.9 (%)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 1598,
+      "plus_minus": 201,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "condition": "dry",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_EASY_NYLON_TDS_EN_V5.1_b6ce0042-6686-42dd-a5ab-696d2cc734b8.pdf",
+      "source_quote": "Bending modulus (X-Y) ISO 178, GB/T 9341 1598 ± 201 (MPa)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 85,
+      "plus_minus": 2.7,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "condition": "dry",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_EASY_NYLON_TDS_EN_V5.1_b6ce0042-6686-42dd-a5ab-696d2cc734b8.pdf",
+      "source_quote": "Bending strength (X-Y) ISO 178, GB/T 9341 85.0 ± 2.7 (MPa)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 7.9,
+      "plus_minus": 2.6,
+      "unit": "kJ/m2",
+      "standard": "ISO 179, GB/T 1043",
+      "condition": "dry",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_EASY_NYLON_TDS_EN_V5.1_b6ce0042-6686-42dd-a5ab-696d2cc734b8.pdf",
+      "source_quote": "Charpy impact strength (X-Y) ISO 179, GB/T 1043 7.9 ± 2.6 (kJ/㎡)",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
