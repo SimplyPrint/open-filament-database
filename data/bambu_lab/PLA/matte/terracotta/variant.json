@@ -3,6 +3,7 @@
   "id": "terracotta",
   "name": "Terracotta",
   "color_hex": "#B15533",
+  "discontinued": false,
   "traits": {
     "matte": true
   }

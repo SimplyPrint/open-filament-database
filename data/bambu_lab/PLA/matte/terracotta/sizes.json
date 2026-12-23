@@ -4,10 +4,25 @@
     "filament_weight": 1000,
     "diameter": 1.75,
     "article_number": "11203",
+    "discontinued": false,
     "purchase_links": [
       {
         "store_id": "3deksperten",
         "url": "https://3deksperten.dk/products/bambu-lab-pla-matte-terracotta-1-75mm-1kg-refill"
+      }
+    ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "gtin": "6977252428194",
+    "article_number": "11203",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "bblstore",
+        "url": "https://store.bambulab.com/products/pla-matte?id=53926028804444"
       }
     ]
   }
