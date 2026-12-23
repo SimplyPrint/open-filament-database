@@ -10,6 +10,7 @@
   "preheat_temperature": 270,
   "min_bed_temperature": 90,
   "max_bed_temperature": 100,
+  "max_print_speed": 350,
   "min_fan_speed": 0,
   "max_fan_speed": 0,
   "dry_temperature": 90,
