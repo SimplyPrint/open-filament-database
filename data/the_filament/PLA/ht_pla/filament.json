@@ -8,5 +8,74 @@
   "max_print_temperature": 220,
   "min_bed_temperature": 40,
   "max_bed_temperature": 50,
-  "data_sheet_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_ht_pla.pdf"
+  "min_fan_speed": 40,
+  "max_fan_speed": 80,
+  "data_sheet_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_ht_pla.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 44,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_ht_pla.pdf",
+      "source_quote": "Tensile Strength 44 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 12,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_ht_pla.pdf",
+      "source_quote": "Elongation at break 12 % ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2620,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_ht_pla.pdf",
+      "source_quote": "Tensile modulus 2620 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 3350,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_ht_pla.pdf",
+      "source_quote": "Flexural Modulus 3350 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 2.1,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_ht_pla.pdf",
+      "source_quote": "Charpy impact strength notched, 23°C 2,1 kJ/m2 ISO 179",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 140,
+      "unit": "°C",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_ht_pla.pdf",
+      "source_quote": "VICAT 140°C DSC",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
