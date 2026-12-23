@@ -8,8 +8,172 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 25,
   "max_bed_temperature": 60,
+  "min_print_speed": 50,
+  "max_print_speed": 300,
   "dry_temperature": 55,
   "dry_time": 6,
   "enclosure": "not_needed",
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf"
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 62,
+      "unit": "°C",
+      "standard": "ISO 306, GB/T 1633",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+      "source_quote": "Vicat softening temperature ISO 306, GB/T 1633 62 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 56,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+      "source_quote": "Heat deflection temperature ISO 75 1.8MPa 56 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 58,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+      "source_quote": "Heat deflection temperature ISO 75 0.45MPa 58 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 2245.9,
+      "plus_minus": 90.7,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+      "source_quote": "Young’s modulus (X-Y) ISO 527, GB/T 1040 2245.9 ± 90.7 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 1781.2,
+      "plus_minus": 53.2,
+      "unit": "MPa",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+      "source_quote": "Young’s modulus (Z) 1781.2 ± 53.2 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 31.1,
+      "plus_minus": 0.8,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+      "source_quote": "Tensile strength (X-Y) ISO 527, GB/T 1040 31.1 ± 0.8 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 16.7,
+      "plus_minus": 0.4,
+      "unit": "MPa",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+      "source_quote": "Tensile strength (Z) 16.7 ± 0.4 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 13.8,
+      "plus_minus": 2.9,
+      "unit": "%",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+      "source_quote": "Elongation at break (X-Y) ISO 527, GB/T 1040 13.8 ± 2.9 %",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2441.9,
+      "plus_minus": 77.5,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+      "source_quote": "Bending modulus (X-Y) ISO 178, GB/T 9341 2441.9 ± 77.5 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 58.7,
+      "plus_minus": 1,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+      "source_quote": "Bending strength (X-Y) ISO 178, GB/T 9341 58.7 ± 1.0 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 5.9,
+      "plus_minus": 0.5,
+      "unit": "kJ/m2",
+      "standard": "ISO 179, GB/T 1043",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/cospla_A_and_B_TDS_5.4.pdf",
+      "source_quote": "Notched Charpy impact strength (X-Y) ISO 179, GB/T 1043 5.9 ± 0.5 kJ/m2",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
