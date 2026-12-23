@@ -8,5 +8,165 @@
   "max_print_temperature": 260,
   "min_bed_temperature": 90,
   "max_bed_temperature": 90,
-  "data_sheet_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf"
+  "data_sheet_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 105,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Tensile Strength @ Break ISO 527 MPa 105",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 9000,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Tensile Modulus ISO 527 MPa 9000",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 4,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Elongation @ Break ISO 527 % 4",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 45,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Charpy Impact Strength (Unnotched) @ 23℃ ISO 179 kJ/m2 45",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 6.5,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Charpy Impact Strength (Notched) @ 23℃ ISO 179 kJ/m2 6.5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 72,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Heat Distortion Temperature @ 0.45 MPa ISO 75 °C 72",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 69,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Heat Distortion Temperature @ 1.8 MPa ISO 75 °C 69",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 77,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Vicat Softening Temperature ISO 306 °C 77",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 98.6,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Flexular Strength ISO 178 MPa 98,6",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 3827,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Flexular Modulus ISO 178 MPa 3827",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 54.4,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Tensile Strength @ Break ISO 527 MPa 54,4",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 5316,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Tensile Modulus ISO 527 MPa 5316",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 3.1,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Elongation @ Break ISO 527 % 3,1",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

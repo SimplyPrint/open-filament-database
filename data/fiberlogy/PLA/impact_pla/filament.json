@@ -9,6 +9,52 @@
     "min_bed_temperature": 50,
     "max_bed_temperature": 70,
     "data_sheet_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_IMPACT-PLA_TDS.pdf",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "unknown",
+            "value": 40,
+            "unit": "MPa",
+            "standard": "ASTM D638",
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_IMPACT-PLA_TDS.pdf",
+            "source_quote": "Tensile Strength ASTM D638 MPa 40",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "unknown",
+            "value": 2870,
+            "unit": "MPa",
+            "standard": "ASTM D638",
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_IMPACT-PLA_TDS.pdf",
+            "source_quote": "Tensile Modulus ASTM D638 MPa 2870",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "unknown",
+            "value": 73,
+            "unit": "MPa",
+            "standard": "ASTM D790",
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_IMPACT-PLA_TDS.pdf",
+            "source_quote": "Flexular Strength ASTM D790 MPa 73",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "unknown",
+            "value": 2410,
+            "unit": "MPa",
+            "standard": "ASTM D790",
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_IMPACT-PLA_TDS.pdf",
+            "source_quote": "Flexular Modulus ASTM D790 MPa 2410",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "Fiberlogy Impact PLA"

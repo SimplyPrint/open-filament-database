@@ -9,6 +9,41 @@
   "min_bed_temperature": 50,
   "max_bed_temperature": 50,
   "data_sheet_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_FIBERSATIN_TDS.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 50,
+      "unit": "MPa",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_FIBERSATIN_TDS.pdf",
+      "source_quote": "Tensile Strength @ Break ASTM D882 MPa 50",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2500,
+      "unit": "MPa",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_FIBERSATIN_TDS.pdf",
+      "source_quote": "Tensile Modulus ASTM D882 MPa 2500",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 55,
+      "unit": "°C",
+      "standard": "ASTM E2092",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_FIBERSATIN_TDS.pdf",
+      "source_quote": "Heat Distortion Temperature @ 0.45 MPa ASTM E2092 °C 55",
+      "retrieved": "2026-12-18"
+    }
+  ],
   "slicer_settings": {
     "prusaslicer": {
       "profile_name": "Fiberlogy FiberSatin"

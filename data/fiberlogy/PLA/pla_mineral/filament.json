@@ -9,6 +9,63 @@
     "min_bed_temperature": 50,
     "max_bed_temperature": 70,
     "data_sheet_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PLA-MINERAL_TDS.pdf",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "unknown",
+            "value": 30,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PLA-MINERAL_TDS.pdf",
+            "source_quote": "Tensile Strength @ Break ISO 527 MPa 30",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "unknown",
+            "value": 3500,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PLA-MINERAL_TDS.pdf",
+            "source_quote": "Tensile Modulus ISO 527 MPa 3500",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "unknown",
+            "value": 23,
+            "unit": "%",
+            "standard": "ISO 527",
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PLA-MINERAL_TDS.pdf",
+            "source_quote": "Elongation @ Break ISO 527 % 23",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "unknown",
+            "value": 59,
+            "unit": "kJ/m2",
+            "standard": "ISO 179",
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PLA-MINERAL_TDS.pdf",
+            "source_quote": "Charpy Impact Strength (Unnotched) @ 23℃ ISO 179 kJ/m2 59",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 48,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PLA-MINERAL_TDS.pdf",
+            "source_quote": "Heat Distortion Temperature @ 0.45 MPa ISO 75 °C 48",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "Fiberlogy PLA Mineral"
