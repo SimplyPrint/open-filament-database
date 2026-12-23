@@ -7,7 +7,11 @@
   "max_dry_temperature": 100,
   "min_print_temperature": 280,
   "max_print_temperature": 310,
+  "min_bed_temperature": 70,
+  "max_bed_temperature": 80,
   "max_print_speed": 250,
+  "dry_temperature": 100,
+  "dry_time": 10,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/TDS_FIBERON_PET-GF15_Compressed-compressed.pdf",
   "discontinued": false
 }
