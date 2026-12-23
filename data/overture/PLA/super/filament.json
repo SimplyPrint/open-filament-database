@@ -8,5 +8,128 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 25,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://overture3d.com/cdn/shop/files/OVERTURE_SUPER_PLA__TDS_EN_V5.1_fff22cb0-35bb-4889-9e0a-f8bbb914a865.pdf"
+  "min_print_speed": 40,
+  "max_print_speed": 60,
+  "data_sheet_url": "https://overture3d.com/cdn/shop/files/OVERTURE_SUPER_PLA__TDS_EN_V5.1_fff22cb0-35bb-4889-9e0a-f8bbb914a865.pdf",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 62.8,
+      "unit": "°C",
+      "standard": "ISO 306 GB/T 1633",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_SUPER_PLA__TDS_EN_V5.1_fff22cb0-35bb-4889-9e0a-f8bbb914a865.pdf",
+      "source_quote": "Vicat Softening temperature* ISO 306 GB/T 1633 62.8 (˚C)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 2153,
+      "plus_minus": 68,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_SUPER_PLA__TDS_EN_V5.1_fff22cb0-35bb-4889-9e0a-f8bbb914a865.pdf",
+      "source_quote": "Young’s modulus (X-Y) ISO 527, GB/T 1040 2153 ± 68 (MPa)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 42.9,
+      "plus_minus": 2.3,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_SUPER_PLA__TDS_EN_V5.1_fff22cb0-35bb-4889-9e0a-f8bbb914a865.pdf",
+      "source_quote": "Tensile strength (X-Y) ISO 527, GB/T 1040 42.9 ± 2.3 (MPa)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 30.2,
+      "plus_minus": 1.4,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_SUPER_PLA__TDS_EN_V5.1_fff22cb0-35bb-4889-9e0a-f8bbb914a865.pdf",
+      "source_quote": "Tensile strength (Z) ISO 527, GB/T 1040 30.2 ± 1.4 (MPa)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 6.6,
+      "plus_minus": 0.7,
+      "unit": "%",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_SUPER_PLA__TDS_EN_V5.1_fff22cb0-35bb-4889-9e0a-f8bbb914a865.pdf",
+      "source_quote": "Elongation at break (X-Y) ISO 527, GB/T 1040 6.6 ± 0.7 (%)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2394,
+      "plus_minus": 187,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_SUPER_PLA__TDS_EN_V5.1_fff22cb0-35bb-4889-9e0a-f8bbb914a865.pdf",
+      "source_quote": "Bending modulus (X-Y) ISO 178, GB/T 9341 2394 ± 187 (MPa)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 61.4,
+      "plus_minus": 0.8,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_SUPER_PLA__TDS_EN_V5.1_fff22cb0-35bb-4889-9e0a-f8bbb914a865.pdf",
+      "source_quote": "Bending strength (X-Y) ISO 178, GB/T 9341 61.4 ± 0.8 (MPa)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 36.6,
+      "plus_minus": 2.1,
+      "unit": "kJ/m2",
+      "standard": "ISO 179, GB/T 1043",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://overture3d.com/cdn/shop/files/OVERTURE_SUPER_PLA__TDS_EN_V5.1_fff22cb0-35bb-4889-9e0a-f8bbb914a865.pdf",
+      "source_quote": "Notched Charpy impact strength (X-Y) ISO 179, GB/T 1043 36.6 ± 2.1 (kJ/㎡)",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
