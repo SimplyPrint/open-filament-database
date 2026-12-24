@@ -67,6 +67,20 @@
       "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPU-95A.pdf",
       "source_quote": "43 MPaModule de flexion – flexural modulus",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 1.9,
+      "unit": "MPa",
+      "standard": "ISO 527-2/1B",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPU-95A.pdf",
+      "source_quote": "ISO 527-2/1B1,9 MPaLimite d’élasticité à la traction - tensile yield strength",
+      "retrieved": "2026-12-18"
     }
   ]
 }

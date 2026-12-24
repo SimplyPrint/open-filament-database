@@ -95,6 +95,20 @@
       "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-ASA.pdf",
       "source_quote": "HDT – HDT (1,80 MPa) 87,3°C ISO 75",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 15.4,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-ASA.pdf",
+      "source_quote": "Limite d’élasticité à la traction - tensile yield strength 15,4 MPA ISO 527",
+      "retrieved": "2026-12-18"
     }
   ]
 }
