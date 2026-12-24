@@ -9,6 +9,72 @@
     "min_bed_temperature": 50,
     "max_bed_temperature": 70,
     "data_sheet_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_IMPACT-PLA_TDS.pdf",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 40,
+            "unit": "MPa",
+            "standard": "ASTM D638",
+            "specimen": {
+                "process": "printed",
+                "infill_percent": 100,
+                "conditioning": "annealed at 110°C / 15min"
+            },
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_IMPACT-PLA_TDS.pdf",
+            "source_quote": "Tensile Strength ASTM D638 MPa 40 … * - data for 3D printed parts, XY axis, 100% infill, annealed at 110°C / 15min",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 2870,
+            "unit": "MPa",
+            "standard": "ASTM D638",
+            "specimen": {
+                "process": "printed",
+                "infill_percent": 100,
+                "conditioning": "annealed at 110°C / 15min"
+            },
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_IMPACT-PLA_TDS.pdf",
+            "source_quote": "Tensile Modulus ASTM D638 MPa 2870 … * - data for 3D printed parts, XY axis, 100% infill, annealed at 110°C / 15min",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 73,
+            "unit": "MPa",
+            "standard": "ASTM D790",
+            "specimen": {
+                "process": "printed",
+                "infill_percent": 100,
+                "conditioning": "annealed at 110°C / 15min"
+            },
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_IMPACT-PLA_TDS.pdf",
+            "source_quote": "Flexular Strength ASTM D790 MPa 73 … * - data for 3D printed parts, XY axis, 100% infill, annealed at 110°C / 15min",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 2410,
+            "unit": "MPa",
+            "standard": "ASTM D790",
+            "specimen": {
+                "process": "printed",
+                "infill_percent": 100,
+                "conditioning": "annealed at 110°C / 15min"
+            },
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_IMPACT-PLA_TDS.pdf",
+            "source_quote": "Flexular Modulus ASTM D790 MPa 2410 … * - data for 3D printed parts, XY axis, 100% infill, annealed at 110°C / 15min",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "Fiberlogy Impact PLA"

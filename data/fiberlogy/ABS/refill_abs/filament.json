@@ -8,5 +8,146 @@
   "max_print_temperature": 265,
   "min_bed_temperature": 90,
   "max_bed_temperature": 110,
-  "data_sheet_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf"
+  "data_sheet_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2300,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Tensile Modulus ISO 527 MPa 2300",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 68,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Flexular Strength ISO 178 MPa 68",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2300,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Flexular Modulus ISO 178 MPa 2300",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 18,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Charpy Impact Strength (Notched) @ 23 ℃ ISO 179 kJ/m 2 18",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 97,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Vicat Softening Temperature ISO 306 °C 97",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 21.8,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Tensile Strength @ Break ISO 527 MPa 21,8",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 6.6,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Elongation @ Break ISO 527 % 6,6",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2305,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Tensile Modulus ISO 527 MPa 2305",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 52.6,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Flexular Strength ISO 178 MPa 52,6",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 1914,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Flexular Modulus ISO 178 MPa 1914",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 17.6,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Izod Impact Strength (Notched) @ 23 ℃ ISO 180 kJ/m 2 17,6",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
