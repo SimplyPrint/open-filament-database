@@ -54,6 +54,17 @@
       "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa_cf.pdf",
       "source_quote": "VICAT 96°C D 1525",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 66,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_asa_cf.pdf",
+      "source_quote": "Tensile Strength at Yield 66 MPa ISO 527",
+      "retrieved": "2026-12-18"
     }
   ]
 }
