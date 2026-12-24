@@ -32,6 +32,17 @@
       "source_url": "https://www.matterhackers.com/r/Awk9Mv",
       "source_quote": "Heat Deflection Temperature 71°C ASTM D648 at 66 PSI",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 8010,
+      "unit": "psi",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://www.matterhackers.com/r/Awk9Mv",
+      "source_quote": "Tensile Strength at Yield 8010 PSI ASTM D638, Type IV",
+      "retrieved": "2026-12-24"
     }
   ]
 }
