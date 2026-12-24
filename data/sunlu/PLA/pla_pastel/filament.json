@@ -1,0 +1,13 @@
+{
+  "id": "pla_pastel",
+  "name": "PLA Pastel",
+  "diameter_tolerance": 0.02,
+  "density": 1.23,
+  "min_print_temperature": 200,
+  "max_print_temperature": 240,
+  "min_bed_temperature": 50,
+  "max_bed_temperature": 60,
+  "min_print_speed": 50,
+  "max_print_speed": 200,
+  "discontinued": false
+}
