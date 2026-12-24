@@ -83,6 +83,17 @@
       "source_url": "https://www.filamentive.com/wp-content/uploads/2025/02/Filamentive_TDS_rPETg.pdf",
       "source_quote": "Flexural Strength ISO 178 69 MPa",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 50.4,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/02/Filamentive_TDS_rPETg.pdf",
+      "source_quote": "Tensile Strength at Yield ISO 527 50.4 MPa",
+      "retrieved": "2026-12-18"
     }
   ]
 }

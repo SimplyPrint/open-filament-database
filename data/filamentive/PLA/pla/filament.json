@@ -66,6 +66,28 @@
       "source_url": "https://www.filamentive.com/wp-content/uploads/2025/04/rPLA-TDS.pdf",
       "source_quote": "Flexural Strength D790 83 MPa",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "MPa",
+      "standard": "D882",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/04/rPLA-TDS.pdf",
+      "source_quote": "Tensile Yield Strength D882 60 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 16,
+      "unit": "J/m",
+      "standard": "D256",
+      "source_type": "primary",
+      "source_url": "https://www.filamentive.com/wp-content/uploads/2025/04/rPLA-TDS.pdf",
+      "source_quote": "Notched Izod Impact D256 16 J/m",
+      "retrieved": "2026-12-24"
     }
   ]
 }
