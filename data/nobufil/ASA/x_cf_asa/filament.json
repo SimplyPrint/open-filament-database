@@ -121,6 +121,62 @@
       "retrieved": "2026-12-18"
     },
     {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 2.6,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_22a5c59ac7074e9aabf43961b15a4566.pdf",
+      "source_quote": "Izod Impact strength notched 2,6 7,1 kJ/m² ISO 180",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 7.1,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_22a5c59ac7074e9aabf43961b15a4566.pdf",
+      "source_quote": "Izod Impact strength notched 2,6 7,1 kJ/m² ISO 180",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 12,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_22a5c59ac7074e9aabf43961b15a4566.pdf",
+      "source_quote": "Izod Impact strength unnotched 12 33 kJ/m² ISO 180",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 33,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_22a5c59ac7074e9aabf43961b15a4566.pdf",
+      "source_quote": "Izod Impact strength unnotched 12 33 kJ/m² ISO 180",
+      "retrieved": "2026-12-18"
+    },
+    {
       "property": "heat_deflection_18",
       "direction": "unknown",
       "value": 104,
