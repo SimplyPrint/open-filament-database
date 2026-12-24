@@ -67,6 +67,20 @@
       "source_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PLA_pro_Technical_Data_Sheet.pdf",
       "source_quote": "Flexural Modulus GB/T 9341 3580 MPa",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 5,
+      "unit": "kJ/m2",
+      "standard": "GB/T 1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0632/8614/9338/files/PLA_pro_Technical_Data_Sheet.pdf",
+      "source_quote": "IZOD Impact Strength GB/T 1843 5 KJ/m 2",
+      "retrieved": "2026-12-18"
     }
   ]
 }
