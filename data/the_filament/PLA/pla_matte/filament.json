@@ -20,6 +20,26 @@
       "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_pla_matte.pdf",
       "source_quote": "Flexural Modulus 2.2 Gpa D 790",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 37,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_pla_matte.pdf",
+      "source_quote": "Tensile Strength at Yield 37 MPa D 638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 51.2,
+      "unit": "J/m",
+      "source_type": "primary",
+      "source_url": "https://spectrumfilaments.com/wp-content/uploads/2025/09/en_tds_the_filament_pla_matte.pdf",
+      "source_quote": "Izod Notched 51,2 J/m D 256",
+      "retrieved": "2026-12-24"
     }
   ]
 }
