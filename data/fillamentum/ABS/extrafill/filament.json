@@ -64,6 +64,28 @@
       "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ABS-Extrafill_03012019-1.pdf",
       "source_quote": "Vicat softening temperature 103 °C ISO 306 50 °C/h, 1 kg",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 24,
+      "unit": "kJ/m2",
+      "standard": "ISO 180-1A",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ABS-Extrafill_03012019-1.pdf",
+      "source_quote": "Izod impact strength 24 kJ/m2 ISO 180-1A 23 °C, notched",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 39,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ABS-Extrafill_03012019-1.pdf",
+      "source_quote": "39 MPa ISO 527 at yield, 50 mm/min",
+      "retrieved": "2026-12-24"
     }
   ]
 }

@@ -100,6 +100,17 @@
       "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_HIPS-Extrafill_03012019.pdf",
       "source_quote": "Vicat softening temperature 88,5 °C ISO 306 50 °C/h, 50 N",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 180,
+      "unit": "J/m",
+      "standard": "ASTM D256-A",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_HIPS-Extrafill_03012019.pdf",
+      "source_quote": "Izod impact strength 180 J/m ASTM D256-A 23 °C, notched",
+      "retrieved": "2026-12-24"
     }
   ]
 }

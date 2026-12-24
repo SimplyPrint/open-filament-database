@@ -42,6 +42,17 @@
             "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_CPE-HG100_03012019.pdf",
             "source_quote": "Heat distortion temperature 80 °C ASTM D648 0,455 MPa",
             "retrieved": "2026-12-18"
+        },
+        {
+            "property": "yield_strength",
+            "direction": "unknown",
+            "value": 47,
+            "unit": "MPa",
+            "standard": "ASTM D638",
+            "source_type": "primary",
+            "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_CPE-HG100_03012019.pdf",
+            "source_quote": "47 MPa ASTM D638 at yield, 50 mm/min",
+            "retrieved": "2026-12-24"
         }
     ],
     "slicer_settings": {
