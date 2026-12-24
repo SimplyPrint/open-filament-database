@@ -65,6 +65,34 @@
             "source_url": "https://ninjatek.com/wp-content/uploads/Cheetah-TDS.pdf",
             "source_quote": "Heat Deflection Temperature (HDT) @ 66psi/ 0.45 MPa ASTM D648 120° F 49° C",
             "retrieved": "2026-12-18"
+        },
+        {
+            "property": "yield_strength",
+            "direction": "unknown",
+            "value": 9,
+            "unit": "MPa",
+            "standard": "ASTM D638",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://ninjatek.com/wp-content/uploads/Cheetah-TDS.pdf",
+            "source_quote": "Tensile Strength, Yield ASTM D638 1,250 psi 9 Mpa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "unknown",
+            "value": 19.1,
+            "unit": "kJ/m2",
+            "standard": "ASTM D256",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://ninjatek.com/wp-content/uploads/Cheetah-TDS.pdf",
+            "source_quote": "Impact Strength (notched Izod, 23C) ASTM D256 9.1 ft.lbf/in2 19.1 kJ/m2",
+            "retrieved": "2026-12-18"
         }
     ],
     "slicer_settings": {

@@ -42,6 +42,17 @@
       "source_url": "https://ninjatek.com/wp-content/uploads/Chinchilla-TDS.pdf",
       "source_quote": "Elongation at Break ASTM D638 600% 600%",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 5,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://ninjatek.com/wp-content/uploads/Chinchilla-TDS.pdf",
+      "source_quote": "Tensile Strength, Yield ASTM D638 770 psi 5 Mpa",
+      "retrieved": "2026-12-18"
     }
   ]
 }
