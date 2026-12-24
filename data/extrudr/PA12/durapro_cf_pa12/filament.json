@@ -13,5 +13,73 @@
   "max_fan_speed": 50,
   "enclosure": "required",
   "data_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pa12-cf-TDS-en.pdf",
-  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/durapro-pa12-cf-MSDS-en.pdf"
+  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/durapro-pa12-cf-MSDS-en.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2820,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pa12-cf-TDS-en.pdf",
+      "source_quote": "Tensile Modulus ISO 527-1 MPa 2820",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 60.4,
+      "unit": "MPa",
+      "standard": "ISO 527-2",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pa12-cf-TDS-en.pdf",
+      "source_quote": "Tensile Strength (Indentation Depth) ISO 527-2 MPa 60,4",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 9,
+      "unit": "kJ/m2",
+      "standard": "ISO 179/1eA",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pa12-cf-TDS-en.pdf",
+      "source_quote": "Charpy Notched Impact Strength (+23°C) ISO 179/1eA kJ/m² 9",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 139,
+      "unit": "°C",
+      "standard": "ISO 75-2/B",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pa12-cf-TDS-en.pdf",
+      "source_quote": "Heat Deflection Temperature (DTUL) 0.45 MPa, unannealed ISO 75-2/B °C 139",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 58,
+      "unit": "°C",
+      "standard": "ISO 75-2/A",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pa12-cf-TDS-en.pdf",
+      "source_quote": "Heat Deflection Temperature (DTUL) 1.8 MPa, unannealed ISO 75-2/A °C 58",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 145,
+      "unit": "°C",
+      "standard": "ISO 306/B50",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pa12-cf-TDS-en.pdf",
+      "source_quote": "Vicat Softening Temperature ISO 306/B50 °C 145",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

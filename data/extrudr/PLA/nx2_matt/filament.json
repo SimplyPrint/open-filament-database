@@ -8,12 +8,83 @@
     "max_print_temperature": 230,
     "min_bed_temperature": 20,
     "max_bed_temperature": 60,
+    "min_print_speed": 20,
+    "max_print_speed": 200,
     "max_volumetric_speed": 21,
     "min_fan_speed": 30,
     "max_fan_speed": 100,
     "enclosure": "not_needed",
     "data_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
     "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/pla-nx2-matt-MSDS-en.pdf",
+    "mechanical": [
+        {
+            "property": "flexural_modulus",
+            "direction": "unknown",
+            "value": 2650,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+            "source_quote": "Flexural modulus (E-Modulus)ISO 178 MPa 2650",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "unknown",
+            "value": 2600,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+            "source_quote": "Tensile modulus (E-Modulus) ISO 527 MPa 2600",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "unknown",
+            "value": 47,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+            "source_quote": "Tensile strength ISO 527 MPa 47",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "unknown",
+            "value": 7,
+            "unit": "kJ/m2",
+            "standard": "ISO 179/1eA",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+            "source_quote": "Notched impact strength ISO 179/1eA kj/m² 7",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 60,
+            "unit": "°C",
+            "standard": "ISO 306",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+            "source_quote": "VICAT A (VST) ISO 306 °C 60*",
+            "retrieved": "2026-12-18",
+            "notes": "The sheet's asterisk: \"Temperature resistance tested at a minimum wall thickness of 4 mm.\""
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "unknown",
+            "value": 19,
+            "unit": "%",
+            "standard": "ISO 527-2",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pla-nx2-matt-TDS-en.pdf",
+            "source_quote": "Nominal elongation at break ISO 527-2 % 19",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFDSrzZ8",

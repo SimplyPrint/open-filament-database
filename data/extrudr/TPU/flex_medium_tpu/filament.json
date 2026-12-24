@@ -8,10 +8,37 @@
   "max_print_temperature": 240,
   "min_bed_temperature": 30,
   "max_bed_temperature": 60,
+  "min_print_speed": 20,
+  "max_print_speed": 100,
   "max_volumetric_speed": 3.2,
   "min_fan_speed": 0,
   "max_fan_speed": 30,
   "enclosure": "not_needed",
   "data_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-medium-TDS-en.pdf",
-  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/flex-medium-MSDS-en.pdf"
+  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/flex-medium-MSDS-en.pdf",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 110,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-medium-TDS-en.pdf",
+      "source_quote": "VICAT A (VST) ISO 306 °C 110*",
+      "retrieved": "2026-12-18",
+      "notes": "The sheet's asterisk: \"Temperature resistance tested at a minimum wall thickness of 4 mm.\""
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 475,
+      "unit": "%",
+      "standard": "ISO 527-2/5A/500",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flex-medium-TDS-en.pdf",
+      "source_quote": "Ultimate elongation ISO 527-2/5A/500 % 475",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
