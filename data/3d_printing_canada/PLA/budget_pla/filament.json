@@ -94,6 +94,17 @@
       "source_url": "https://cdn.shopify.com/s/files/1/2719/6506/files/3DPC_Budget_PLA_1.75mm_TDS.pdf",
       "source_quote": "Heat Deflection Temperature (0.45 MPa) 53.6 °C ISO 75",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 58,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/2719/6506/files/3DPC_Budget_PLA_1.75mm_TDS.pdf",
+      "source_quote": "Tensile Strength at Yield 58 MPa ISO 527",
+      "retrieved": "2026-12-18"
     }
   ]
 }
