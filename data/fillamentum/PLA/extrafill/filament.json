@@ -65,6 +65,28 @@
       "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Extrafill_03012019.pdf",
       "source_quote": "Heat distortion temperature 55 °C ASTM E2092 0,45 MPa",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "MPa",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Extrafill_03012019.pdf",
+      "source_quote": "60 MPa ASTM D882 at yield",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 16,
+      "unit": "J/m",
+      "standard": "ASTM D256",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Extrafill_03012019.pdf",
+      "source_quote": "Izod impact strength 16 J/m ASTM D256 23 °C, notched",
+      "retrieved": "2026-12-24"
     }
   ]
 }
