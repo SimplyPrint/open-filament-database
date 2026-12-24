@@ -2,6 +2,9 @@
   "uuid": "799ce5fc-a463-45a4-808b-5923b077aea1",
   "id": "muted_green",
   "name": "Muted Green",
-  "color_hex": "#656D60",
+  "color_hex": "#777E71",
+  "hex_variants": [
+    "#656D60"
+  ],
   "transmission_distance": 0.5
 }
