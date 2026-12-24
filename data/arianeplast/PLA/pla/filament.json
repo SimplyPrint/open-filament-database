@@ -75,6 +75,28 @@
       "source_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=160",
       "source_quote": "Température de fléchissement sous 0,45 MPa ASTM E2092 °C 55",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "MPa",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=160",
+      "source_quote": "Contrainte au seuil d’écoulement ASTM D882 MPa 60",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 16,
+      "unit": "J/m",
+      "standard": "ASTM D256",
+      "source_type": "primary",
+      "source_url": "https://www.arianeplast.com/en/index.php?controller=attachment&id_attachment=160",
+      "source_quote": "Résilience Izod entaillé ASTM D256 J/m 16",
+      "retrieved": "2026-12-24"
     }
   ]
 }
