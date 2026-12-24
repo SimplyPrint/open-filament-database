@@ -17,6 +17,176 @@
     "dry_time": 6,
     "min_nozzle_diameter": 0.4,
     "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+    "mechanical": [
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 64,
+            "unit": "°C",
+            "standard": "ISO 306, GB/T 1633",
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Vicat Softening Temperature ISO 306, GB/T 1633 64°C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_18",
+            "direction": "unknown",
+            "value": 50,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Heat Deflection Temperature ISO 75, 1.8 MPa 50°C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 54,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Heat Deflection Temperature ISO 75, 0.45 MPa 54°C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 3280.7,
+            "plus_minus": 79.6,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Young's Modulus (X-Y) ISO 527, GB/T 1040 3280.7 ± 79.6 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "Z",
+            "value": 2213.1,
+            "plus_minus": 42.9,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Young's Modulus (Z) ISO 527, GB/T 1040 2213.1 ± 42.9 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 31.2,
+            "plus_minus": 0.7,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Tensile Strength (X-Y) ISO 527, GB/T 1040 31.2 ± 0.7 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 15.1,
+            "plus_minus": 0.7,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Tensile Strength (Z) ISO 527, GB/T 1040 15.1 ± 0.7 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 13.2,
+            "plus_minus": 1.7,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Breaking Elongation Rate (X-Y) ISO 527, GB/T 1040 13.2 ± 1.7%",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 0.9,
+            "plus_minus": 0.1,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Breaking Elongation Rate (Z) ISO 527, GB/T 1040 0.9 ± 0.1%",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 3380.5,
+            "plus_minus": 52.1,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Bending Modulus (X-Y) ISO 178, GB/T 9341 3380.5 ± 52.1 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 51.7,
+            "plus_minus": 0.6,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Bending Strength (X-Y) ISO 178, GB/T 9341 51.7 ± 0.6 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "XY",
+            "value": 5.5,
+            "plus_minus": 0.2,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PLA-CF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 5.5 ± 0.2 kJ/m² (Notched)",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "Snapmaker PLA-CF"

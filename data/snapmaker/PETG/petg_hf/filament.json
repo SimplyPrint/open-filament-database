@@ -13,7 +13,208 @@
     "max_fan_speed": 40,
     "dry_temperature": 65,
     "dry_time": 6,
+    "min_nozzle_diameter": 0.2,
     "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+    "mechanical": [
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 75,
+            "unit": "°C",
+            "standard": "ISO 306, GB/T 1633",
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Vicar Softening Temperature ISO 306, GB/T 1633 75°C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_18",
+            "direction": "unknown",
+            "value": 69,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Heat Deflection Temperature ISO 75, 1.8 MPa 69°C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 65,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Heat Deflection Temperature ISO 75, 0.45 MPa 65°C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 2311.11,
+            "plus_minus": 92.41,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Young's Modulus (X-Y) ISO 527, GB/T 1040 2311.11 ± 92.41 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "Z",
+            "value": 2202.91,
+            "plus_minus": 52.34,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Young's Modulus (Z) ISO 527, GB/T 1040 2202.91 ± 52.34 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 47.96,
+            "plus_minus": 4.88,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Tensile Strength (X-Y) ISO 527, GB/T 1040 47.96 ± 4.88 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 45.71,
+            "plus_minus": 1.76,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Tensile Strength (Z) ISO 527, GB/T 1040 45.71 ± 1.76 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 9.33,
+            "plus_minus": 6.57,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Breaking Elongation Rate (X-Y) ISO 527, GB/T 1040 9.33 ± 6.57%",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 3.54,
+            "plus_minus": 2.35,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Breaking Elongation Rate (Z) ISO 527, GB/T 1040 3.54 ± 2.35%",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 2277.34,
+            "plus_minus": 198.09,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Bending Modulus (X-Y) ISO 178, GB/T 9341 2277.34 ± 198.09 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "Z",
+            "value": 1958.74,
+            "plus_minus": 126.39,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Bending Modulus (Z) ISO 178, GB/T 9341 1958.74 ± 126.39 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 80.08,
+            "plus_minus": 3.53,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Bending Strength (X-Y) ISO 178, GB/T 9341 80.08 ± 3.53 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "Z",
+            "value": 57.65,
+            "plus_minus": 5.63,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Bending Strength (Z) ISO 178, GB/T 9341 57.65 ± 5.63 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "XY",
+            "value": 4.95,
+            "plus_minus": 0.55,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PETG+HF+Technical+Data+Sheet+V1.0.0.pdf",
+            "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 4.95 ± 0.55 kJ/m² (Notched);",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFYPdQJh",
