@@ -6,6 +6,7 @@
   "hex_variants": [
     "#656D60"
   ],
+  "transmission_distance": 0.5,
   "traits": {
     "matte": true,
     "bio_based": true
