@@ -55,6 +55,34 @@
             "source_url": "https://filamentworld.de/fact-sheets/Filamentworld_ABS_Datenblatt.pdf",
             "source_quote": "Vicat-Erweichungstemperatur 93 °C ASTM D1525",
             "retrieved": "2026-12-18"
+        },
+        {
+            "property": "yield_strength",
+            "direction": "unknown",
+            "value": 45,
+            "unit": "MPa",
+            "standard": "ASTM D638",
+            "specimen": {
+                "process": "moulded"
+            },
+            "source_type": "primary",
+            "source_url": "https://filamentworld.de/fact-sheets/Filamentworld_ABS_Datenblatt.pdf",
+            "source_quote": "Zugfestigkeit (Streckgrenze) 45 MPa ASTM D638",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "unknown",
+            "value": 324,
+            "unit": "J/m",
+            "standard": "ASTM D256",
+            "specimen": {
+                "process": "moulded"
+            },
+            "source_type": "primary",
+            "source_url": "https://filamentworld.de/fact-sheets/Filamentworld_ABS_Datenblatt.pdf",
+            "source_quote": "Kerbschlagzähigkeit (Izod) 324 J/m ASTM D256 23 °C, 3,2 mm",
+            "retrieved": "2026-12-24"
         }
     ],
     "slicer_settings": {
