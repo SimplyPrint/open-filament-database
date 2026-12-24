@@ -87,6 +87,28 @@
       "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
       "source_quote": "Heat Deflection Temperature ISO 75-1/-2 0.45 MPa ºC 71 1.80 MPa ºC 61",
       "retrieved": "2026-12-19"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 50,
+      "unit": "MPa",
+      "standard": "ISO 527 -1/- 2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+      "source_quote": "Tensile Stress at yield ISO 527 -1/- 2 MPa 50",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 5.2,
+      "unit": "kJ/m2",
+      "standard": "ISO 178/A",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0560/2741/4702/files/AF_PCTG_Technical_Data_Sheet_-_TDS.pdf",
+      "source_quote": "Izod Impact Resistance Notched ISO 178/A 23ºC kJ/m2 5.2",
+      "retrieved": "2026-12-19"
     }
   ]
 }
