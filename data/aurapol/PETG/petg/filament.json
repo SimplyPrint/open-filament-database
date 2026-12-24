@@ -24,6 +24,17 @@
       "source_url": "https://drive.google.com/file/d/1eYryaiw7-c5AxGmrCDw6SFeDG9_S2wsp/view",
       "source_quote": "Heat deflection temperature ISO 75 (0.45MPa) 68°C",
       "retrieved": "2026-12-19"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 46,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://drive.google.com/uc?export=download&id=1eYryaiw7-c5AxGmrCDw6SFeDG9_S2wsp",
+      "source_quote": "Tensile strength at yield ISO 527 46 MPa",
+      "retrieved": "2026-12-24"
     }
   ]
 }
