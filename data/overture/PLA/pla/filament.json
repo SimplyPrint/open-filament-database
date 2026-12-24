@@ -151,7 +151,7 @@
         },
         "elegooslicer": {
             "generic_id": "GFL99",
-            "id": "GFL99",
+            "id": "OGFL04",
             "profile_name": "Overture PLA"
         },
         "crealityprint": {
@@ -161,11 +161,11 @@
         },
         "anycubicslicer": {
             "generic_id": "GFL99",
-            "id": "GFB99",
+            "id": "GFL04",
             "profile_name": "Overture PLA"
         },
         "qidistudio": {
-            "id": "GFL99",
+            "id": "QFL60",
             "profile_name": "Overture PLA"
         }
     }
