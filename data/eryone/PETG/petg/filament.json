@@ -8,7 +8,150 @@
     "max_print_temperature": 250,
     "min_bed_temperature": 75,
     "max_bed_temperature": 80,
+    "min_print_speed": 30,
+    "max_print_speed": 80,
+    "dry_temperature": 80,
+    "dry_time": 12,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PETG-TDS.pdf?v=1747274301",
+    "mechanical": [
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 78,
+            "unit": "°C",
+            "standard": "ASTMD1525",
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PETG-TDS.pdf?v=1747274301",
+            "source_quote": "VicatSofteningTemperature(°C) ASTMD1525(ISO306GB/T1633) ℃ 78",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 47.5,
+            "unit": "MPa",
+            "standard": "GB/T1040.4",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PETG-TDS.pdf?v=1747274301",
+            "source_quote": "TensilestrengthX-Y 50mm/min GB/T1040.4 MPa 47.5",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 1242.5,
+            "unit": "MPa",
+            "standard": "GB/T1040.1-2006",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PETG-TDS.pdf?v=1747274301",
+            "source_quote": "ElasticmodulusX-Y 50mm/min GB/T1040.1-2006 MPa 1242.5",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 4.8,
+            "unit": "%",
+            "standard": "GB/T1040.4",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PETG-TDS.pdf?v=1747274301",
+            "source_quote": "ElongationatbreakX-Y 50mm/min GB/T1040.4 % 4.8",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 25.7,
+            "unit": "MPa",
+            "standard": "GB/T1843",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PETG-TDS.pdf?v=1747274301",
+            "source_quote": "TensilestrengthX-Z 50mm/min GB/T1843 MPa 25.7",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "Z",
+            "value": 852.1,
+            "unit": "MPa",
+            "standard": "GB/T1040.1-2006",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PETG-TDS.pdf?v=1747274301",
+            "source_quote": "ElasticmodulusX-Z 50mm/min GB/T1040.1-2006 MPa 852.1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 2.9,
+            "unit": "%",
+            "standard": "GB/T1040.4",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PETG-TDS.pdf?v=1747274301",
+            "source_quote": "ElongationatbreakX-Z 50mm/min GB/T1040.4 % 2.9",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "unknown",
+            "value": 77.1,
+            "unit": "MPa",
+            "standard": "GB/T9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PETG-TDS.pdf?v=1747274301",
+            "source_quote": "Bendingstrength 2mm/min GB/T9341 MPa 77.1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "unknown",
+            "value": 2073.2,
+            "unit": "MPa",
+            "standard": "GB/T9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PETG-TDS.pdf?v=1747274301",
+            "source_quote": "Bendingmodulus 2mm/min GB/T9341 MPa 2073.2",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "unknown",
+            "value": 2.63,
+            "unit": "kJ/m2",
+            "standard": "GB/T1843",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PETG-TDS.pdf?v=1747274301",
+            "source_quote": "CharpyImpactstrenght 2.75J GB/T1843 kJ/m2 2.63",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "ERYONE PETG"

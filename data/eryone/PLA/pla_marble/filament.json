@@ -8,5 +8,146 @@
   "max_print_temperature": 220,
   "min_bed_temperature": 55,
   "max_bed_temperature": 70,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303"
+  "min_print_speed": 30,
+  "max_print_speed": 80,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 57,
+      "unit": "°C",
+      "standard": "ASTM D1525",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303",
+      "source_quote": "Vicat Softening Temperature(° C) ASTM D1525 (ISO 306 GB/T 1633) ℃ 57",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 53.8,
+      "unit": "MPa",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303",
+      "source_quote": "TensilestrengthX-Y 50mm/min GB/T1040.4 MPa 53.8",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 1730.9,
+      "unit": "MPa",
+      "standard": "GB/T1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303",
+      "source_quote": "ElasticmodulusX-Y 50mm/min GB/T1040.1-2006 MPa 1730.9",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 2.1,
+      "unit": "%",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303",
+      "source_quote": "ElongationatbreakX-Y 50mm/min GB/T1040.4 % 2.1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 22.8,
+      "unit": "MPa",
+      "standard": "GB/T1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303",
+      "source_quote": "TensilestrengthX-Z 50mm/min GB/T1843 MPa 22.8",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 1683.4,
+      "unit": "MPa",
+      "standard": "GB/T1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303",
+      "source_quote": "ElasticmodulusX-Z 50mm/min GB/T1040.1-2006 MPa 1683.4",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 1.7,
+      "unit": "%",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303",
+      "source_quote": "ElongationatbreakX-Z 50mm/min GB/T1040.4 % 1.7",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 88.9,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303",
+      "source_quote": "Bendingstrength 2mm/min GB/T9341 MPa 88.9",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 3025.7,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303",
+      "source_quote": "Bendingmodulus 2mm/min GB/T9341 MPa 3025.7",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 3.8,
+      "unit": "kJ/m2",
+      "standard": "GB/T1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA_Marble_-TDS.pdf?v=1746687303",
+      "source_quote": "CharpyImpactstrenght 2.75J GB/T1843 kJ/m2 3.8",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

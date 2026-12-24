@@ -8,5 +8,148 @@
   "max_print_temperature": 220,
   "min_bed_temperature": 55,
   "max_bed_temperature": 70,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692"
+  "min_print_speed": 30,
+  "max_print_speed": 100,
+  "dry_temperature": 55,
+  "dry_time": 8,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 56,
+      "unit": "°C",
+      "standard": "ASTMD1525",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692",
+      "source_quote": "VicatSofteningTemperature(°C) ASTMD1525(ISO306GB/T1633) ℃ 56",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 49.8,
+      "unit": "MPa",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692",
+      "source_quote": "TensilestrengthX-Y 50mm/min GB/T1040.4 MPa 49.8",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 1724.9,
+      "unit": "MPa",
+      "standard": "GB/T1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692",
+      "source_quote": "TensilemodulusX-Y 50mm/min GB/T1040.1-2006 MPa 1724.9",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 1.7,
+      "unit": "%",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692",
+      "source_quote": "ElongationatbreakX-Y 50mm/min GB/T1040.4 % 1.7",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 11,
+      "unit": "MPa",
+      "standard": "GB/T1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692",
+      "source_quote": "TensilestrengthX-Z 50mm/min GB/T1843 MPa 11",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 1653.5,
+      "unit": "MPa",
+      "standard": "GB/T1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692",
+      "source_quote": "TensilemodulusX-Z 50mm/min GB/T1040.1-2006 MPa 1653.5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 1.1,
+      "unit": "%",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692",
+      "source_quote": "ElongationatbreakX-Z 50mm/min GB/T1040.4 % 1.1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 66.7,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692",
+      "source_quote": "Bendingstrength 2mm/min GB/T9341 MPa 66.7",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2315.5,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692",
+      "source_quote": "Bendingmodulus 2mm/min GB/T9341 MPa 2315.5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 7.5,
+      "unit": "kJ/m2",
+      "standard": "GB/T1043.1-2008",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Silk_PLA_Dual-Color-TDS.pdf?v=1747277692",
+      "source_quote": "CharpyImpactstrenght 2.75J GB/T1043.1-2008 kJ/m2 7.5",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

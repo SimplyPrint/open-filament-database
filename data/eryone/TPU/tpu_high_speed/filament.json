@@ -8,5 +8,50 @@
   "max_print_temperature": 220,
   "min_bed_temperature": 0,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_TPU-TDS.pdf?v=1747617425"
+  "max_print_speed": 300,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_TPU-TDS.pdf?v=1747617425",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 27,
+      "unit": "MPa",
+      "standard": "GB/T1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_TPU-TDS.pdf?v=1747617425",
+      "source_quote": "ElasticmodulusX-Y 50mm/min GB/T1040.1-2006 MPa 27",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 22,
+      "unit": "MPa",
+      "standard": "GB/T1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_TPU-TDS.pdf?v=1747617425",
+      "source_quote": "TensilestrengthX-Z 50mm/min GB/T1843 MPa 22",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 120,
+      "unit": "kJ/m2",
+      "standard": "GB/T1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_TPU-TDS.pdf?v=1747617425",
+      "source_quote": "CharpyImpactstrenght 2.75J GB/T1843 kJ/m2 120",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

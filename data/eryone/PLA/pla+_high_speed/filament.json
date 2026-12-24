@@ -8,5 +8,75 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 35,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA-plus-_HP-TDS.pdf?v=1747623156"
+  "max_print_speed": 600,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA-plus-_HP-TDS.pdf?v=1747623156",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 54,
+      "unit": "°C",
+      "standard": "ASTMD1525",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA-plus-_HP-TDS.pdf?v=1747623156",
+      "source_quote": "VicatSofteningTemperature(°C) ASTMD1525(ISO306GB/T1633) ℃ 54",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 33.38,
+      "unit": "MPa",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA-plus-_HP-TDS.pdf?v=1747623156",
+      "source_quote": "TensilestrengthX-Y 50mm/min GB/T1040.4 MPa 33.38",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 14.21,
+      "unit": "%",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA-plus-_HP-TDS.pdf?v=1747623156",
+      "source_quote": "ElongationatbreakX-Y 50mm/min GB/T1040.4 % 14.21",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 28.76,
+      "unit": "MPa",
+      "standard": "GB/T1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA-plus-_HP-TDS.pdf?v=1747623156",
+      "source_quote": "TensilestrengthX-Z 50mm/min GB/T1843 MPa 28.76",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 6.06,
+      "unit": "%",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-PLA-plus-_HP-TDS.pdf?v=1747623156",
+      "source_quote": "ElongationatbreakX-Z 50mm/min GB/T1040.4 % 6.06",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

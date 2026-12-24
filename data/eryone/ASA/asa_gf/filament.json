@@ -8,5 +8,121 @@
   "max_print_temperature": 280,
   "min_bed_temperature": 90,
   "max_bed_temperature": 100,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ASA-GF-TDS.pdf?v=1747275157"
+  "min_print_speed": 30,
+  "max_print_speed": 150,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ASA-GF-TDS.pdf?v=1747275157",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 34.2,
+      "unit": "MPa",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ASA-GF-TDS.pdf?v=1747275157",
+      "source_quote": "TensilestrengthX-Y 50mm/min GB/T1040.4 MPa 34.2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 1857.9,
+      "unit": "MPa",
+      "standard": "GB/T 1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ASA-GF-TDS.pdf?v=1747275157",
+      "source_quote": "TensilemodulusX-Y 50mm/min GB/T 1040.1-2006 MPa 1857.9",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 21.2,
+      "unit": "MPa",
+      "standard": "GB/T 1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ASA-GF-TDS.pdf?v=1747275157",
+      "source_quote": "TensilestrengthX-Z 50mm/min GB/T 1843 MPa 21.2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 1593.1,
+      "unit": "MPa",
+      "standard": "GB/T 1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ASA-GF-TDS.pdf?v=1747275157",
+      "source_quote": "TensilemodulusX-Z 50mm/min GB/T 1040.1-2006 MPa 1593.1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 2.1,
+      "unit": "%",
+      "standard": "GB/T1040.2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ASA-GF-TDS.pdf?v=1747275157",
+      "source_quote": "ElongationatbreakX-Z 50mm/min GB/T1040.2 % 2.1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 54.3,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ASA-GF-TDS.pdf?v=1747275157",
+      "source_quote": "Bendingstrength 2mm/min GB/T9341 MPa 54.3",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2623.5,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ASA-GF-TDS.pdf?v=1747275157",
+      "source_quote": "Bendingmodulus 2mm/min GB/T9341 MPa 2623.5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 9.6,
+      "unit": "kJ/m2",
+      "standard": "GB/T1043.1-2008",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ASA-GF-TDS.pdf?v=1747275157",
+      "source_quote": "CharpyImpactstrenght 2.75J GB/T1043.1-2008 kJ/m2 9.6",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

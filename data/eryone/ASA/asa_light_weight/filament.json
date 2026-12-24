@@ -8,5 +8,132 @@
   "max_print_temperature": 280,
   "min_bed_temperature": 80,
   "max_bed_temperature": 100,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Light_Weight_ASA-TDS.pdf?v=1751361327"
+  "min_print_speed": 30,
+  "max_print_speed": 100,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Light_Weight_ASA-TDS.pdf?v=1751361327",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 75,
+      "unit": "°C",
+      "standard": "ASTMD1525",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Light_Weight_ASA-TDS.pdf?v=1751361327",
+      "source_quote": "VicatSofteningTemperature(°C) ASTMD1525(ISO306GB/T1633) ℃ 75",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 16.1,
+      "unit": "MPa",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Light_Weight_ASA-TDS.pdf?v=1751361327",
+      "source_quote": "TensilestrengthX-Y 50mm/min GB/T1040.4 MPa 16.1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 972.4,
+      "unit": "MPa",
+      "standard": "GB/T 1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Light_Weight_ASA-TDS.pdf?v=1751361327",
+      "source_quote": "TensilemodulusX-Y 50mm/min GB/T 1040.1-2006 MPa 972.4",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 8.3,
+      "unit": "MPa",
+      "standard": "GB/T 1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Light_Weight_ASA-TDS.pdf?v=1751361327",
+      "source_quote": "TensilestrengthX-Z 50mm/min GB/T 1843 MPa 8.3",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 758.3,
+      "unit": "MPa",
+      "standard": "GB/T 1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Light_Weight_ASA-TDS.pdf?v=1751361327",
+      "source_quote": "TensilemodulusX-Z 50mm/min GB/T 1040.1-2006 MPa 758.3",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 7.5,
+      "unit": "%",
+      "standard": "GB/T1040.2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Light_Weight_ASA-TDS.pdf?v=1751361327",
+      "source_quote": "ElongationatbreakX-Z 50mm/min GB/T1040.2 % 7.5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 27.5,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Light_Weight_ASA-TDS.pdf?v=1751361327",
+      "source_quote": "Bendingstrength 2mm/min GB/T9341 MPa 27.5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 1389.6,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Light_Weight_ASA-TDS.pdf?v=1751361327",
+      "source_quote": "Bendingmodulus 2mm/min GB/T9341 MPa 1389.6",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 4.1,
+      "unit": "kJ/m2",
+      "standard": "GB/T1043.1-2008",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Light_Weight_ASA-TDS.pdf?v=1751361327",
+      "source_quote": "CharpyImpactstrenght 2.75J GB/T1043.1-2008 kJ/m2 4.1",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
