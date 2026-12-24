@@ -73,9 +73,9 @@ def test_record_shape_and_hrefs():
     assert filament["materialType"] == "PLA"
     assert filament["brandName"] == "Bambu Lab"
 
-    store = by_path["stores/bambu_store"]
+    store = by_path["stores/bblstore"]
     assert store["type"] == "store"
-    assert store["href"] == "/stores/bambu_store"
+    assert store["href"] == "/stores/bblstore"
 
 
 def test_divergent_brand_slug_uses_slug_not_directory():
@@ -94,7 +94,7 @@ def test_logo_slugs_are_attached():
     )
     by_path = index_by_path(records)
     assert by_path["brands/bambu_lab"]["logo"] == "bambu_logo_png_abcd1234.png"
-    assert by_path["stores/bambu_store"]["logo"] == "store_logo_jpg_deadbeef.jpg"
+    assert by_path["stores/bblstore"]["logo"] == "store_logo_jpg_deadbeef.jpg"
     # Brand without a logo mapping omits the field.
     assert "logo" not in by_path["brands/3de"]
 
