@@ -10,8 +10,228 @@
     "min_bed_temperature": 105,
     "max_bed_temperature": 115,
     "min_chamber_temperature": 55,
+    "max_print_speed": 200,
+    "min_fan_speed": 0,
+    "max_fan_speed": 50,
     "chamber_temperature": 90,
     "data_sheet_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+    "mechanical": [
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 93,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Heat Deflection Temperature (0.45 MPa) [°C] 93 ISO 75",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_18",
+            "direction": "unknown",
+            "value": 86,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Heat Deflection Temperature (1.80 MPa) [°C] 86 ISO 75",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "yield_strength",
+            "direction": "unknown",
+            "value": 40,
+            "plus_minus": 1,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Tensile Yield Strength for Filament [MPa] 40 ± 1 ISO 527",
+            "retrieved": "2026-12-18",
+            "notes": "Measured on the filament itself, not on a printed test piece."
+        },
+        {
+            "property": "yield_strength",
+            "direction": "XY",
+            "value": 42,
+            "plus_minus": 1,
+            "unit": "MPa",
+            "standard": "ISO 527-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 42 ± 1 45 ± 2 ISO 527-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "yield_strength",
+            "direction": "XZ",
+            "value": 45,
+            "plus_minus": 2,
+            "unit": "MPa",
+            "standard": "ISO 527-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 42 ± 1 45 ± 2 ISO 527-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 1.6,
+            "plus_minus": 0.1,
+            "unit": "GPa",
+            "standard": "ISO 527-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 1.6 ± 0.1 1.7 ± 0.1 ISO 527-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XZ",
+            "value": 1.7,
+            "plus_minus": 0.1,
+            "unit": "GPa",
+            "standard": "ISO 527-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 1.6 ± 0.1 1.7 ± 0.1 ISO 527-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 64,
+            "plus_minus": 1,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 64 ± 1 69 ± 1 ISO 178",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XZ",
+            "value": 69,
+            "plus_minus": 1,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 64 ± 1 69 ± 1 ISO 178",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 2.0,
+            "plus_minus": 0.1,
+            "unit": "GPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 2.0 ± 0.1 1.9 ± 0.1 ISO 178",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XZ",
+            "value": 1.9,
+            "plus_minus": 0.1,
+            "unit": "GPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 2.0 ± 0.1 1.9 ± 0.1 ISO 178",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XY",
+            "value": 25,
+            "plus_minus": 3,
+            "unit": "kJ/m2",
+            "standard": "ISO 179-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](4) 25 ± 3 38 ± 11 ISO 179-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XZ",
+            "value": 38,
+            "plus_minus": 11,
+            "unit": "kJ/m2",
+            "standard": "ISO 179-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](4) 25 ± 3 38 ± 11 ISO 179-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "XY",
+            "value": 12,
+            "plus_minus": 1,
+            "unit": "kJ/m2",
+            "standard": "ISO 179-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy Notched [kJ/m2](5) 12 ± 1 15 ± 3 ISO 179-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "XZ",
+            "value": 15,
+            "plus_minus": 3,
+            "unit": "kJ/m2",
+            "standard": "ISO 179-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy Notched [kJ/m2](5) 12 ± 1 15 ± 3 ISO 179-1",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "Prusament ASA"

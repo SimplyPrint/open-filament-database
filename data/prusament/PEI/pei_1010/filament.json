@@ -8,5 +8,227 @@
   "max_print_temperature": 420,
   "min_bed_temperature": 140,
   "max_bed_temperature": 160,
-  "data_sheet_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf"
+  "min_chamber_temperature": 90,
+  "max_chamber_temperature": 90,
+  "max_print_speed": 40,
+  "min_fan_speed": 50,
+  "max_fan_speed": 50,
+  "data_sheet_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 207,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Heat Deflection Temperature (0.45 MPa) [°C] 207 ISO 75",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 194,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Heat Deflection Temperature (1.80 MPa) [°C] 194 ISO 75",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 111.5,
+      "plus_minus": 1.4,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Tensile Yield Strength for Filament [MPa] 111.5 ± 1.4 ISO 527",
+      "retrieved": "2026-12-18",
+      "notes": "Measured on the filament itself, not on a printed test piece."
+    },
+    {
+      "property": "yield_strength",
+      "direction": "XY",
+      "value": 95,
+      "plus_minus": 3.5,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 95 ± 3.5 72 ± 5 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "XZ",
+      "value": 72,
+      "plus_minus": 5,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 95 ± 3.5 72 ± 5 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 2.3,
+      "plus_minus": 0.1,
+      "unit": "GPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 2.3 ± 0.1 2.1 ± 0.1 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XZ",
+      "value": 2.1,
+      "plus_minus": 0.1,
+      "unit": "GPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 2.3 ± 0.1 2.1 ± 0.1 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 98,
+      "plus_minus": 6.5,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 98 ± 6.5 138 ± 5.3 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XZ",
+      "value": 138,
+      "plus_minus": 5.3,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 98 ± 6.5 138 ± 5.3 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2.3,
+      "plus_minus": 0.1,
+      "unit": "GPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 2.3 ± 0.1 2.7 ± 0.3 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XZ",
+      "value": 2.7,
+      "plus_minus": 0.3,
+      "unit": "GPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 2.3 ± 0.1 2.7 ± 0.3 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 19.7,
+      "plus_minus": 4.3,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](4) 19.7 ± 4.3 39 ± 10 ISO 179-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XZ",
+      "value": 39,
+      "plus_minus": 10,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](4) 19.7 ± 4.3 39 ± 10 ISO 179-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 3.4,
+      "plus_minus": 0.9,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy Notched [kJ/m2] 3.4 ± 0.9 3.6 ± 0.4 ISO 179-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XZ",
+      "value": 3.6,
+      "plus_minus": 0.4,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy Notched [kJ/m2] 3.4 ± 0.9 3.6 ± 0.4 ISO 179-1",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

@@ -11,6 +11,226 @@
   "max_bed_temperature": 120,
   "min_chamber_temperature": 50,
   "max_chamber_temperature": 90,
+  "max_print_speed": 100,
+  "min_fan_speed": 20,
+  "max_fan_speed": 20,
   "chamber_temperature": 75,
-  "data_sheet_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf"
+  "data_sheet_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 192,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Heat Deflection Temperature (0.45 MPa) [°C] 192 ISO 75",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 152,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Heat Deflection Temperature (1.80 MPa) [°C] 152 ISO 75",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 61,
+      "plus_minus": 3,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Tensile Yield Strength for Filament [MPa] 61 ± 3 ISO 527",
+      "retrieved": "2026-12-18",
+      "notes": "Measured on the filament itself, not on a printed test piece."
+    },
+    {
+      "property": "yield_strength",
+      "direction": "XY",
+      "value": 42,
+      "plus_minus": 1,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 42 ± 1 49 ± 2 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "XZ",
+      "value": 49,
+      "plus_minus": 2,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 42 ± 1 49 ± 2 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 2.5,
+      "plus_minus": 0.1,
+      "unit": "GPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 2.5 ± 0.1 3.3 ± 0.1 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XZ",
+      "value": 3.3,
+      "plus_minus": 0.1,
+      "unit": "GPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 2.5 ± 0.1 3.3 ± 0.1 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 63,
+      "plus_minus": 2,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 63 ± 2 103 ± 3 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XZ",
+      "value": 103,
+      "plus_minus": 3,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 63 ± 2 103 ± 3 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 3.0,
+      "plus_minus": 0.1,
+      "unit": "GPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 3.0 ± 0.1 6.2 ± 0.3 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XZ",
+      "value": 6.2,
+      "plus_minus": 0.3,
+      "unit": "GPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 3.0 ± 0.1 6.2 ± 0.3 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 30,
+      "plus_minus": 4,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](3) 30 ± 4 51 ± 4 ISO 179-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XZ",
+      "value": 51,
+      "plus_minus": 4,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](3) 30 ± 4 51 ± 4 ISO 179-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 12,
+      "plus_minus": 2,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy Notched [kJ/m2](4) 12 ± 2 17 ± 1 ISO 179-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XZ",
+      "value": 17,
+      "plus_minus": 1,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2022/08/TDS_PA11CFB.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy Notched [kJ/m2](4) 12 ± 2 17 ± 1 ISO 179-1",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
