@@ -51,6 +51,20 @@
       "source_url": "https://3d.nice-cdn.com/upload/file/TDS_mysteryPLA_v1.1.pdf",
       "source_quote": "Impact strength 2,589 kJ/ m² ISO 179",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 44.763,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/TDS_mysteryPLA_v1.1.pdf",
+      "source_quote": "Tensile strength at Yield 44,763 MPa ISO 527",
+      "retrieved": "2026-12-18"
     }
   ]
 }
