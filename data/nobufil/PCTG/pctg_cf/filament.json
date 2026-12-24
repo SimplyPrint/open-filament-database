@@ -8,6 +8,8 @@
   "max_print_temperature": 275,
   "min_bed_temperature": 75,
   "max_bed_temperature": 95,
+  "min_fan_speed": 20,
+  "max_fan_speed": 50,
   "data_sheet_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
   "sustainability": {
     "recycled_content": {
@@ -33,5 +35,161 @@
         "notes": "Datasheet says \"approx.\" 60%; no study, method, boundary or unit published."
       }
     ]
-  }
+  },
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 39,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
+      "source_quote": "Tensile strength 39 60 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
+      "source_quote": "Tensile strength 39 60 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 9,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
+      "source_quote": "Elongation at break 9 7 % ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 7,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
+      "source_quote": "Elongation at break 9 7 % ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 62,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
+      "source_quote": "Flexural strength 62 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 3100,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
+      "source_quote": "Flexural modulus 3100 MPa ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 0.7,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
+      "source_quote": "Izod Impact strength notched 0,7 1,3 kJ/m² ISO 180",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 1.3,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
+      "source_quote": "Izod Impact strength notched 0,7 1,3 kJ/m² ISO 180",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 26,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
+      "source_quote": "Izod Impact strength unnotched 26 33 kJ/m² ISO 180",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 33,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
+      "source_quote": "Izod Impact strength unnotched 26 33 kJ/m² ISO 180",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 72,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.nobufil.com/_files/ugd/c9047f_ae59d177a296497591e3a5f29d851ad2.pdf",
+      "source_quote": "HDT A 72 °C ISO 75",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
