@@ -42,6 +42,17 @@
       "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_FIBERSATIN_TDS.pdf",
       "source_quote": "Heat Distortion Temperature @ 0.45 MPa ASTM E2092 °C 55",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 4,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_FIBERSATIN_TDS.pdf",
+      "source_quote": "Izod Impact Strength (Notched) @ 23℃ ISO 180 kJ/m2 4",
+      "retrieved": "2026-12-18"
     }
   ],
   "slicer_settings": {

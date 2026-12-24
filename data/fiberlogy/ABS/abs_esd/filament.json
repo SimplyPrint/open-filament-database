@@ -42,6 +42,17 @@
       "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ESD-ABS_TDS.pdf",
       "source_quote": "Elongation @ Break ISO 527 % 5",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 5,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ESD-ABS_TDS.pdf",
+      "source_quote": "Izod Impact Strength (Notched) @ 23℃ ISO 180 kJ/m2 5",
+      "retrieved": "2026-12-18"
     }
   ]
 }

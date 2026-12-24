@@ -123,6 +123,31 @@
       "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_MATTE-PETG_TDS.pdf",
       "source_quote": "Flexular Strength ISO 178 MPa 80,5",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 2,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_MATTE-PETG_TDS.pdf",
+      "source_quote": "Izod Impact Strength (Notched) @ 23℃ ISO 180 kJ/m2 2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 4.3,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_MATTE-PETG_TDS.pdf",
+      "source_quote": "Izod Impact Strength (Notched) @ 23 ℃ ISO 180 kJ/m 2 4,3",
+      "retrieved": "2026-12-18"
     }
   ]
 }

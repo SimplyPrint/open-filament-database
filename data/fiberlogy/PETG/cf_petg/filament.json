@@ -167,6 +167,20 @@
       "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
       "source_quote": "Elongation @ Break ISO 527 % 3,1",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 5.9,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PETGCF_TDS.pdf",
+      "source_quote": "Izod Impact Strength (Notched) @ 23 ℃ ISO 180 kJ/m 2 5,9",
+      "retrieved": "2026-12-18"
     }
   ]
 }

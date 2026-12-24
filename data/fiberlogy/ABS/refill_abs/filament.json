@@ -134,6 +134,20 @@
       "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
       "source_quote": "Flexular Modulus ISO 178 MPa 1914",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 17.6,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/07/FIBERLOGY_ABS_TDS.pdf",
+      "source_quote": "Izod Impact Strength (Notched) @ 23 ℃ ISO 180 kJ/m 2 17,6",
+      "retrieved": "2026-12-18"
     }
   ]
 }
