@@ -12,6 +12,7 @@
     "dry_temperature": 85,
     "dry_time": 8,
     "min_nozzle_diameter": 0.4,
+    "enclosure": "recommended",
     "traits": {
         "abrasive": true,
         "contains_carbon_fiber": true
