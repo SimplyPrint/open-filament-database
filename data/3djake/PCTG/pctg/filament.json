@@ -53,6 +53,17 @@
       "source_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
       "source_quote": "Flexural Modulus 1600 MPa ISO 178",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 44,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/Technical_Data_Sheet_PCTG_V2.pdf",
+      "source_quote": "Tensile strength at yield 44 MPa ISO 527",
+      "retrieved": "2026-12-18"
     }
   ]
 }

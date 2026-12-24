@@ -20,6 +20,17 @@
       "source_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_Matt.pdf",
       "source_quote": "E-Modulus 3970 MPa ISO 527",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 46.5,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://3d.nice-cdn.com/upload/file/TDS_ecoPLA_Matt.pdf",
+      "source_quote": "Tensile strength at Yield 46,5 MPa ISO 527",
+      "retrieved": "2026-12-18"
     }
   ]
 }
