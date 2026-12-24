@@ -1,0 +1,14 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "cardboard",
+    "empty_spool_weight": 153,
+    "purchase_links": [
+      {
+        "store_id": "elegoo",
+        "url": "https://fr.elegoo.com/products/petg-cf-filament-1-75mm-colored-1kg?variant=48470304227557"
+      }
+    ]
+  }
+]

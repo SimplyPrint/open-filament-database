@@ -1,0 +1,14 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "cardboard",
+    "empty_spool_weight": 153,
+    "purchase_links": [
+      {
+        "store_id": "elegoo",
+        "url": "https://fr.elegoo.com/products/pla-cf-filament-1-75mm-black-1kg?variant=49894938083557"
+      }
+    ]
+  }
+]

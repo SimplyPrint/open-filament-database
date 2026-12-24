@@ -1,0 +1,8 @@
+{
+  "id": "black",
+  "name": "Black",
+  "color_hex": "#4B4B4C",
+  "traits": {
+    "silk": true
+  }
+}

@@ -5,7 +5,7 @@
   ],
   "id": "black",
   "name": "Black",
-  "color_hex": "#0c0908",
+  "color_hex": "#000000",
   "traits": {
     "high_flow": true
   }

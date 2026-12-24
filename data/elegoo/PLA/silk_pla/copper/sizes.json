@@ -1,0 +1,14 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "plastic",
+    "empty_spool_weight": 174,
+    "purchase_links": [
+      {
+        "store_id": "elegoo",
+        "url": "https://fr.elegoo.com/products/elegoo-silk-pla-filament-1-75mm-colored-1kg?variant=46871249748197"
+      }
+    ]
+  }
+]
