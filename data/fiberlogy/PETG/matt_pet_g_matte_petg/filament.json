@@ -148,6 +148,17 @@
       "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_MATTE-PETG_TDS.pdf",
       "source_quote": "Izod Impact Strength (Notched) @ 23 ℃ ISO 180 kJ/m 2 4,3",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 44,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_MATTE-PETG_TDS.pdf",
+      "source_quote": "Tensile Strength @ Yield ISO 527 MPa 44",
+      "retrieved": "2026-12-18"
     }
   ]
 }
