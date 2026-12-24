@@ -4,6 +4,8 @@
     "diameter": 1.75,
     "container_material": "cardboard",
     "empty_spool_weight": 153,
+    "gtin": "6932704921357",
+    "article_number": "50.203.0830",
     "purchase_links": [
       {
         "store_id": "elegoo",
