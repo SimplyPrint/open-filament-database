@@ -1,0 +1,11 @@
+{
+  "id": "the_k5_wood",
+  "name": "THE K5 WOOD",
+  "diameter_tolerance": 0.02,
+  "density": 1.24,
+  "max_dry_temperature": 240,
+  "preheat_temperature": 200,
+  "min_bed_temperature": 35,
+  "max_bed_temperature": 55,
+  "discontinued": false
+}
