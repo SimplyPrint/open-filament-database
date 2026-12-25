@@ -64,6 +64,17 @@
             "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PLA-MINERAL_TDS.pdf",
             "source_quote": "Heat Distortion Temperature @ 0.45 MPa ISO 75 °C 48",
             "retrieved": "2026-12-18"
+        },
+        {
+            "property": "yield_strength",
+            "direction": "unknown",
+            "value": 45,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "source_type": "primary",
+            "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_PLA-MINERAL_TDS.pdf",
+            "source_quote": "Tensile Strength @ Yield ISO 527 MPa 45",
+            "retrieved": "2026-12-18"
         }
     ],
     "slicer_settings": {

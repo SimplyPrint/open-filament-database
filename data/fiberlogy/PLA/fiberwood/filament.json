@@ -75,6 +75,17 @@
       "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_FIBERWOOD_TDS.pdf",
       "source_quote": "Vicat Softening Temperature ISO 306 °C 65",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 27,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_FIBERWOOD_TDS.pdf",
+      "source_quote": "Tensile Strength @ Yield ISO 527 MPa 27",
+      "retrieved": "2026-12-18"
     }
   ],
   "slicer_settings": {

@@ -53,6 +53,17 @@
       "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_FIBERSATIN_TDS.pdf",
       "source_quote": "Izod Impact Strength (Notched) @ 23℃ ISO 180 kJ/m2 4",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 48,
+      "unit": "MPa",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://fiberlogy.com/app/uploads/2026/08/FIBERLOGY_FIBERSATIN_TDS.pdf",
+      "source_quote": "Tensile Strength @ Yield ASTM D882 MPa 48",
+      "retrieved": "2026-12-18"
     }
   ],
   "slicer_settings": {
