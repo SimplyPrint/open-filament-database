@@ -2,7 +2,12 @@
   "uuid": "7eafb095-27d1-4813-9ab7-e08fe8d61b47",
   "id": "red",
   "name": "Red",
-  "color_hex": "#DB3E14",
+  "color_hex": "#D84B2E",
+  "hex_variants": [
+    "#DB3E14"
+  ],
+  "transmission_distance": 1.4,
+  "transmission_distance": 1.4,
   "traits": {
     "matte": true,
     "bio_based": true

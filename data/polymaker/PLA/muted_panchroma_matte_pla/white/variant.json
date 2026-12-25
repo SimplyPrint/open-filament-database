@@ -2,7 +2,12 @@
   "uuid": "a43d4d16-eb84-4ec3-97e6-1691e668b63b",
   "id": "white",
   "name": "White",
-  "color_hex": "#D1D5C8",
+  "color_hex": "#BBADA4",
+  "hex_variants": [
+    "#D1D5C8"
+  ],
+  "transmission_distance": 0.7,
+  "transmission_distance": 0.7,
   "traits": {
     "matte": true,
     "bio_based": true

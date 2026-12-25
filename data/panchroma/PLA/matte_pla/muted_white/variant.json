@@ -2,6 +2,9 @@
   "uuid": "688a71f2-b22e-40ad-a70a-f1f8954eb8ce",
   "id": "muted_white",
   "name": "Muted White",
-  "color_hex": "#AFA198",
+  "color_hex": "#BBADA4",
+  "hex_variants": [
+    "#AFA198"
+  ],
   "transmission_distance": 0.7
 }

@@ -2,7 +2,12 @@
   "uuid": "ac002e73-f10a-4c9a-9c9c-2b4fb201f0b2",
   "id": "purple",
   "name": "Purple",
-  "color_hex": "#7C5577",
+  "color_hex": "#7C5C78",
+  "hex_variants": [
+    "#7C5577"
+  ],
+  "transmission_distance": 0.6,
+  "transmission_distance": 0.6,
   "traits": {
     "matte": true,
     "bio_based": true
