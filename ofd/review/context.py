@@ -8,6 +8,7 @@ still ``Read`` anything that was cut, since it runs inside the head checkout.
 
 import difflib
 import json
+import re
 
 from ofd.review.checks import Finding
 from ofd.review.flipflop import FlipFlop
@@ -17,9 +18,51 @@ MAX_FILE_CHARS = 4_000
 MAX_CONTEXT_CHARS = 100_000
 
 
+# Longest run of backticks kept in a block. The fence must be longer than any run, so an
+# unlimited one would let a wall of backticks triple in size and crowd out the files.
+MAX_BACKTICKS = 20
+MAX_SPAN_CHARS = 1_000
+
+# Everything a reader may take for a line break, plus lone surrogates, which can't be
+# encoded for the model at all.
+_UNSAFE = re.compile(r"[\x00-\x1f\x7f-\x9f\u2028\u2029\ud800-\udfff]")
+_UNSAFE_IN_BLOCK = re.compile(r"[\x00-\x08\x0b-\x1f\x7f-\x9f\u2028\u2029\ud800-\udfff]")
+
+
+def _escape(match: re.Match) -> str:
+    return f"\\u{ord(match[0]):04x}"
+
+
+def _longest_run(text: str) -> int:
+    return max((len(run) for run in re.findall(r"`+", text)), default=0)
+
+
 def _fence(text: str, lang: str = "") -> str:
-    fence = "````" if "```" in text else "```"
+    """A code block that nothing in ``text`` can close: its fence is the longest."""
+    text = _UNSAFE_IN_BLOCK.sub(_escape, text.replace("\r\n", "\n"))
+    text = re.sub(rf"`{{{MAX_BACKTICKS + 1},}}", "`" * MAX_BACKTICKS + "...", text)
+    fence = "`" * max(3, _longest_run(text) + 1)
     return f"{fence}{lang}\n{text.rstrip()}\n{fence}"
+
+
+def json_block(data) -> str:
+    return _fence(_cap(json.dumps(data, indent=2, ensure_ascii=False)), "json")
+
+
+def one_line(text: str) -> str:
+    """Escape line breaks, so contributor text can't start a new line of the prompt."""
+    return _UNSAFE.sub(_escape, _cap(text))
+
+
+def code(text: str) -> str:
+    """An inline code span that nothing in ``text`` can close."""
+    if len(text) > MAX_SPAN_CHARS:
+        text = f"{text[:MAX_SPAN_CHARS]}... ({len(text) - MAX_SPAN_CHARS} more characters)"
+    text = _UNSAFE.sub(_escape, text)
+    if "`" not in text:
+        return f"`{text}`"
+    ticks = "`" * (_longest_run(text) + 1)
+    return f"{ticks} {text} {ticks}"
 
 
 def _cap(text: str, limit: int = MAX_FILE_CHARS) -> str:
@@ -33,13 +76,13 @@ def _file_section(change: ChangedFile) -> str:
     if change.status == "A":
         body = _fence(_cap(change.head_text or ""), "json")
     elif change.status == "D":
-        body = _fence(_cap(json.dumps(change.before, indent=2, ensure_ascii=False)), "json")
+        body = json_block(change.before)
     else:
         before = json.dumps(change.before, indent=2, ensure_ascii=False).splitlines()
         after = json.dumps(change.after, indent=2, ensure_ascii=False).splitlines()
         diff = "\n".join(difflib.unified_diff(before, after, "before", "after", lineterm="", n=2))
         body = _fence(_cap(diff), "diff")
-    return f"### `{change.path}` ({title})\n\n{body}\n"
+    return f"### {code(change.path)} ({title})\n\n{body}\n"
 
 
 def build_context(
@@ -63,12 +106,15 @@ def build_context(
         "## Deterministic findings (already reported, do not repeat)",
         "",
     ]
-    parts += [f"- [{f.level}] `{f.path}` {f.pointer}: {f.message}" for f in findings] or ["- none"]
+    parts += [
+        one_line(f"- [{f.level}] {code(f.path)} {f.pointer}: {f.message}") for f in findings
+    ] or ["- none"]
     parts += ["", "## Flip-flops (fields being set back to an earlier value)", ""]
-    parts += [f"- `{ff.path}`: {ff.describe()}" for ff in flipflops] or ["- none"]
+    parts += [one_line(f"- {code(ff.path)}: {ff.describe()}") for ff in flipflops] or ["- none"]
     parts += ["", "## Empty fields worth researching", ""]
     parts += [
-        f"- `{g['path']}` {g['pointer'] or '(root)'}: {', '.join(g['missing'])}" for g in gaps
+        one_line(f"- {code(g['path'])} {g['pointer'] or '(root)'}: {', '.join(g['missing'])}")
+        for g in gaps
     ] or ["- none"]
     if hints:
         parts += [
@@ -76,10 +122,10 @@ def build_context(
             "## Research leads (check the product page; propose what holds, never report)",
             "",
         ]
-        parts += [f"- `{h.path}` {h.pointer or '(root)'}: {h.message}" for h in hints]
+        parts += [one_line(f"- {code(h.path)} {h.pointer or '(root)'}: {h.message}") for h in hints]
     if others:
         parts += ["", "## Other changed files (not JSON entities)", ""]
-        parts += [f"- `{p}`" for p in others]
+        parts += [f"- {code(p)}" for p in others]
     parts += ["", "## Changed files", ""]
 
     text = "\n".join(parts) + "\n"
@@ -89,7 +135,7 @@ def build_context(
             remaining = [c.path for c in changes[changes.index(change) :]]
             text += (
                 f"\n... {len(remaining)} more changed files not shown; Read them as needed:\n"
-                + "\n".join(f"- `{p}`" for p in remaining)
+                + "\n".join(f"- {code(p)}" for p in remaining)
                 + "\n"
             )
             break
@@ -107,6 +153,11 @@ UUID_SEGMENTS = {"uuid", "moved_from"}
 def is_uuid_pointer(pointer: str) -> bool:
     """``/uuid``, ``/0/uuid``, ``/moved_from``, ``/moved_from/1``..."""
     return bool(UUID_SEGMENTS & set((pointer or "").strip("/").split("/")))
+
+
+def _value_line(leaf) -> str:
+    value = json.dumps(leaf.after, ensure_ascii=False)
+    return f"- {code(leaf.path)} {code(leaf.pointer)} = {code(value)}"
 
 
 def values_section(leaves) -> str:
@@ -133,10 +184,7 @@ def values_section(leaves) -> str:
         "",
     ]
     if provable:
-        lines += [
-            f"- `{leaf.path}` `{leaf.pointer}` = `{json.dumps(leaf.after, ensure_ascii=False)}`"
-            for leaf in provable[:MAX_PROOF_LINES]
-        ]
+        lines += [_value_line(leaf) for leaf in provable[:MAX_PROOF_LINES]]
         if len(provable) > MAX_PROOF_LINES:
             lines.append(f"- ... and {len(provable) - MAX_PROOF_LINES} more (skip them)")
     else:
@@ -151,16 +199,13 @@ def values_section(leaves) -> str:
             "and raise one on any that is wrong.",
             "",
         ]
-        lines += [
-            f"- `{leaf.path}` `{leaf.pointer}` = `{json.dumps(leaf.after, ensure_ascii=False)}`"
-            for leaf in judged[:MAX_PROOF_LINES]
-        ]
+        lines += [_value_line(leaf) for leaf in judged[:MAX_PROOF_LINES]]
         if len(judged) > MAX_PROOF_LINES:
             lines.append(f"- ... and {len(judged) - MAX_PROOF_LINES} more")
     if human:
         lines += ["", "## Needs a maintainer (don't research these)", ""]
         lines += [
-            f"- `{leaf.path}` `{leaf.pointer or '(whole file)'}` ({leaf.op})"
+            f"- {code(leaf.path)} {code(leaf.pointer or '(whole file)')} ({leaf.op})"
             for leaf in human[:MAX_PROOF_LINES]
         ]
         if len(human) > MAX_PROOF_LINES:

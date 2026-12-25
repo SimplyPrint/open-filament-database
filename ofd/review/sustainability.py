@@ -28,13 +28,13 @@ the value and its ``±`` as written. They feed no CO2 figure, so a problem with 
 note on the status, never a failure, and doesn't hold back auto-merge.
 """
 
-import json
 import re
 from dataclasses import asdict, dataclass, field
 from pathlib import PurePosixPath
 from urllib.parse import urlsplit
 
 from ofd.enrich.verify import Fetcher, Page, as_sites, normalize, number_in, site_name
+from ofd.review.context import code, json_block, one_line
 from ofd.review.gitdata import ChangedFile, TreeReader
 from ofd.validation.data_quality import GROUPED_UNITS, MECHANICAL_VALUES, _number_pattern
 
@@ -625,11 +625,11 @@ def context_section(touch: Touch) -> str:
         lines += _entry_lines(gated)
         for entry in touch.removed:
             if not entry.mechanical:
-                lines.append(f"- REMOVED: `{entry.path}` `{entry.pointer}`")
+                lines.append(f"- REMOVED: {code(entry.path)} {code(entry.pointer)}")
         for trait in touch.traits:
-            lines.append(f"- Trait change: {trait}")
+            lines.append(one_line(f"- Trait change: {trait}"))
         for path in touch.rule_paths:
-            lines.append(f"- Rule file changed: `{path}`")
+            lines.append(f"- Rule file changed: {code(path)}")
         if touch.log_changed:
             lines.append(
                 "- `docs/sustainability-sources.md` changed: check the rows match the data"
@@ -654,11 +654,11 @@ def context_section(touch: Touch) -> str:
 def _entry_lines(entries: list[Entry]) -> list[str]:
     lines: list[str] = []
     for entry in entries:
-        lines.append(f"### `{entry.path}` `{entry.pointer}` ({entry.status})")
-        lines.append(f"```json\n{json.dumps(entry.data, indent=2, ensure_ascii=False)}\n```")
+        lines.append(f"### {code(entry.path)} {code(entry.pointer)} ({entry.status})")
+        lines.append(json_block(entry.data))
         if entry.errors:
-            lines.append("Automatic check errors: " + "; ".join(entry.errors))
+            lines.append(one_line("Automatic check errors: " + "; ".join(entry.errors)))
         if entry.warnings:
-            lines.append("Automatic check warnings: " + "; ".join(entry.warnings))
+            lines.append(one_line("Automatic check warnings: " + "; ".join(entry.warnings)))
         lines.append("")
     return lines
