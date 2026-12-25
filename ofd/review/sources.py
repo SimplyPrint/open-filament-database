@@ -24,6 +24,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from ofd.enrich.verify import Fetcher, as_sites, html_parts, pdf_text, site_name
+from ofd.review.context import one_line
 from ofd.review.gitdata import ChangedFile, git
 
 SOURCES_PREFIX = ".ofd-sources-"
@@ -236,17 +237,18 @@ def context_section(sources: list[Source]) -> str:
         "",
     ]
     for s in sources:
+        url = one_line(s.url)
         if s.ok and s.scripted:
             lines.append(
-                f"- {s.url} → `{s.file}` (the page is built by scripts; this is the data it "
+                f"- {url} → `{s.file}` (the page is built by scripts; this is the data it "
                 f"renders from, {s.chars:,} chars: Grep it for the product name)"
             )
         elif s.ok:
             what = "PDF" if s.is_pdf else "page"
             note = f", archived copy from {s.archived[:8]}" if s.archived else ""
-            lines.append(f"- {s.url} → `{s.file}` ({what}, {s.chars:,} chars{note})")
+            lines.append(f"- {url} → `{s.file}` ({what}, {s.chars:,} chars{note})")
         else:
-            lines.append(f"- {s.url} → could not be read: {s.error}")
+            lines.append(f"- {url} → could not be read: {one_line(s.error)}")
     lines += [
         "",
         "Sources that could not be read are reported to the maintainer by the script. "
