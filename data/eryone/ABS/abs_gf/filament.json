@@ -8,7 +8,140 @@
     "max_print_temperature": 280,
     "min_bed_temperature": 80,
     "max_bed_temperature": 100,
+    "min_print_speed": 30,
+    "max_print_speed": 150,
+    "dry_temperature": 60,
+    "dry_time": 4,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS-GF-TDS.pdf?v=1747275357",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 37.2,
+            "unit": "MPa",
+            "standard": "GB/T1040.4",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS-GF-TDS.pdf?v=1747275357",
+            "source_quote": "TensilestrengthX-Y 50mm/min GB/T1040.4 MPa 37.2",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 1735.8,
+            "unit": "MPa",
+            "standard": "GB/T1040.1-2006",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS-GF-TDS.pdf?v=1747275357",
+            "source_quote": "ElasticmodulusX-Y 50mm/min GB/T1040.1-2006 MPa 1735.8",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 2,
+            "unit": "%",
+            "standard": "GB/T1040.4",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS-GF-TDS.pdf?v=1747275357",
+            "source_quote": "ElongationatbreakX-Y 50mm/min GB/T1040.4 % 2.0",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 19.2,
+            "plus_minus": 4,
+            "unit": "MPa",
+            "standard": "GB/T1843",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS-GF-TDS.pdf?v=1747275357",
+            "source_quote": "TensilestrengthX-Z 50mm/min GB/T1843 MPa 19.2±4",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "Z",
+            "value": 1651.2,
+            "unit": "MPa",
+            "standard": "GB/T1040.1-2006",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS-GF-TDS.pdf?v=1747275357",
+            "source_quote": "ElasticmodulusX-Z 50mm/min GB/T1040.1-2006 MPa 1651.2",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 1.6,
+            "unit": "%",
+            "standard": "GB/T1040.4",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS-GF-TDS.pdf?v=1747275357",
+            "source_quote": "ElongationatbreakX-Z 50mm/min GB/T1040.4 % 1.6",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "unknown",
+            "value": 57.9,
+            "unit": "MPa",
+            "standard": "GB/T9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS-GF-TDS.pdf?v=1747275357",
+            "source_quote": "Bendingstrength 2mm/min GB/T9341 MPa 57.9",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "unknown",
+            "value": 2487.4,
+            "unit": "MPa",
+            "standard": "GB/T9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS-GF-TDS.pdf?v=1747275357",
+            "source_quote": "Bendingmodulus 2mm/min GB/T9341 MPa 2487.4",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "unknown",
+            "value": 6.2,
+            "unit": "kJ/m2",
+            "standard": "GB/T1843",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS-GF-TDS.pdf?v=1747275357",
+            "source_quote": "CharpyImpactstrenght 2.75J GB/T1843 kJ/m2 6.2",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFY9muEs",

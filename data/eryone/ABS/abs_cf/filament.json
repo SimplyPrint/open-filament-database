@@ -8,7 +8,82 @@
     "max_print_temperature": 280,
     "min_bed_temperature": 90,
     "max_bed_temperature": 110,
+    "min_print_speed": 30,
+    "max_print_speed": 100,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS_CF-TDS.pdf?v=1747275649",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 27.3,
+            "unit": "MPa",
+            "standard": "GB/T1040.2",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS_CF-TDS.pdf?v=1747275649",
+            "source_quote": "TensilestrengthX-Y 50mm/min GB/T1040.2 MPa 27.3",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 16,
+            "plus_minus": 2,
+            "unit": "MPa",
+            "standard": "GB/T1040.2",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS_CF-TDS.pdf?v=1747275649",
+            "source_quote": "TensilestrengthX-Z 50mm/min GB/T1040.2 MPa 16±2",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "unknown",
+            "value": 41.7,
+            "unit": "MPa",
+            "standard": "GB/T9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS_CF-TDS.pdf?v=1747275649",
+            "source_quote": "Bendingstrength 2mm/min GB/T9341 MPa 41.7",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "unknown",
+            "value": 2272.3,
+            "unit": "MPa",
+            "standard": "GB/T9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS_CF-TDS.pdf?v=1747275649",
+            "source_quote": "Bendingmodulus 2mm/min GB/T9341 MPa 2272.3",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "unknown",
+            "value": 5.1,
+            "unit": "kJ/m2",
+            "standard": "GB/T1843",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-ABS_CF-TDS.pdf?v=1747275649",
+            "source_quote": "CharpyImpactstrenght 2.75J GB/T1843 kJ/m2 5.1",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFY9muEs",

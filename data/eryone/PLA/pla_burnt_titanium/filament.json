@@ -8,5 +8,146 @@
   "max_print_temperature": 220,
   "min_bed_temperature": 55,
   "max_bed_temperature": 70,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429"
+  "min_print_speed": 30,
+  "max_print_speed": 100,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 54,
+      "unit": "°C",
+      "standard": "ASTMD1525",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429",
+      "source_quote": "VicatSofteningTemperature(°C) ASTMD1525(ISO306GB/T1633) ℃ 54",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 52.2,
+      "unit": "MPa",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429",
+      "source_quote": "TensilestrengthX-Y 50mm/min GB/T1040.4 MPa 52.2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 1737.5,
+      "unit": "MPa",
+      "standard": "GB/T1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429",
+      "source_quote": "ElasticmodulusX-Y 50mm/min GB/T1040.1-2006 MPa 1737.5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 2.1,
+      "unit": "%",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429",
+      "source_quote": "ElongationatbreakX-Y 50mm/min GB/T1040.4 % 2.1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 34.2,
+      "unit": "MPa",
+      "standard": "GB/T1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429",
+      "source_quote": "TensilestrengthX-Z 50mm/min GB/T1843 MPa 34.2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 1623.7,
+      "unit": "MPa",
+      "standard": "GB/T1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429",
+      "source_quote": "ElasticmodulusX-Z 50mm/min GB/T1040.1-2006 MPa 1623.7",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 1.9,
+      "unit": "%",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429",
+      "source_quote": "ElongationatbreakX-Z 50mm/min GB/T1040.4 % 1.9",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 82.4,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429",
+      "source_quote": "Bendingstrength 2mm/min GB/T9341 MPa 82.4",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2861.7,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429",
+      "source_quote": "Bendingmodulus 2mm/min GB/T9341 MPa 2861.7",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 3.7,
+      "unit": "kJ/m2",
+      "standard": "GB/T1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-Burnt_Titanium_PLA-TDS.pdf?v=1747276429",
+      "source_quote": "CharpyImpactstrenght 2.75J GB/T1843 kJ/m2 3.7",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

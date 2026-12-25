@@ -8,5 +8,146 @@
   "max_print_temperature": 220,
   "min_bed_temperature": 55,
   "max_bed_temperature": 70,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768"
+  "min_print_speed": 30,
+  "max_print_speed": 500,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 56,
+      "unit": "°C",
+      "standard": "ASTMD1525",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768",
+      "source_quote": "VicatSofteningTemperature(°C) ASTMD1525(ISO306GB/T1633) ℃ 56",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 62.7,
+      "unit": "MPa",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768",
+      "source_quote": "TensilestrengthX-Y 50mm/min GB/T1040.4 MPa 62.7",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 1932.1,
+      "unit": "MPa",
+      "standard": "GB/T1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768",
+      "source_quote": "ElasticmodulusX-Y 50mm/min GB/T1040.1-2006 MPa 1932.1",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 2.3,
+      "unit": "%",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768",
+      "source_quote": "ElongationatbreakX-Y 50mm/min GB/T1040.4 % 2.3",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 19.1,
+      "unit": "MPa",
+      "standard": "GB/T1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768",
+      "source_quote": "TensilestrengthX-Z 50mm/min GB/T1843 MPa 19.1",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 1873.5,
+      "unit": "MPa",
+      "standard": "GB/T1040.1-2006",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768",
+      "source_quote": "ElasticmodulusX-Z 50mm/min GB/T1040.1-2006 MPa 1873.5",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 1.9,
+      "unit": "%",
+      "standard": "GB/T1040.4",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768",
+      "source_quote": "ElongationatbreakX-Z 50mm/min GB/T1040.4 % 1.9",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 86.7,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768",
+      "source_quote": "Bendingstrength 2mm/min GB/T9341 MPa 86.7",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2917.3,
+      "unit": "MPa",
+      "standard": "GB/T9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768",
+      "source_quote": "Bendingmodulus 2mm/min GB/T9341 MPa 2917.3",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 3.8,
+      "unit": "kJ/m2",
+      "standard": "GB/T1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYONE-HP_Silk_PLA-TDS.pdf?v=1747277768",
+      "source_quote": "CharpyImpactstrenght 2.75J GB/T1843 kJ/m2 3.8",
+      "retrieved": "2026-12-21"
+    }
+  ]
 }

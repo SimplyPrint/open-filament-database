@@ -8,7 +8,83 @@
     "max_print_temperature": 270,
     "min_bed_temperature": 95,
     "max_bed_temperature": 110,
+    "min_print_speed": 40,
+    "max_print_speed": 100,
+    "min_fan_speed": 100,
+    "max_fan_speed": 100,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYOE_--ABS_-TDS_EN.pdf?v=1747275603",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "unknown",
+            "value": 43,
+            "unit": "MPa",
+            "standard": "GB/T 1040",
+            "specimen": {
+                "process": "moulded"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYOE_--ABS_-TDS_EN.pdf?v=1747275603",
+            "source_quote": "Tensile Strength GB/T 1040 43 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "unknown",
+            "value": 22,
+            "unit": "%",
+            "standard": "GB/T 1040",
+            "specimen": {
+                "process": "moulded"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYOE_--ABS_-TDS_EN.pdf?v=1747275603",
+            "source_quote": "Elongation at Break GB/T 1040 22 %",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "unknown",
+            "value": 66,
+            "unit": "MPa",
+            "standard": "GB/T 9341",
+            "specimen": {
+                "process": "moulded"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYOE_--ABS_-TDS_EN.pdf?v=1747275603",
+            "source_quote": "Flexural Strength GB/T 9341 66 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "unknown",
+            "value": 1177,
+            "unit": "MPa",
+            "standard": "GB/T 9341",
+            "specimen": {
+                "process": "moulded"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYOE_--ABS_-TDS_EN.pdf?v=1747275603",
+            "source_quote": "Flexural Modulus GB/T 9341 1177 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "unknown",
+            "value": 29,
+            "unit": "kJ/m2",
+            "standard": "GB/T 1843",
+            "specimen": {
+                "process": "moulded"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0252/0412/9841/files/ERYOE_--ABS_-TDS_EN.pdf?v=1747275603",
+            "source_quote": "IZOD Impact Strength GB/T 1843 29 kJ/m2",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFY9muEs",
