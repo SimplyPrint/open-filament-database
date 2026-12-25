@@ -1,5 +1,6 @@
 [
   {
+    "uuid": "e05ed271-70a2-4821-82d1-0dab2ddf596a",
     "filament_weight": 1000,
     "diameter": 1.75,
     "container_material": "plastic",
@@ -14,6 +15,7 @@
     ]
   },
   {
+    "uuid": "fa5ca967-e561-4d94-b09e-00103674173a",
     "filament_weight": 1000,
     "diameter": 1.75,
     "discontinued": false
