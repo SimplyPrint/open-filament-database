@@ -8,6 +8,8 @@
     "empty_spool_weight": 153,
     "spool_core_diameter": 100,
     "discontinued": false,
+    "gtin": "6932704921326",
+    "article_number": "50.203.0832",
     "purchase_links": [
       {
         "store_id": "elegoo",

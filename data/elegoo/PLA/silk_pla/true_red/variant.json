@@ -2,7 +2,7 @@
   "uuid": "19a6629e-3a7a-4091-90fd-76852c6da695",
   "id": "true_red",
   "name": "True Red",
-  "color_hex": "#FF0000",
+  "color_hex": "#C31C31",
   "discontinued": false,
   "traits": {
     "silk": true

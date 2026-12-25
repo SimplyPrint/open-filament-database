@@ -5,7 +5,7 @@
   ],
   "id": "transparent",
   "name": "Transparent",
-  "color_hex": "#f9faf9",
+  "color_hex": "#F3F3F3",
   "traits": {
     "high_flow": true
   }

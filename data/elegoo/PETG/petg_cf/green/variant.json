@@ -1,0 +1,9 @@
+{
+  "id": "green",
+  "name": "Green",
+  "color_hex": "#0F775F",
+  "traits": {
+    "abrasive": true,
+    "contains_carbon_fiber": true
+  }
+}

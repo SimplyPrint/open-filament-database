@@ -1,0 +1,18 @@
+{
+    "id": "petg_hf",
+    "name": "PETG HF",
+    "diameter_tolerance": 0.02,
+    "density": 1.29,
+    "min_print_temperature": 230,
+    "max_print_temperature": 260,
+    "min_bed_temperature": 65,
+    "max_bed_temperature": 75,
+    "min_chamber_temperature": 20,
+    "max_chamber_temperature": 50,
+    "dry_temperature": 60,
+    "dry_time": 8,
+    "min_nozzle_diameter": 0.2,
+    "traits": {
+        "high_flow": true
+    }
+}
