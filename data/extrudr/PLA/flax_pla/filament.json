@@ -8,9 +8,69 @@
   "max_print_temperature": 240,
   "min_bed_temperature": 20,
   "max_bed_temperature": 60,
+  "min_print_speed": 20,
+  "max_print_speed": 200,
   "min_fan_speed": 30,
   "max_fan_speed": 100,
   "enclosure": "not_needed",
   "data_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flax-TDS-en.pdf",
-  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/flax-MSDS-en.pdf"
+  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/flax-MSDS-en.pdf",
+  "mechanical": [
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 3400,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flax-TDS-en.pdf",
+      "source_quote": "Flexural modulus ISO 527 MPa 3400",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 43,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flax-TDS-en.pdf",
+      "source_quote": "Tensile strength ISO 527 MPa 43",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 22.3,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flax-TDS-en.pdf",
+      "source_quote": "Elongation at break ISO 527 % 22.3",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 30,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flax-TDS-en.pdf",
+      "source_quote": "Flexural strength ISO 527 MPa 30",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 48,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/flax-TDS-en.pdf",
+      "source_quote": "VICAT A (VST) ISO 306 °C 48*",
+      "retrieved": "2026-12-18",
+      "notes": "The sheet's asterisk: \"Temperature resistance tested at a minimum wall thickness of 4 mm.\""
+    }
+  ]
 }

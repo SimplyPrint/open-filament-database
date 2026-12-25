@@ -8,9 +8,101 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 90,
   "max_bed_temperature": 110,
+  "min_print_speed": 20,
+  "max_print_speed": 200,
   "max_volumetric_speed": 9,
   "min_fan_speed": 20,
   "max_fan_speed": 50,
   "data_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
-  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/pctg-MSDS-en.pdf"
+  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/pctg-MSDS-en.pdf",
+  "mechanical": [
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 1650,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
+      "source_quote": "Flexural modulus (E-Modulus) ISO 178 MPa 1650",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 62,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
+      "source_quote": "Flexural strength ISO 178 MPa 62",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 43,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
+      "source_quote": "Tensile strength at yield ISO 527 MPa 43",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 45,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
+      "source_quote": "Tensile strength at break ISO 527 MPa 45",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 215,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
+      "source_quote": "Elongation at break ISO 527 % 215",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 94,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
+      "source_quote": "Notched impact strength ISO 180 kj/m² 94 @ 23 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 76,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
+      "source_quote": "HDT/B ISO 75 °C 76",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 88,
+      "unit": "°C",
+      "standard": "ASTM D1525",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pctg-TDS-en.pdf",
+      "source_quote": "VICAT (VST) ASTM D1525 °C 88",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

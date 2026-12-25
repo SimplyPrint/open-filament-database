@@ -8,10 +8,127 @@
   "max_print_temperature": 290,
   "min_bed_temperature": 110,
   "max_bed_temperature": 110,
+  "max_print_speed": 280,
   "max_volumetric_speed": 18,
   "min_fan_speed": 0,
   "max_fan_speed": 30,
+  "dry_temperature": 65,
   "enclosure": "required",
   "data_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pc-pbt-TDS-en.pdf",
-  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/durapro-pc-pbt-MSDS-en.pdf"
+  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/durapro-pc-pbt-MSDS-en.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2200,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pc-pbt-TDS-en.pdf",
+      "source_quote": "Tensile modulus ISO 527-1 MPa 2200",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pc-pbt-TDS-en.pdf",
+      "source_quote": "Tensile strength at yield ISO 527-1 MPa 60",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2150,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pc-pbt-TDS-en.pdf",
+      "source_quote": "Flexural modulus ISO 178 MPa 2150",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 80,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pc-pbt-TDS-en.pdf",
+      "source_quote": "Flexural strength ISO 178 MPa 80",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pc-pbt-TDS-en.pdf",
+      "source_quote": "Charpy notched (+23°C) ISO 179-1eA kJ/m² 60",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 110,
+      "unit": "°C",
+      "standard": "ISO 75-1",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pc-pbt-TDS-en.pdf",
+      "source_quote": "HDT/B (0.45 MPa) ISO 75-1 °C 110",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 85,
+      "unit": "°C",
+      "standard": "ISO 75-1",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pc-pbt-TDS-en.pdf",
+      "source_quote": "HDT/A (1.8 MPa) ISO 75-1 °C 85",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 126,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/durapro-pc-pbt-TDS-en.pdf",
+      "source_quote": "Vicat temp. (VST/B120) ISO 306 °C 126*",
+      "retrieved": "2026-12-18",
+      "notes": "The sheet's asterisk: \"Temperature resistance tested at a minimum wall thickness of 4 mm.\""
+    }
+  ]
 }

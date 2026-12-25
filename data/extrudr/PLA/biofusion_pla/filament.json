@@ -8,10 +8,48 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 20,
   "max_bed_temperature": 60,
+  "min_print_speed": 20,
+  "max_print_speed": 40,
   "max_volumetric_speed": 6,
   "min_fan_speed": 10,
   "max_fan_speed": 30,
   "enclosure": "not_needed",
   "data_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/biofusion-TDS-en.pdf",
-  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/biofusion-MSDS-en.pdf"
+  "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/biofusion-MSDS-en.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3200,
+      "unit": "MPa",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/biofusion-TDS-en.pdf",
+      "source_quote": "Tensile modulus (E-Modulus) ASTM D882 MPa 3200",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 55,
+      "unit": "MPa",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/biofusion-TDS-en.pdf",
+      "source_quote": "Tensile strength ASTM D882 MPa 55",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 75,
+      "unit": "°C",
+      "standard": "ASTM D1525",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/biofusion-TDS-en.pdf",
+      "source_quote": "VICAT A (VST) ASTM D1525 °C 75*",
+      "retrieved": "2026-12-18",
+      "notes": "The sheet's asterisk: \"Temperature resistance tested at a minimum wall thickness of 4 mm.\""
+    }
+  ]
 }

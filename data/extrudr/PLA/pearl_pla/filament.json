@@ -8,6 +8,8 @@
   "max_print_temperature": 210,
   "min_bed_temperature": 20,
   "max_bed_temperature": 60,
+  "min_print_speed": 20,
+  "max_print_speed": 200,
   "min_fan_speed": 30,
   "max_fan_speed": 100,
   "enclosure": "not_needed",
@@ -24,5 +26,63 @@
       "retrieved": "2026-11-03",
       "notes": "Brand states '100% renewable raw materials'; taken as declared bio-based share. No measurement method named."
     }
-  }
+  },
+  "mechanical": [
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2500,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pearl-TDS-en.pdf",
+      "source_quote": "Flexural modulus ISO 527 MPa 2500",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 34,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pearl-TDS-en.pdf",
+      "source_quote": "Tensile strength ISO 527 MPa 34",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 6.9,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pearl-TDS-en.pdf",
+      "source_quote": "Elongation at break ISO 527 % 6.9",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 58,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pearl-TDS-en.pdf",
+      "source_quote": "VICAT A (VST) ISO 306 °C 58*",
+      "retrieved": "2026-12-18",
+      "notes": "The sheet's asterisk: \"Temperature resistance tested at a minimum wall thickness of 4 mm.\""
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 51,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/pearl-TDS-en.pdf",
+      "source_quote": "HDT/B ISO 75 °C 51",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

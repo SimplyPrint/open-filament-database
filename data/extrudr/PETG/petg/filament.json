@@ -8,11 +8,93 @@
     "max_print_temperature": 230,
     "min_bed_temperature": 60,
     "max_bed_temperature": 90,
+    "min_print_speed": 20,
+    "max_print_speed": 200,
     "max_volumetric_speed": 12,
     "min_fan_speed": 20,
     "max_fan_speed": 50,
     "data_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
     "safety_sheet_url": "https://s3.extrudr.com/extrudr-media/datasheets/msds/msds-en/petg-MSDS-en.pdf",
+    "mechanical": [
+        {
+            "property": "flexural_modulus",
+            "direction": "unknown",
+            "value": 2100,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+            "source_quote": "Flexural modulus (E-Modulus) ISO 178 MPa 2100",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "unknown",
+            "value": 68,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+            "source_quote": "Flexural strength ISO 178 MPa 68",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "unknown",
+            "value": 3100,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+            "source_quote": "Tensile modulus (E-Modulus) ISO 527 MPa 3100",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "unknown",
+            "value": 4.7,
+            "unit": "kJ/m2",
+            "standard": "ISO 180",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+            "source_quote": "Notched impact strength ISO 180 kj/m² 4,7",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 78,
+            "unit": "°C",
+            "standard": "ISO 306",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+            "source_quote": "VICAT A (VST) ISO 306 °C 78*",
+            "retrieved": "2026-12-18",
+            "notes": "The sheet's asterisk: \"Temperature resistance tested at a minimum wall thickness of 4 mm.\""
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "unknown",
+            "value": 28,
+            "unit": "%",
+            "standard": "ISO 527-2",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+            "source_quote": "Nominal elongation at break ISO 527-2 % 28",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "unknown",
+            "value": 61,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "source_type": "primary",
+            "source_url": "https://s3.extrudr.com/extrudr-media/datasheets/tds/tds-en/petg-TDS-en.pdf",
+            "source_quote": "Strength ISO 527 MPa 61",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "Extrudr PETG"
