@@ -8,7 +8,175 @@
     "max_print_temperature": 240,
     "min_bed_temperature": 70,
     "max_bed_temperature": 90,
+    "max_print_speed": 200,
+    "min_fan_speed": 50,
+    "max_fan_speed": 50,
     "data_sheet_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+    "mechanical": [
+        {
+            "property": "yield_strength",
+            "direction": "unknown",
+            "value": 39.4,
+            "plus_minus": 0.1,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "source_type": "primary",
+            "source_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+            "source_quote": "Tensile Yield Strength for Filament [MPa] 39.4 ± 0.1 ISO 527",
+            "retrieved": "2026-12-18",
+            "notes": "Measured on the filament itself, not on a printed test piece."
+        },
+        {
+            "property": "yield_strength",
+            "direction": "XY",
+            "value": 39,
+            "plus_minus": 2,
+            "unit": "MPa",
+            "standard": "ISO 527-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 39 ± 2 42 ± 1 ISO 527-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "yield_strength",
+            "direction": "XZ",
+            "value": 42,
+            "plus_minus": 1,
+            "unit": "MPa",
+            "standard": "ISO 527-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 39 ± 2 42 ± 1 ISO 527-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 1.7,
+            "plus_minus": 0.1,
+            "unit": "GPa",
+            "standard": "ISO 527-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 1.7 ± 0.1 1.8 ± 0.1 ISO 527-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XZ",
+            "value": 1.8,
+            "plus_minus": 0.1,
+            "unit": "GPa",
+            "standard": "ISO 527-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 1.7 ± 0.1 1.8 ± 0.1 ISO 527-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 60,
+            "plus_minus": 1,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 60 ± 1 64 ± 1 ISO 178",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XZ",
+            "value": 64,
+            "plus_minus": 1,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 60 ± 1 64 ± 1 ISO 178",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 1.0,
+            "plus_minus": 0.1,
+            "unit": "GPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 1.0 ± 0.1 1.0 ± 0.1 ISO 178",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XZ",
+            "value": 1.0,
+            "plus_minus": 0.1,
+            "unit": "GPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 1.0 ± 0.1 1.0 ± 0.1 ISO 178",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XY",
+            "value": 23,
+            "plus_minus": 1,
+            "unit": "kJ/m2",
+            "standard": "ISO 179-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](3) 23 ± 1 33 ± 2 ISO 179-1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XZ",
+            "value": 33,
+            "plus_minus": 2,
+            "unit": "kJ/m2",
+            "standard": "ISO 179-1",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://prusament.com/wp-content/uploads/2023/07/PETG_V0_ENG.pdf",
+            "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](3) 23 ± 1 33 ± 2 ISO 179-1",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "Prusament PETG V0"

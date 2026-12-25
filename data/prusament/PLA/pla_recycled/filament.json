@@ -8,6 +8,9 @@
   "max_print_temperature": 220,
   "min_bed_temperature": 40,
   "max_bed_temperature": 60,
+  "max_print_speed": 200,
+  "min_fan_speed": 100,
+  "max_fan_speed": 100,
   "data_sheet_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
   "sustainability": {
     "recycled_content": {
@@ -41,5 +44,192 @@
         "notes": "LCA by Ing. Marie Tichá in SimaPro 9.3.0.2. The source gives the reduction 'from 5.76 kg to 2.47 kg' without saying per kg of filament or naming the baseline product, so the declared unit is unknown."
       }
     ]
-  }
+  },
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 55,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Heat Deflection Temperature (0,45 MPa) [°C] 55 ISO 75",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 53,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Heat Deflection Temperature (1,80 MPa) [°C] 53 ISO 75",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 54,
+      "plus_minus": 1,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Tensile Yield Strength Filament [MPa] 54 ± 1 ISO 527",
+      "retrieved": "2026-12-18",
+      "notes": "Measured on the filament itself, not on a printed test piece."
+    },
+    {
+      "property": "yield_strength",
+      "direction": "XY",
+      "value": 49,
+      "plus_minus": 4,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 49.0 ± 4.0 55.0 ± 2.0 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "XZ",
+      "value": 55.0,
+      "plus_minus": 2.0,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 49.0 ± 4.0 55.0 ± 2.0 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 2.1,
+      "plus_minus": 0.1,
+      "unit": "GPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 2.1 ± 0.1 2.3 ± 0.1 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XZ",
+      "value": 2.3,
+      "plus_minus": 0.1,
+      "unit": "GPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 2.1 ± 0.1 2.3 ± 0.1 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 82,
+      "plus_minus": 2,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 82.0 ± 2.0 87.0 ± 2.0 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XZ",
+      "value": 87.0,
+      "plus_minus": 2.0,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 82.0 ± 2.0 87.0 ± 2.0 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 3.1,
+      "plus_minus": 0.1,
+      "unit": "GPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 3.1 ± 0.1 3.0 ± 0.1 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XZ",
+      "value": 3.0,
+      "plus_minus": 0.1,
+      "unit": "GPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 3.1 ± 0.1 3.0 ± 0.1 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 14,
+      "plus_minus": 2,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](4) 14.0 ± 2.0 13.0 ± 1.0 ISO 179-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XZ",
+      "value": 13.0,
+      "plus_minus": 1.0,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2021/12/7_PLA-Recycled_Prusament_TDS_2021_V4.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](4) 14.0 ± 2.0 13.0 ± 1.0 ISO 179-1",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

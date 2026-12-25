@@ -8,5 +8,195 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 70,
   "max_bed_temperature": 90,
-  "data_sheet_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf"
+  "max_print_speed": 200,
+  "min_fan_speed": 50,
+  "max_fan_speed": 50,
+  "data_sheet_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 94,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Heat Deflection Temperature (0.45 MPa) [°C] 94 ISO 75",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 86,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Heat Deflection Temperature (1.80 MPa) [°C] 86 ISO 75",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 49,
+      "plus_minus": 1,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Tensile Yield Strength for Filament [MPa] 49 ± 1 ISO 527",
+      "retrieved": "2026-12-18",
+      "notes": "Measured on the filament itself, not on a printed test piece."
+    },
+    {
+      "property": "yield_strength",
+      "direction": "XY",
+      "value": 35,
+      "plus_minus": 4,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 35 ± 4 39 ± 6 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "XZ",
+      "value": 39,
+      "plus_minus": 6,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method Tensile Yield Strength [MPa] 35 ± 4 39 ± 6 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 1.9,
+      "plus_minus": 0.2,
+      "unit": "GPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 1.9 ± 0.2 2.1 ± 0.2 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XZ",
+      "value": 2.1,
+      "plus_minus": 0.2,
+      "unit": "GPa",
+      "standard": "ISO 527-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Tensile Modulus [GPa] 1.9 ± 0.2 2.1 ± 0.2 ISO 527-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 59,
+      "plus_minus": 1,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 59 ± 1 70 ± 2 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XZ",
+      "value": 70,
+      "plus_minus": 2,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Strength [MPa] 59 ± 1 70 ± 2 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2.8,
+      "plus_minus": 0.1,
+      "unit": "GPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 2.8 ± 0.1 2.8 ± 0.2 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XZ",
+      "value": 2.8,
+      "plus_minus": 0.2,
+      "unit": "GPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Flexural Modulus [GPa] 2.8 ± 0.1 2.8 ± 0.2 ISO 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 22,
+      "plus_minus": 2,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](3) 22 ± 2 19 ± 3 ISO 179-1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XZ",
+      "value": 19,
+      "plus_minus": 3,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://prusament.com/wp-content/uploads/2023/03/TDS_Prusament-PETG-Tungsten-75_EN-1.pdf",
+      "source_quote": "Property\\Print Direction Horizontal Vertical xz Method … Impact Strength Charpy [kJ/m2](3) 22 ± 2 19 ± 3 ISO 179-1",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
