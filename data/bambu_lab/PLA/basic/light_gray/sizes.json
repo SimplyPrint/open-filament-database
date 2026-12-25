@@ -5,12 +5,27 @@
     "diameter": 1.75,
     "spool_refill": true,
     "container_material": "refill",
-    "ean": "6975337039082",
+    "gtin": "6975337039082",
     "article_number": "10104",
+    "discontinued": false,
     "purchase_links": [
       {
         "store_id": "bblstore",
-        "url": "https://us.store.bambulab.com/collections/pla/products/pla-basic-filament?variant=42844628975752"
+        "url": "https://store.bambulab.com/collections/pla/products/pla-basic-filament?variant=42844628975752"
+      }
+    ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "gtin": "850076167417",
+    "article_number": "10104",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "bblstore",
+        "url": "https://store.bambulab.com/products/pla-basic-filament?id=49299256148316"
       }
     ]
   }
