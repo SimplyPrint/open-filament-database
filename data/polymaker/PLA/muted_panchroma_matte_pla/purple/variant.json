@@ -7,6 +7,7 @@
     "#7C5577"
   ],
   "transmission_distance": 0.6,
+  "transmission_distance": 0.6,
   "traits": {
     "matte": true,
     "bio_based": true
