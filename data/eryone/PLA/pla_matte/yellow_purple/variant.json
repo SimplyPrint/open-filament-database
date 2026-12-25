@@ -1,0 +1,9 @@
+{
+  "id": "yellow_purple",
+  "name": "Yellow & Purple",
+  "color_hex": [
+    "#FFFB00",
+    "#61177C"
+  ],
+  "discontinued": false
+}

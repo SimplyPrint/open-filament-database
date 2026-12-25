@@ -1,0 +1,21 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "plastic",
+    "empty_spool_weight": 187,
+    "spool_core_diameter": 100,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "amazon_de",
+        "url": "https://amazon.de/ERYONE-Filament-gewickeltes-Bedienen-Kartonspule/dp/B08JGPMNQ5"
+      }
+    ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "discontinued": false
+  }
+]
