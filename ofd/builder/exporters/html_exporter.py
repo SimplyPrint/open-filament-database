@@ -247,9 +247,8 @@ def export_html(
     if templates_dir:
         template_path = Path(templates_dir) / "index.html"
     else:
-        # Default: look for templates/ relative to project root
-        project_root = Path(__file__).parent.parent.parent
-        template_path = project_root / "templates" / "index.html"
+        # Default: templates/ lives in ofd/builder next to the exporters package
+        template_path = Path(__file__).parent.parent / "templates" / "index.html"
 
     if not template_path.exists():
         print(f"  Warning: Template not found at {template_path}, skipping HTML export")
@@ -273,7 +272,8 @@ def export_html(
     if config_dir:
         config_path = Path(config_dir)
     else:
-        project_root = Path(__file__).parent.parent.parent
+        # Default: styles live in the repository-root config/ directory
+        project_root = Path(__file__).parent.parent.parent.parent
         config_path = project_root / "config"
 
     # Copy adwaita.css (base Adwaita theme)
