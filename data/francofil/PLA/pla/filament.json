@@ -95,6 +95,20 @@
       "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
       "source_quote": "2,6 KJ/m²Choc Charpy (entaillé) -Charpy Impact Strength (notched)",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 53,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2023/12/Fiche-technique-PLA.pdf",
+      "source_quote": "53 MPAContrainte d’élasticité à la traction - tensile yield strength",
+      "retrieved": "2026-12-24"
     }
   ]
 }

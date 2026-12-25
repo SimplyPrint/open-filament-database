@@ -81,6 +81,20 @@
       "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
       "source_quote": "8,1 kJ/m²Choc Charpy (entaillé) -Charpy Impact Strength (notched)",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 6.34,
+      "unit": "MPa",
+      "standard": "ISO 527-2/1B",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://francofil.fr/wp-content/uploads/2025/10/Fiche-technique-TPE-88A.pdf",
+      "source_quote": "ISO 527-2/1B6,34 MPaContrainte d’élasticité à la traction - tensile yield strength",
+      "retrieved": "2026-12-18"
     }
   ]
 }
