@@ -13,6 +13,7 @@
   "max_print_speed": 40,
   "min_fan_speed": 50,
   "max_fan_speed": 50,
+  "dry_temperature": 150,
   "data_sheet_url": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/09/53ee8f5e-tds_prusament_pei-1010_en.pdf",
   "mechanical": [
     {
