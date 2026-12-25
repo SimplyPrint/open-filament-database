@@ -11,6 +11,7 @@
     "max_chamber_temperature": 60,
     "dry_temperature": 85,
     "dry_time": 8,
+    "enclosure": "recommended",
     "min_nozzle_diameter": 0.4,
     "enclosure": "recommended",
     "traits": {
