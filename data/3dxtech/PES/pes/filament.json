@@ -8,5 +8,62 @@
   "max_print_temperature": 390,
   "min_bed_temperature": 140,
   "max_bed_temperature": 160,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/THERMAX_PES_TDS_v1.0.pdf?v=1739974182"
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/THERMAX_PES_TDS_v1.0.pdf?v=1739974182",
+  "mechanical": [
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 86,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/THERMAX_PES_TDS_v1.0.pdf?v=1739974182",
+      "source_quote": "Tensile Strength, Yield ISO 527 MPa 86",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2640,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/THERMAX_PES_TDS_v1.0.pdf?v=1739974182",
+      "source_quote": "Tensile Modulus ISO 527 MPa 2640",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 86,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/THERMAX_PES_TDS_v1.0.pdf?v=1739974182",
+      "source_quote": "Flexural Strength ISO 178 MPa 86",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2370,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/THERMAX_PES_TDS_v1.0.pdf?v=1739974182",
+      "source_quote": "Flexural Modulus ISO 178 MPa 2370",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 205,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/THERMAX_PES_TDS_v1.0.pdf?v=1739974182",
+      "source_quote": "Deflection Temperature at 1.80 MPa (260psi) ISO 75 °C 205",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
