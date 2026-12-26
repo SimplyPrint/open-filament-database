@@ -17,5 +17,17 @@
   "traits": {
     "abrasive": true,
     "contains_carbon_fiber": true
+  },
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFLPAxz3",
+      "id": "OFryjl35",
+      "profile_name": "Elegoo ASA-CF"
+    },
+    "elegooslicer": {
+      "generic_id": "GFB98",
+      "id": "EASAB00",
+      "profile_name": "Elegoo ASA-CF"
+    }
   }
 }

@@ -15,5 +15,17 @@
   "min_nozzle_diameter": 0.2,
   "traits": {
     "high_flow": true
+  },
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFYPdQJh",
+      "id": "OFlP3KWq",
+      "profile_name": "Elegoo PETG HF"
+    },
+    "elegooslicer": {
+      "generic_id": "GFG99",
+      "id": "EPETGB00",
+      "profile_name": "Elegoo PETG HF"
+    }
   }
 }
