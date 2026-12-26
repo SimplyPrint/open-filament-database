@@ -8,5 +8,91 @@
   "max_print_temperature": 390,
   "min_bed_temperature": 120,
   "max_bed_temperature": 160,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/FIBREX_GF30_ULTEM_PEI_v1.pdf?v=1723992647"
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/FIBREX_GF30_ULTEM_PEI_v1.pdf?v=1723992647",
+  "mechanical": [
+    {
+      "property": "yield_strength",
+      "direction": "XY",
+      "value": 145,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/FIBREX_GF30_ULTEM_PEI_v1.pdf?v=1723992647",
+      "source_quote": "Tensile Strength, Yield ISO 527 MPa 145",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 8790,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/FIBREX_GF30_ULTEM_PEI_v1.pdf?v=1723992647",
+      "source_quote": "Tensile Modulus ISO 527 MPa 8790",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 2,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/FIBREX_GF30_ULTEM_PEI_v1.pdf?v=1723992647",
+      "source_quote": "Tensile Elongation ISO 527 % 2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 178,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/FIBREX_GF30_ULTEM_PEI_v1.pdf?v=1723992647",
+      "source_quote": "Flexural Strength ISO 178 MPa 178",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 8560,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/FIBREX_GF30_ULTEM_PEI_v1.pdf?v=1723992647",
+      "source_quote": "Flexural Modulus ISO 178 MPa 8560",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "XY",
+      "value": 212,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/FIBREX_GF30_ULTEM_PEI_v1.pdf?v=1723992647",
+      "source_quote": "Deflection Temperature at 0.45 MPa (66psi) ISO 75 °C 212",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

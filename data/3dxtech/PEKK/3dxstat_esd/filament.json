@@ -8,5 +8,91 @@
   "max_print_temperature": 400,
   "min_bed_temperature": 120,
   "max_bed_temperature": 160,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXSTAT_ESD_PEKK_TDS.pdf?v=1723942764"
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXSTAT_ESD_PEKK_TDS.pdf?v=1723942764",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 109,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXSTAT_ESD_PEKK_TDS.pdf?v=1723942764",
+      "source_quote": "T ensile Strength, Break ISO 527 MPa 109",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 3300,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXSTAT_ESD_PEKK_TDS.pdf?v=1723942764",
+      "source_quote": "T ensile Modulus ISO 527 MPa 3300",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 4,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXSTAT_ESD_PEKK_TDS.pdf?v=1723942764",
+      "source_quote": "T ensile Elongation, Break ISO 527 % 4",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 135,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXSTAT_ESD_PEKK_TDS.pdf?v=1723942764",
+      "source_quote": "Flexural Strength ISO 178 MPa 135",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 3100,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXSTAT_ESD_PEKK_TDS.pdf?v=1723942764",
+      "source_quote": "Flexural Modulus ISO 178 MPa 3100",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "XY",
+      "value": 185,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXSTAT_ESD_PEKK_TDS.pdf?v=1723942764",
+      "source_quote": "Deflection T emperature at 0.45 MPa (66psi) ISO 75 °C 185",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

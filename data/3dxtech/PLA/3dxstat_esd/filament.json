@@ -8,5 +8,105 @@
   "max_print_temperature": 250,
   "min_bed_temperature": 40,
   "max_bed_temperature": 70,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXTECH_TDS_-_ESD-PLA_v1.0.pdf?v=1761064896"
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXTECH_TDS_-_ESD-PLA_v1.0.pdf?v=1761064896",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 23,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXTECH_TDS_-_ESD-PLA_v1.0.pdf?v=1761064896",
+      "source_quote": "Tensile Strength ASTM D638 Vertical MPa 23",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 2.5,
+      "unit": "GPa",
+      "standard": "ASTM D638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXTECH_TDS_-_ESD-PLA_v1.0.pdf?v=1761064896",
+      "source_quote": "Tensile Modulus ASTM D638 GPa 2.5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 41,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXTECH_TDS_-_ESD-PLA_v1.0.pdf?v=1761064896",
+      "source_quote": "Tensile Strength ASTM D638 Flat MPa 41",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 3.1,
+      "unit": "GPa",
+      "standard": "ASTM D638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXTECH_TDS_-_ESD-PLA_v1.0.pdf?v=1761064896",
+      "source_quote": "Tensile Modulus ASTM D638 GPa 3.1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 51.4,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXTECH_TDS_-_ESD-PLA_v1.0.pdf?v=1761064896",
+      "source_quote": "Flexural Strength ASTM D790 Edge MPa 51.4",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2.8,
+      "unit": "GPa",
+      "standard": "ASTM D790",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXTECH_TDS_-_ESD-PLA_v1.0.pdf?v=1761064896",
+      "source_quote": "Flexural Modulus ASTM D790 GPa 2.8",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 8.21,
+      "unit": "kJ/m2",
+      "standard": "ASTM D256",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXTECH_TDS_-_ESD-PLA_v1.0.pdf?v=1761064896",
+      "source_quote": "Izod Impact, Unnotched ASTM D256 Flat KJ/m² 8.21",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
