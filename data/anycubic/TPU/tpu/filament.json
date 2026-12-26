@@ -9,8 +9,95 @@
     "max_print_temperature": 230,
     "min_bed_temperature": 50,
     "max_bed_temperature": 60,
+    "min_print_speed": 50,
+    "max_print_speed": 150,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_TPU_V3.0.pdf?v=1757560611",
     "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/EN_SDS_TPU_Filament_CANEC25014246601_SZP25-029821_-Final.pdf?v=1757560593",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 34.4,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_TPU_V3.0.pdf?v=1757560611",
+            "source_quote": "Tensile Strength / MPa (X-Y) ISO 527 MPa 34.4",
+            "retrieved": "2026-12-25"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 18.5,
+            "unit": "MPa",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_TPU_V3.0.pdf?v=1757560611",
+            "source_quote": "Tensile Strength / MPa (Z) 18.5",
+            "retrieved": "2026-12-25"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 50.2,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_TPU_V3.0.pdf?v=1757560611",
+            "source_quote": "Young's Modulus / MPa (X-Y) ISO 527 MPa 50.2",
+            "retrieved": "2026-12-25"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 697,
+            "unit": "%",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_TPU_V3.0.pdf?v=1757560611",
+            "source_quote": "Elongation at Break / % (X-Y) ISO 527 % 697",
+            "retrieved": "2026-12-25"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 4.26,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_TPU_V3.0.pdf?v=1757560611",
+            "source_quote": "Bending Strength / MPa (X-Y) ISO 178 MPa 4.26",
+            "retrieved": "2026-12-25"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 87.6,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_TPU_V3.0.pdf?v=1757560611",
+            "source_quote": "Bending Modulus / MPa (X-Y) ISO 178 MPa 87.6",
+            "retrieved": "2026-12-25"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFgbpcy9",
