@@ -3,7 +3,8 @@
   "name": "Steampunk",
   "color_hex": [
     "#000000",
-    "#FF0000"
+    "#FF0000",
+    "#FFD700"
   ],
   "discontinued": false,
   "traits": {

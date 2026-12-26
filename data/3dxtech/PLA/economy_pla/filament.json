@@ -8,5 +8,91 @@
   "max_print_temperature": 220,
   "min_bed_temperature": 23,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/UN_PLA_ECONOMY_TDS_v1.0.pdf?v=1736526205"
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/UN_PLA_ECONOMY_TDS_v1.0.pdf?v=1736526205",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 56,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/UN_PLA_ECONOMY_TDS_v1.0.pdf?v=1736526205",
+      "source_quote": "Tensile Strength, Break ISO 527 MPa 56",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 2865,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/UN_PLA_ECONOMY_TDS_v1.0.pdf?v=1736526205",
+      "source_quote": "Tensile Modulus ISO 527 MPa 2865",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 8,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/UN_PLA_ECONOMY_TDS_v1.0.pdf?v=1736526205",
+      "source_quote": "Tensile Elongation, Break ISO 527 % 8",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 115,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/UN_PLA_ECONOMY_TDS_v1.0.pdf?v=1736526205",
+      "source_quote": "Flexural Strength ISO 178 MPa 115",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 3185,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/UN_PLA_ECONOMY_TDS_v1.0.pdf?v=1736526205",
+      "source_quote": "Flexural Modulus ISO 178 MPa 3185",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "XY",
+      "value": 80,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/UN_PLA_ECONOMY_TDS_v1.0.pdf?v=1736526205",
+      "source_quote": "Deflection Temperature at 0.45 MPa (66psi) ISO 75 °C 80",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
