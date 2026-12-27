@@ -47,7 +47,7 @@ def test_help_formatter_metavars():
     parser = argparse.ArgumentParser(prog="ofd", formatter_class=cli.CommandHelpFormatter)
     parser.add_argument("mode", choices=["a", "b"])
     parser.add_argument("sha", metavar="SHA")
-    parser.add_argument("pair", metavar=("A", "B"), nargs=2)
+    parser.add_argument("--pair", metavar=("A", "B"), nargs=2)
     parser.add_argument("plain")
 
     help_text = parser.format_help()
