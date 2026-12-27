@@ -1,0 +1,17 @@
+{
+  "id": "pla_fluoro",
+  "name": "PLA Fluro",
+  "diameter_tolerance": 0.02,
+  "density": 1.24,
+  "min_print_temperature": 190,
+  "max_print_temperature": 230,
+  "min_bed_temperature": 25,
+  "max_bed_temperature": 60,
+  "min_print_speed": 30,
+  "max_print_speed": 70,
+  "safety_sheet_url": "https://60a99bedadae98078522-a9b6cded92292ef3bace063619038eb1.ssl.cf2.rackcdn.com/documents_sds_other_polymaker_pla_msds_042825.pdf",
+  "discontinued": false,
+  "traits": {
+    "glow": true
+  }
+}
