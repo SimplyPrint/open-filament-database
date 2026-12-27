@@ -5,8 +5,10 @@
     "article_number": "16103",
     "purchase_links": [
       {
-        "store_id": "bblstore",
-        "url": "https://mx.store.bambulab.com/products/pla-lite?id=774492196912037901"
+        "store_id": "beehive",
+        "url": "https://www.beehive.com.br/produtos/bambu-pla-lite-white-com-carretel-reutilizavel-bambu1/",
+        "ships_from": "BR",
+        "ships_to": "BR"
       }
     ]
   }
