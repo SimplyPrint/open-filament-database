@@ -8,6 +8,8 @@
     "max_print_temperature": 230,
     "min_bed_temperature": 35,
     "max_bed_temperature": 45,
+    "min_chamber_temperature": 25,
+    "max_chamber_temperature": 45,
     "max_volumetric_speed": 21,
     "min_fan_speed": 100,
     "max_fan_speed": 100,
@@ -15,6 +17,229 @@
     "dry_time": 8,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
     "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Metal_MSDS.pdf",
+    "mechanical": [
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 62,
+            "unit": "°C",
+            "standard": "ISO 306, GB/T 1633",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Vicar Softening Temperature ISO 306, GB/T 1633 62 ° C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_18",
+            "direction": "unknown",
+            "value": 58,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Heat Deflection Temperature ISO 75 1.8 MPa 58 ° C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 62,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Heat Deflection Temperature ISO 75 0.45 MPa 62 ° C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 2010,
+            "plus_minus": 220,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Young's Modulus (X-Y) ISO 527, GB/T 1040 2010 ± 220 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "Z",
+            "value": 1710,
+            "plus_minus": 150,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Young's Modulus (Z) ISO 527, GB/T 1040 1710 ± 150 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 34,
+            "plus_minus": 4,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Tensile Strength (X-Y) ISO 527, GB/T 1040 34 ± 4 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 31,
+            "plus_minus": 3,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Tensile Strength (Z) ISO 527, GB/T 1040 31 ± 3 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 14.7,
+            "plus_minus": 1.5,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Breaking Elongation Rate (X-Y) ISO 527, GB/T 1040 14.7 ± 1.5 %",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 4.5,
+            "plus_minus": 1.3,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Breaking Elongation Rate (Z) ISO 527, GB/T 1040 4.5 ± 1.3 %",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 2290,
+            "plus_minus": 210,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Bending Modulus (X-Y) ISO 178, GB/T 9341 2290 ± 210 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "Z",
+            "value": 2150,
+            "plus_minus": 180,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Bending Modulus (Z) ISO 178, GB/T 9341 2150 ± 180 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 66,
+            "plus_minus": 3,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Bending Strength (X-Y) ISO 178, GB/T 9341 66 ± 3 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "Z",
+            "value": 51,
+            "plus_minus": 5,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Bending Strength (Z) ISO 178, GB/T 9341 51 ± 5 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "Z",
+            "value": 16.8,
+            "plus_minus": 1.2,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Metal_Technical_Data_Sheet.pdf?v=1695182427",
+            "source_quote": "Impact Strength (Z) ISO 179, GB/T 1043 16.8 ± 1.2 kJ/m²",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "bambustudio": {
             "generic_id": "GFL99",

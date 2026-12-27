@@ -8,10 +8,219 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 35,
   "max_bed_temperature": 45,
+  "min_chamber_temperature": 25,
+  "max_chamber_temperature": 45,
   "min_fan_speed": 100,
   "max_fan_speed": 100,
   "dry_temperature": 55,
   "dry_time": 8,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
-  "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_MSDS.pdf"
+  "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_MSDS.pdf",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 57,
+      "unit": "°C",
+      "standard": "ISO 306, GB/T 1633",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Vicar Softening Temperature ISO 306, GB/T 1633 57 ° C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 54,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Heat Deflection Temperature ISO 75 1.8 MPa 54 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 57,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Heat Deflection Temperature ISO 75 0.45 MPa 57 ° C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 2580,
+      "plus_minus": 150,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Young's Modulus (X-Y) ISO 527, GB/T 1040 2580 ± 150 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 1980,
+      "plus_minus": 100,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Young's Modulus (Z) ISO 527, GB/T 1040 1980 ± 100 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 36,
+      "plus_minus": 2,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Tensile Strength (X-Y) ISO 527, GB/T 1040 36 ± 2 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 32,
+      "plus_minus": 5,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Tensile Strength (Z) ISO 527, GB/T 1040 32 ± 5 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 15.2,
+      "plus_minus": 0.5,
+      "unit": "%",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Breaking Elongation Rate (X-Y) ISO 527, GB/T 1040 15.2 ± 0.5%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 8.3,
+      "plus_minus": 0.3,
+      "unit": "%",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Breaking Elongation Rate (Z) ISO 527, GB/T 1040 8.3 ± 0.3%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2270,
+      "plus_minus": 60,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Bending Modulus (X-Y) ISO 178, GB/T 9341 2270 ± 60 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "Z",
+      "value": 1990,
+      "plus_minus": 50,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Bending Modulus (Z) ISO 178, GB/T 9341 1990 ± 50 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 73,
+      "plus_minus": 3,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Bending Strength (X-Y) ISO 178, GB/T 9341 73 ± 3 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "Z",
+      "value": 68,
+      "plus_minus": 5,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Bending Strength (Z) ISO 178, GB/T 9341 68 ± 5 MPa",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
