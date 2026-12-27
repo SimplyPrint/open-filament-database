@@ -1,0 +1,15 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "article_number": "16103",
+    "purchase_links": [
+      {
+        "store_id": "beehive",
+        "url": "https://www.beehive.com.br/produtos/bambu-pla-lite-white-com-carretel-reutilizavel-bambu1/",
+        "ships_from": "BR",
+        "ships_to": "BR"
+      }
+    ]
+  }
+]
