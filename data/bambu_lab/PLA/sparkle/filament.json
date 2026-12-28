@@ -8,6 +8,8 @@
     "max_print_temperature": 230,
     "min_bed_temperature": 35,
     "max_bed_temperature": 45,
+    "min_chamber_temperature": 25,
+    "max_chamber_temperature": 45,
     "max_volumetric_speed": 12,
     "min_fan_speed": 100,
     "max_fan_speed": 100,
@@ -15,6 +17,223 @@
     "dry_time": 8,
     "data_sheet_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
     "safety_sheet_url": "https://cdn.shopifycdn.net/s/files/1/0617/5798/0835/files/Bambu_PLA_Sparkle_MSDS.pdf?v=1696924498",
+    "mechanical": [
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 57,
+            "unit": "°C",
+            "standard": "ISO306,GB/T1633",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "VicarSoftening Temperature ISO306,GB/T1633 57°C",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "heat_deflection_18",
+            "direction": "unknown",
+            "value": 53,
+            "unit": "°C",
+            "standard": "ISO75",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "HeatDeflectionTemperature ISO75 1.8MPa 53°C",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 55,
+            "unit": "°C",
+            "standard": "ISO75",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "HeatDeflectionTemperature ISO750.45MPa 55°C",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 1940,
+            "plus_minus": 230,
+            "unit": "MPa",
+            "standard": "ISO527,GB/T1040",
+            "condition": "dry",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "Young's Modulus(X-Y) ISO527,GB/T1040 1940± 230MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "Z",
+            "value": 1660,
+            "plus_minus": 210,
+            "unit": "MPa",
+            "standard": "ISO527,GB/T1040",
+            "condition": "dry",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "Young'sModulus (Z) ISO527,GB/T1040 1660± 210MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 39,
+            "plus_minus": 3,
+            "unit": "MPa",
+            "standard": "ISO527,GB/T1040",
+            "condition": "dry",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "TensileStrength(X-Y) ISO527,GB/T1040 39±3 MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 32,
+            "plus_minus": 2,
+            "unit": "MPa",
+            "standard": "ISO527,GB/T1040",
+            "condition": "dry",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "TensileStrength(Z) ISO527,GB/T1040 32±2 MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 11.7,
+            "plus_minus": 0.7,
+            "unit": "%",
+            "standard": "ISO527,GB/T1040",
+            "condition": "dry",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "BreakingElongationRate(X-Y) ISO527,GB/T1040 11.7±0.7%",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 6.8,
+            "plus_minus": 0.6,
+            "unit": "%",
+            "standard": "ISO527,GB/T1040",
+            "condition": "dry",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "BreakingElongationRate (Z) ISO527,GB/T1040 6.8± 0.6%",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 2350,
+            "plus_minus": 140,
+            "unit": "MPa",
+            "standard": "ISO178,GB/T9341",
+            "condition": "dry",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "BendingModulus(X-Y) ISO178,GB/T9341 2350± 140MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 75,
+            "plus_minus": 4,
+            "unit": "MPa",
+            "standard": "ISO178,GB/T9341",
+            "condition": "dry",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "BendingStrength(X-Y) ISO178,GB/T9341 75±4 MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "Z",
+            "value": 51,
+            "plus_minus": 2,
+            "unit": "MPa",
+            "standard": "ISO178,GB/T9341",
+            "condition": "dry",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "BendingStrength(Z) ISO178,GB/T9341 51±2 MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "Z",
+            "value": 10.3,
+            "plus_minus": 0.7,
+            "unit": "kJ/m2",
+            "standard": "ISO179,GB/T1043",
+            "condition": "dry",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopifycdn.net/s/files/1/0584/7236/6216/files/Bambu_PLA_Sparkle-Technical_Data_Sheet.pdf",
+            "source_quote": "ImpactStrength (Z) ISO179,GB/T1043 10.3± 0.7kJ/m²",
+            "retrieved": "2026-12-26"
+        }
+    ],
     "slicer_settings": {
         "bambustudio": {
             "generic_id": "GFL99",

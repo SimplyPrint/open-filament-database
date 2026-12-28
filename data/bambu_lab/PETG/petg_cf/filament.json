@@ -8,6 +8,8 @@
     "max_print_temperature": 270,
     "min_bed_temperature": 65,
     "max_bed_temperature": 75,
+    "min_chamber_temperature": 35,
+    "max_chamber_temperature": 50,
     "max_volumetric_speed": 11.5,
     "min_fan_speed": 5,
     "max_fan_speed": 40,

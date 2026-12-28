@@ -8,6 +8,8 @@
     "max_print_temperature": 260,
     "min_bed_temperature": 65,
     "max_bed_temperature": 75,
+    "min_chamber_temperature": 35,
+    "max_chamber_temperature": 50,
     "max_volumetric_speed": 21,
     "min_fan_speed": 20,
     "max_fan_speed": 40,
@@ -15,6 +17,229 @@
     "dry_time": 8,
     "data_sheet_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
     "safety_sheet_url": "https://store.bblcdn.com/84de0227cd6c44389be1dfccb5280dcb.pdf",
+    "mechanical": [
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 70,
+            "unit": "°C",
+            "standard": "ISO 306, GB/T 1633",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Vicar Softening Temperature ISO 306, GB/T 1633 70 °C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_18",
+            "direction": "unknown",
+            "value": 62,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Heat Deflection Temperature ISO 75 1.8 MPa 62 °C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 69,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Heat Deflection Temperature ISO 75 0.45 MPa 69 °C",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 1810,
+            "plus_minus": 190,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Young's Modulus (X-Y) ISO 527, GB/T 1040 1810 ± 190 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "Z",
+            "value": 1540,
+            "plus_minus": 130,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Young's Modulus (Z) ISO 527, GB/T 1040 1540 ± 130 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 34,
+            "plus_minus": 4,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Tensile Strength (X-Y) ISO 527, GB/T 1040 34 ± 4 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 23,
+            "plus_minus": 4,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Tensile Strength (Z) ISO 527, GB/T 1040 23 ± 4 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 8.6,
+            "plus_minus": 1.2,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Breaking Elongation Rate (X-Y) ISO 527, GB/T 1040 8.6 ± 1.2 %",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 5.1,
+            "plus_minus": 0.8,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Breaking Elongation Rate (Z) ISO 527, GB/T 1040 5.1 ± 0.8 %",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 2050,
+            "plus_minus": 120,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Bending Modulus (X-Y) ISO 178, GB/T 9341 2050 ± 120 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "Z",
+            "value": 1810,
+            "plus_minus": 140,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Bending Modulus (Z) ISO 178, GB/T 9341 1810 ± 140 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 64,
+            "plus_minus": 3,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Bending Strength (X-Y) ISO 178, GB/T 9341 64 ± 3 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "Z",
+            "value": 48,
+            "plus_minus": 4,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Bending Strength (Z) ISO 178, GB/T 9341 48 ± 4 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "Z",
+            "value": 10.6,
+            "plus_minus": 1.2,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Impact Strength (Z) ISO 179，GB/T 1043 10.6 ± 1.2 kJ/m²",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "bambustudio": {
             "generic_id": "GFG99",

@@ -9,6 +9,8 @@
     "max_print_temperature": 240,
     "min_bed_temperature": 30,
     "max_bed_temperature": 35,
+    "min_chamber_temperature": 25,
+    "max_chamber_temperature": 45,
     "max_volumetric_speed": 18,
     "min_fan_speed": 20,
     "max_fan_speed": 40,
@@ -16,6 +18,118 @@
     "dry_time": 8,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_TPU_for_AMS_Technical_Data_Sheet.pdf?v=1730944629",
     "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_TPU_for_AMS_MSDS.pdf?v=1730944633",
+    "mechanical": [
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 1190,
+            "plus_minus": 0.4,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 70 °C for 12 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_TPU_for_AMS_Technical_Data_Sheet.pdf?v=1730944629",
+            "source_quote": "Young's Modulus (X-Y) ISO 527, GB/T 1040 1190 ± 0.4 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "Z",
+            "value": 600,
+            "plus_minus": 0.5,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 70 °C for 12 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_TPU_for_AMS_Technical_Data_Sheet.pdf?v=1730944629",
+            "source_quote": "Young's Modulus (Z) ISO 527, GB/T 1040 600 ± 0.5 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 22.4,
+            "plus_minus": 0.6,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 70 °C for 12 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_TPU_for_AMS_Technical_Data_Sheet.pdf?v=1730944629",
+            "source_quote": "Tensile Strength (X-Y) ISO 527, GB/T 1040 22.4 ± 0.6 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 11.2,
+            "plus_minus": 0.5,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 70 °C for 12 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_TPU_for_AMS_Technical_Data_Sheet.pdf?v=1730944629",
+            "source_quote": "Tensile Strength (Z) ISO 527, GB/T 1040 11.2 ± 0.5 MPa",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 31,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 70 °C for 12 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_TPU_for_AMS_Technical_Data_Sheet.pdf?v=1730944629",
+            "source_quote": "Breaking Elongation Rate (Z) ISO 527, GB/T 1040 31%",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XY",
+            "value": 124.3,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 70 °C for 12 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_TPU_for_AMS_Technical_Data_Sheet.pdf?v=1730944629",
+            "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 124.3 kJ/m²",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "Z",
+            "value": 9.6,
+            "plus_minus": 0.3,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 70 °C for 12 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_TPU_for_AMS_Technical_Data_Sheet.pdf?v=1730944629",
+            "source_quote": "Impact Strength (Z) ISO 179, GB/T 1043 9.6 ± 0.3 kJ/m²",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "bambustudio": {
             "generic_id": "GFU99",
