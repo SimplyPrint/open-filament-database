@@ -1,4 +1,5 @@
 {
+  "uuid": "1bee14d8-059c-4bbd-bccd-dd174404ba9f",
   "material": "PETG",
   "material_class": "FFF",
   "default_max_dry_temperature": 70,
@@ -11,9 +12,9 @@
       "profile_name": "Silk Rainbow"
     },
     "generic": {
-      "bed_temp": 60,
       "first_layer_bed_temp": 70,
       "first_layer_nozzle_temp": 250,
+      "bed_temp": 60,
       "nozzle_temp": 230
     }
   }
