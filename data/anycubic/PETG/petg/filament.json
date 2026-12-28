@@ -9,8 +9,116 @@
     "max_print_temperature": 250,
     "min_bed_temperature": 60,
     "max_bed_temperature": 70,
+    "min_print_speed": 50,
+    "max_print_speed": 250,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
     "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/EN_SDS_PETG_Filament_CANEC25014244301_SZP25-029821_-Final.pdf?v=1757583970",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 52,
+            "plus_minus": 1,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "source_quote": "Tensile Strength / MPa (X-Y) ISO 527 MPa 52±1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 31,
+            "plus_minus": 3,
+            "unit": "MPa",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "source_quote": "Tensile Strength / MPa (Z) 31±3",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 1850,
+            "plus_minus": 100,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "source_quote": "Young's Modulus / MPa (X-Y) ISO 527 MPa 1850±100",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 13,
+            "plus_minus": 1,
+            "unit": "%",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "source_quote": "Elongation at Break / % (X-Y) ISO 527 % 13±1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 80,
+            "plus_minus": 2,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "source_quote": "Bending Strength / MPa (X-Y) ISO 178 MPa 80±2",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 2000,
+            "plus_minus": 50,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "source_quote": "Bending Modulus / MPa (X-Y) ISO 178 MPa 2000±50",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XY",
+            "value": 45,
+            "plus_minus": 2,
+            "unit": "kJ/m2",
+            "standard": "ISO 179",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",
+            "source_quote": "Izod Impact Strength (kJ/m²) (X-Y) ISO 179 kJ/m2 45±2",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFYPdQJh",

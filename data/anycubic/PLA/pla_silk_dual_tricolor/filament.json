@@ -9,6 +9,114 @@
   "max_print_temperature": 240,
   "min_bed_temperature": 55,
   "max_bed_temperature": 65,
+  "min_print_speed": 50,
+  "max_print_speed": 250,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_silk_V3.0.pdf?v=1757561075",
-  "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/EN_SDS_PLA_Silk_Filament_CANEC25014243401_SZP25-029821_-Final.pdf?v=1757561038"
+  "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/EN_SDS_PLA_Silk_Filament_CANEC25014243401_SZP25-029821_-Final.pdf?v=1757561038",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 37,
+      "plus_minus": 4,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_silk_V3.0.pdf?v=1757561075",
+      "source_quote": "Tensile Strength / MPa (X-Y) ISO 527 MPa 37±4",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 12,
+      "plus_minus": 4,
+      "unit": "MPa",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_silk_V3.0.pdf?v=1757561075",
+      "source_quote": "Tensile Strength / MPa (Z) 12±4",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 2000,
+      "plus_minus": 200,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_silk_V3.0.pdf?v=1757561075",
+      "source_quote": "Young's Modulus / MPa (X-Y) ISO 527 MPa 2000±200",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 28,
+      "plus_minus": 5,
+      "unit": "%",
+      "standard": "ISO 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_silk_V3.0.pdf?v=1757561075",
+      "source_quote": "Elongation at Break / % (X-Y) ISO 527 % 28±5",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 66,
+      "plus_minus": 4,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_silk_V3.0.pdf?v=1757561075",
+      "source_quote": "Bending Strength / MPa (X-Y) ISO 178 MPa 66±4",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2400,
+      "plus_minus": 160,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_silk_V3.0.pdf?v=1757561075",
+      "source_quote": "Bending Modulus / MPa (X-Y) ISO 178 MPa 2400±160",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 20,
+      "plus_minus": 2,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_silk_V3.0.pdf?v=1757561075",
+      "source_quote": "Izod Impact Strength (kJ/m²) (X-Y) ISO 179 kJ/m2 20±2",
+      "retrieved": "2026-12-20"
+    }
+  ]
 }

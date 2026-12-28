@@ -9,7 +9,115 @@
     "max_print_temperature": 230,
     "min_bed_temperature": 50,
     "max_bed_temperature": 60,
+    "min_print_speed": 40,
+    "max_print_speed": 250,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_PLA_Metal_V3.0.pdf?v=1758525990",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 34,
+            "plus_minus": 4,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_PLA_Metal_V3.0.pdf?v=1758525990",
+            "source_quote": "Tensile Strength / MPa (X-Y) ISO 527 MPa 34±4",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 25,
+            "plus_minus": 2,
+            "unit": "MPa",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_PLA_Metal_V3.0.pdf?v=1758525990",
+            "source_quote": "Tensile Strength / MPa (Z) 25±2",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 1900,
+            "plus_minus": 100,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_PLA_Metal_V3.0.pdf?v=1758525990",
+            "source_quote": "Young's Modulus / MPa (X-Y) ISO 527 MPa 1900±100",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 11,
+            "plus_minus": 1,
+            "unit": "%",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_PLA_Metal_V3.0.pdf?v=1758525990",
+            "source_quote": "Elongation at Break / % (X-Y) ISO 527 % 11±1",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 61,
+            "plus_minus": 3,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_PLA_Metal_V3.0.pdf?v=1758525990",
+            "source_quote": "Bending Strength / MPa (X-Y) ISO 178 MPa 61±3",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 2100,
+            "plus_minus": 100,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_PLA_Metal_V3.0.pdf?v=1758525990",
+            "source_quote": "Bending Modulus / MPa (X-Y) ISO 178 MPa 2100±100",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XY",
+            "value": 52,
+            "plus_minus": 3,
+            "unit": "kJ/m2",
+            "standard": "ISO 179",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_PLA_Metal_V3.0.pdf?v=1758525990",
+            "source_quote": "Izod Impact Strength (kJ/m²) (X-Y) ISO 179 kJ/m2 52±3",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFDSrzZ8",

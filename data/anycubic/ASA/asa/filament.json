@@ -9,8 +9,109 @@
     "max_print_temperature": 275,
     "min_bed_temperature": 80,
     "max_bed_temperature": 100,
+    "min_print_speed": 50,
+    "max_print_speed": 100,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_ASA_V3.0.pdf?v=1758535865",
     "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/EN_SDS_ASA_Filament_CANEC25014247401_SZP25-029821_-Final_d747c524-53c9-4132-9349-cbfc0771079c.pdf?v=1758535819",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 41,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_ASA_V3.0.pdf?v=1758535865",
+            "source_quote": "Tensile Strength / MPa (X-Y) ISO 527 MPa 41",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 24,
+            "unit": "MPa",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_ASA_V3.0.pdf?v=1758535865",
+            "source_quote": "Tensile Strength / MPa (Z) 24",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 2220,
+            "unit": "MPa",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_ASA_V3.0.pdf?v=1758535865",
+            "source_quote": "Young's Modulus / MPa (X-Y) ISO 527 MPa 2220",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 15,
+            "unit": "%",
+            "standard": "ISO 527",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_ASA_V3.0.pdf?v=1758535865",
+            "source_quote": "Elongation at Break / % (X-Y) ISO 527 % 15",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 62,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_ASA_V3.0.pdf?v=1758535865",
+            "source_quote": "Bending Strength / MPa (X-Y) ISO 178 MPa 62",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 1845,
+            "unit": "MPa",
+            "standard": "ISO 178",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_ASA_V3.0.pdf?v=1758535865",
+            "source_quote": "Bending Modulus / MPa (X-Y) ISO 178 MPa 1845",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XY",
+            "value": 36,
+            "unit": "kJ/m2",
+            "standard": "ISO 179",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0245/5519/2380/files/ANYCUBIC_TDS_ASA_V3.0.pdf?v=1758535865",
+            "source_quote": "Izod Impact Strength (kJ/m²) (X-Y) ISO 179 kJ/m2 36",
+            "retrieved": "2026-12-18"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFLPAxz3",
