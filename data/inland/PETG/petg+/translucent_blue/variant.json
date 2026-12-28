@@ -1,0 +1,9 @@
+{
+  "id": "translucent_blue",
+  "name": "Translucent Blue",
+  "color_hex": "#0F4FA8",
+  "discontinued": false,
+  "traits": {
+    "translucent": true
+  }
+}
