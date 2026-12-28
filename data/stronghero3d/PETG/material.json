@@ -1,0 +1,20 @@
+{
+  "material": "PETG",
+  "material_class": "FFF",
+  "default_max_dry_temperature": 70,
+  "default_slicer_settings": {
+    "crealityprint": {
+      "bed_temp": 65,
+      "first_layer_bed_temp": 70,
+      "first_layer_nozzle_temp": 250,
+      "nozzle_temp": 230,
+      "profile_name": "Silk Rainbow"
+    },
+    "generic": {
+      "bed_temp": 60,
+      "first_layer_bed_temp": 70,
+      "first_layer_nozzle_temp": 250,
+      "nozzle_temp": 230
+    }
+  }
+}
