@@ -8,5 +8,203 @@
   "max_print_temperature": 220,
   "min_bed_temperature": 45,
   "max_bed_temperature": 65,
-  "data_sheet_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf"
+  "dry_temperature": 55,
+  "data_sheet_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "MPa",
+      "standard": "GB/T 1040",
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Tensile strength GB/T 1040 60 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 5.2,
+      "unit": "%",
+      "standard": "GB/T 1040",
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Elongation at break GB/T 1040 5.2%",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 95,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Flexural strength GB/T 9341 95 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 3422,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Flexural modulus GB/T 9341 3422 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 8.4,
+      "unit": "kJ/m2",
+      "standard": "GB/T 1843",
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "IZOD Impact strength GB/T 1843 8.4 kJ/m2",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 57,
+      "unit": "MPa",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Tensile strength (XY axis) GB/T 1040 57 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 5.1,
+      "unit": "%",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Elongation at break (XY axis) GB/T 1040 5.1%",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 30,
+      "unit": "MPa",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Tensile strength (Z axis) GB/T 1040 30 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 2.9,
+      "unit": "%",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Elongation at break (Z axis) GB/T 1040 2.9%",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 93,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Flexural strength (XY axis) GB/T 9341 93 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 3240,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Flexural modulus (XY axis) GB/T 9341 3240 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "Z",
+      "value": 50,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Flexural strength (Z axis) GB/T 9341 50 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "Z",
+      "value": 2679,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "Flexural modulus (Z axis) GB/T 9341 2679 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 15.2,
+      "unit": "kJ/m2",
+      "standard": "GB/T 1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "IZOD Impact strength (XY axis) GB/T 1843 15.2 kJ/m2",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "Z",
+      "value": 2.1,
+      "unit": "kJ/m2",
+      "standard": "GB/T 1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Metal/PLA-Metal-TDS-V2.pdf",
+      "source_quote": "IZOD Impact strength (Z axis) GB/T 1843 2.1 kJ/m2",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

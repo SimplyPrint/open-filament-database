@@ -8,5 +8,77 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 45,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Silk_Rainbow/eSUN_PLA-Silk_Rainbow_Filament_TDS_V4.0.pdf"
+  "data_sheet_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Silk_Rainbow/eSUN_PLA-Silk_Rainbow_Filament_TDS_V4.0.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 11.1,
+      "unit": "MPa",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Silk_Rainbow/eSUN_PLA-Silk_Rainbow_Filament_TDS_V4.0.pdf",
+      "source_quote": "Tensile Strength GB/T 1040 11.1 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 3.05,
+      "unit": "%",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Silk_Rainbow/eSUN_PLA-Silk_Rainbow_Filament_TDS_V4.0.pdf",
+      "source_quote": "Elongation at Break GB/T 1040 3.05 %",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 75.34,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Silk_Rainbow/eSUN_PLA-Silk_Rainbow_Filament_TDS_V4.0.pdf",
+      "source_quote": "Flexural Strength GB/T 9341 75.34 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2023,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Silk_Rainbow/eSUN_PLA-Silk_Rainbow_Filament_TDS_V4.0.pdf",
+      "source_quote": "Flexural Modulus GB/T 9341 2023 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 4.58,
+      "unit": "kJ/m2",
+      "standard": "GB/T 1843",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-Silk_Rainbow/eSUN_PLA-Silk_Rainbow_Filament_TDS_V4.0.pdf",
+      "source_quote": "IZOD Impact Strength GB/T 1843 4.58 kJ/m 2",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }
