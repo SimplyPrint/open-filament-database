@@ -8,5 +8,93 @@
   "max_print_temperature": 280,
   "min_bed_temperature": 30,
   "max_bed_temperature": 50,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_Nylon_PA6_66_Filament_Technical_Data_Sheet_TDS.pdf"
+  "min_print_speed": 50,
+  "max_print_speed": 150,
+  "min_fan_speed": 100,
+  "max_fan_speed": 100,
+  "dry_temperature": 80,
+  "dry_time": 48,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_Nylon_PA6_66_Filament_Technical_Data_Sheet_TDS.pdf",
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 123,
+      "unit": "°C",
+      "standard": "ISO75",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_Nylon_PA6_66_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Heat Deflection Temperature at 0.45 MPa ISO75 123°C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 79,
+      "unit": "MPa",
+      "standard": "ISO527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_Nylon_PA6_66_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Tensile Strength ISO527/2 79 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 32,
+      "unit": "%",
+      "standard": "ISO527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_Nylon_PA6_66_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Elongation at Break ISO527/2 32%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 1825,
+      "unit": "MPa",
+      "standard": "ISO527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_Nylon_PA6_66_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Young’s Modulus ISO527/2 1825 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 103,
+      "unit": "MPa",
+      "standard": "ISO178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_Nylon_PA6_66_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Flexural Strength ISO178 103 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2397,
+      "unit": "MPa",
+      "standard": "ISO178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_Nylon_PA6_66_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Flexural Modulus ISO178 2397 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 6.63,
+      "unit": "kJ/m2",
+      "standard": "ISO180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_Nylon_PA6_66_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Izod Impact, Notched (X-Y, 23 °C) ISO180 6.63 KJ/m²",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

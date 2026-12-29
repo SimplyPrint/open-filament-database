@@ -8,5 +8,77 @@
   "max_print_temperature": 280,
   "min_bed_temperature": 90,
   "max_bed_temperature": 100,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS-GF10_Filament_Technical_Data_Sheet_TDS.pdf"
+  "min_fan_speed": 100,
+  "max_fan_speed": 100,
+  "dry_temperature": 110,
+  "dry_time": 4,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS-GF10_Filament_Technical_Data_Sheet_TDS.pdf",
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 104,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS-GF10_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Heat Deflection Temperature at 0.45 MPa ISO 75 104 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 54,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS-GF10_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Tensile Strength ISO 527/2 54 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 10,
+      "unit": "%",
+      "standard": "ISO 527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS-GF10_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Elongation at Break ISO 527/2 10%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 90,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS-GF10_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Flexural Strength ISO 178 90 Mpa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 3490,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS-GF10_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Flexural Modulus ISO 178 3490 Mpa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 6.7,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS-GF10_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Izod Impact, Notched ISO 180 6.7KJ/m²",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

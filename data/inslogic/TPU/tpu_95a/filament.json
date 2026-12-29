@@ -8,5 +8,77 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 50,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU_95A_Filament_Technical_Data_Sheet_TDS.pdf"
+  "min_fan_speed": 100,
+  "max_fan_speed": 100,
+  "dry_temperature": 50,
+  "dry_time": 4,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU_95A_Filament_Technical_Data_Sheet_TDS.pdf",
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 53,
+      "unit": "°C",
+      "standard": "ISO75",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU_95A_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Heat Deflection Temperature at 0.45 MPa ISO75 53 °C",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 36.1,
+      "unit": "MPa",
+      "standard": "ISO527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU_95A_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Tensile Strength ISO527/2 36.10 MPa",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 1050,
+      "unit": "%",
+      "standard": "ISO527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU_95A_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Elongation at Break ISO527/2 1050%",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 51.2,
+      "unit": "MPa",
+      "standard": "ISO527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU_95A_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Young’s Modulus ISO527/2 51.20 MPa",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 4.47,
+      "unit": "MPa",
+      "standard": "ISO178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU_95A_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Flexural Strength ISO178 4.47 MPa",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 89.3,
+      "unit": "MPa",
+      "standard": "ISO178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU_95A_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Flexural Modulus ISO178 89.30 MPa",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }

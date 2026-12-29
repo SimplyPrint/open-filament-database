@@ -8,5 +8,77 @@
   "max_print_temperature": 280,
   "min_bed_temperature": 60,
   "max_bed_temperature": 70,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_PA12-CF_Filament_Technical_Data_Sheet_TDS.pdf"
+  "min_fan_speed": 70,
+  "max_fan_speed": 70,
+  "dry_temperature": 90,
+  "dry_time": 12,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_PA12-CF_Filament_Technical_Data_Sheet_TDS.pdf",
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 177,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_PA12-CF_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Heat Deflection Temperature at 0.45 MPa ISO 75 177 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 103,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_PA12-CF_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Tensile Strength ISO 527/2 103 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 12.8,
+      "unit": "%",
+      "standard": "ISO 527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_PA12-CF_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Elongation at Break ISO 527/2 12.8%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 162,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_PA12-CF_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Flexural Strength ISO 178 162 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 5468,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_PA12-CF_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Flexural Modulus ISO 178 5468 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 13.2,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_PA12-CF_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Izod Impact, Notched ISO 180 13.2 KJ/m²",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
