@@ -8,7 +8,79 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 60,
   "max_bed_temperature": 80,
+  "min_print_speed": 25,
+  "max_print_speed": 100,
+  "dry_temperature": 65,
+  "dry_time": 12,
   "data_sheet_url": "https://www.formfutura.com/web/content/263077?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/263073?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 40,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/263077?download=true",
+      "source_quote": "Tensile strength at yield (5mm/min) 40 MPa ISO 527",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 25,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/263077?download=true",
+      "source_quote": "Tensile strength at break (5mm/min) 25 MPa ISO 527",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 40,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/263077?download=true",
+      "source_quote": "Tensile elongation at break (5mm/min) 40% ISO 527",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2350,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/263077?download=true",
+      "source_quote": "Elastic modulus (1mm/min) 2350 MPa ISO 527",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 3,
+      "unit": "kJ/m2",
+      "standard": "ISO 179-1",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/263077?download=true",
+      "source_quote": "Izod Notched Impact Strength (23°C) 3 kJ/m2 ISO 179-1eA",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 70,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/263077?download=true",
+      "source_quote": "Vicat softening temperature 70°C ISO 306",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }

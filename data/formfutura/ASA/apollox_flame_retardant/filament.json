@@ -8,8 +8,79 @@
   "max_print_temperature": 280,
   "min_bed_temperature": 90,
   "max_bed_temperature": 110,
+  "min_print_speed": 25,
+  "max_print_speed": 200,
+  "enclosure": "recommended",
   "min_nozzle_diameter": 0.15,
   "data_sheet_url": "https://www.formfutura.com/web/content/256472?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256471?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 42,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256472?download=true",
+      "source_quote": "Tensile strength at yield (23°C, 50mm/min, 3.2mm) 42 MPa ASTM D638",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 1800,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256472?download=true",
+      "source_quote": "Tensile modulus (23°C, 50mm/min, 3.2mm) 1800 MPa ASTM D638",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 64,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256472?download=true",
+      "source_quote": "Flexural strength (23°C, 15mm/min, 3.2mm) 64 MPa ASTM D790",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 1900,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256472?download=true",
+      "source_quote": "Flexural modulus (23°C, 15mm/min, 3.2mm) 1900 MPa ASTM D790",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 435,
+      "unit": "J/m",
+      "standard": "ASTM D256",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256472?download=true",
+      "source_quote": "Notched Izod impact strength (3.2mm, 23°C) 435 J/m ASTM D256",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 90,
+      "unit": "°C",
+      "standard": "ASTM D1525",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256472?download=true",
+      "source_quote": "VICAT (50N, 50°C/h) 90°C ASTM D1525",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

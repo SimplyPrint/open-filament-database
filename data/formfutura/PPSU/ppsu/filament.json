@@ -7,5 +7,51 @@
   "min_print_temperature": 360,
   "max_print_temperature": 400,
   "min_bed_temperature": 120,
-  "data_sheet_url": "https://www.formfutura.com/web/content/256605?download=true"
+  "data_sheet_url": "https://www.formfutura.com/web/content/256605?download=true",
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2340,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256605?download=true",
+      "source_quote": "Tensile modulus (3.18mm) 2340 MPa ASTM D638",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 69.6,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256605?download=true",
+      "source_quote": "Tensile strength (3.18mm) 69.6 MPa ASTM D638",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2410,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256605?download=true",
+      "source_quote": "Flexural Modulus (3.18mm) 2410 MPa ASTM D790",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 690,
+      "unit": "J/m",
+      "standard": "ASTM D256",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256605?download=true",
+      "source_quote": "Notched Izod Impact Streng th (3.18mm) 690 J/m ASTM D256",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

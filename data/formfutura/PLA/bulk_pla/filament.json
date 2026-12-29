@@ -8,8 +8,34 @@
   "max_print_temperature": 225,
   "min_bed_temperature": 50,
   "max_bed_temperature": 60,
+  "min_print_speed": 25,
+  "max_print_speed": 200,
   "min_nozzle_diameter": 0.2,
   "data_sheet_url": "https://www.formfutura.com/web/content/273966?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/328196?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 47,
+      "unit": "MPa",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/273966?download=true",
+      "source_quote": "Tensile strength 47 MPa ASTM D882",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3400,
+      "unit": "MPa",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/273966?download=true",
+      "source_quote": "Tensile modulus 3400 MPa ASTM D882",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

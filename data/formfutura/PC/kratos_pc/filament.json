@@ -13,5 +13,18 @@
   "enclosure": "recommended",
   "data_sheet_url": "https://www.formfutura.com/web/content/256573?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256574?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 150,
+      "unit": "°C",
+      "standard": "ASTM D 1525",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256573?download=true",
+      "source_quote": "Vicat softening temperature 150°C ASTM D 1525",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }

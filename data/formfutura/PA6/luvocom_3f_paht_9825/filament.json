@@ -10,5 +10,40 @@
   "max_bed_temperature": 70,
   "data_sheet_url": "https://www.formfutura.com/web/content/256549?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256550?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 85,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256549?download=true",
+      "source_quote": "Tensile Strength zM ISO 527 MPTS ISO 3167 A MPa 85",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3.4,
+      "unit": "GPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256549?download=true",
+      "source_quote": "Modulus of Elasticity Et ISO 527 MPTS ISO 3167 A GPa 3,4",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 90,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256549?download=true",
+      "source_quote": "Heat Distortion Temp. HDT A ISO 75 MPTS ISO 3167 A °C 90",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }

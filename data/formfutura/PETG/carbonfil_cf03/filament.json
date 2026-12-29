@@ -10,5 +10,50 @@
   "max_bed_temperature": 85,
   "data_sheet_url": "https://www.formfutura.com/web/content/256494?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256495?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3515,
+      "unit": "MPa",
+      "standard": "ISO 527-2",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256494?download=true",
+      "source_quote": "Tensile modulus 3515 MPa ISO 527-2",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 44,
+      "unit": "MPa",
+      "standard": "ISO 527-2",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256494?download=true",
+      "source_quote": "Tensile strength at break 44 MPa ISO 527-2",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 5.5,
+      "unit": "%",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256494?download=true",
+      "source_quote": "Tensile elongation 5.5% -",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 4.6,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256494?download=true",
+      "source_quote": "Izod impact strength (notched) 4.6 kJ/m2 ISO 180",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }

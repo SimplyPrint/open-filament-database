@@ -8,7 +8,76 @@
   "max_print_temperature": 265,
   "min_bed_temperature": 90,
   "max_bed_temperature": 110,
+  "enclosure": "not_needed",
   "data_sheet_url": "https://www.formfutura.com/web/content/256467?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256465?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 7580,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256467?download=true",
+      "source_quote": "Elastic tensile modulus 7580 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 79,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256467?download=true",
+      "source_quote": "Tensile strength (23°C, 50mm/min) 79 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 1.8,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256467?download=true",
+      "source_quote": "Elongation at break (23°C, 50mm/min) 1,8% ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 101.6,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256467?download=true",
+      "source_quote": "VICAT softening point 101.6°C ISO 306",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 100.5,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256467?download=true",
+      "source_quote": "Heat deflection temperature (HDT) @ 66 psi 100.5°C ISO 75",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 95,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256467?download=true",
+      "source_quote": "Heat deflection temperature (HDT) @ 264psi 95°C ISO 75",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

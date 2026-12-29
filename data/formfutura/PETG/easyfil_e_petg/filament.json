@@ -10,5 +10,39 @@
   "max_bed_temperature": 90,
   "data_sheet_url": "https://www.formfutura.com/web/content/281456?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256516?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 25,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/281456?download=true",
+      "source_quote": "Tensile Stress at Yield 25 MPa ASTM D638",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2980,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/281456?download=true",
+      "source_quote": "Tensile Modulus 2980 Mpa ASTM D638",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 78,
+      "unit": "°C",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/281456?download=true",
+      "source_quote": "Vicat Softening Temperature 78°C",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }
