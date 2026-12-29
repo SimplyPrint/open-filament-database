@@ -9,5 +9,84 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 40,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://siraya.tech/pages/fibreheart-tpu-gf-filament-tds"
+  "min_print_speed": 30,
+  "max_print_speed": 100,
+  "data_sheet_url": "https://siraya.tech/pages/fibreheart-tpu-gf-filament-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 32,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-tpu-gf-filament-tds",
+      "source_quote": "tensile stress at break x-y (mpa) 32 astm d638",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 445,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-tpu-gf-filament-tds",
+      "source_quote": "young's modulus x-y (mpa) 445 astm d638",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 80,
+      "unit": "%",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-tpu-gf-filament-tds",
+      "source_quote": "elongation at break x-y (%) 80 astm d638",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 15,
+      "unit": "MPa",
+      "standard": "iso 178",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-tpu-gf-filament-tds",
+      "source_quote": "bending strength (mpa) 15 iso 178",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 450,
+      "unit": "MPa",
+      "standard": "iso 178",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-tpu-gf-filament-tds",
+      "source_quote": "bending modulus (mpa) 450 iso 178",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 157.3,
+      "unit": "°C",
+      "standard": "iso 306",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-tpu-gf-filament-tds",
+      "source_quote": "vicat softening temperature (°c) 157.3 iso 306",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

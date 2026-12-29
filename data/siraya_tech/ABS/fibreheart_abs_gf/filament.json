@@ -8,5 +8,83 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 100,
   "max_bed_temperature": 110,
-  "data_sheet_url": "https://siraya.tech/pages/fibreheart-abs-gf-filament-tds"
+  "min_print_speed": 30,
+  "max_print_speed": 120,
+  "min_fan_speed": 0,
+  "max_fan_speed": 30,
+  "dry_temperature": 65,
+  "data_sheet_url": "https://siraya.tech/pages/fibreheart-abs-gf-filament-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 44,
+      "plus_minus": 3,
+      "unit": "MPa",
+      "standard": "iso 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-gf-filament-tds",
+      "source_quote": "tensile stress at break (mpa) 44± 3.0 iso 527 tested on x/y axis",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2350,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-gf-filament-tds",
+      "source_quote": "young's modulus (mpa) 2350 astm d638",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 3,
+      "unit": "%",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-gf-filament-tds",
+      "source_quote": "elongation at break(%) 3 astm d638 tested on x/y axis",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 66.4,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-gf-filament-tds",
+      "source_quote": "bending strength (mpa) 66.4",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2705,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-gf-filament-tds",
+      "source_quote": "bending modulus (mpa) 2705",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 106,
+      "unit": "°C",
+      "standard": "iso 306",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-gf-filament-tds",
+      "source_quote": "vicat softening temperature°c 106 iso 306",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }

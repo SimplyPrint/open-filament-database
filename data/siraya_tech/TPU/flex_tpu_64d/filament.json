@@ -9,5 +9,55 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 45,
   "max_bed_temperature": 45,
-  "data_sheet_url": "https://siraya.tech/pages/flex-tpu-64d-filament-tds"
+  "min_print_speed": 30,
+  "max_print_speed": 80,
+  "min_fan_speed": 70,
+  "max_fan_speed": 100,
+  "data_sheet_url": "https://siraya.tech/pages/flex-tpu-64d-filament-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 39,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/flex-tpu-64d-filament-tds",
+      "source_quote": "tensile stress at break (mpa) 39 astm d638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 392,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/flex-tpu-64d-filament-tds",
+      "source_quote": "young's modulus (mpa) 392 astm d638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 395,
+      "unit": "%",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/flex-tpu-64d-filament-tds",
+      "source_quote": "elongation at break(%) 395 astm d638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 133,
+      "unit": "°C",
+      "standard": "iso 306",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/flex-tpu-64d-filament-tds",
+      "source_quote": "vicat softening temperature (°c) 133 iso 306",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

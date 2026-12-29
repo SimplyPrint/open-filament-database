@@ -9,5 +9,58 @@
   "max_print_temperature": 225,
   "min_bed_temperature": 20,
   "max_bed_temperature": 50,
-  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-flex-tpu-85a-tds"
+  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-flex-tpu-85a-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 24,
+      "plus_minus": 3,
+      "unit": "MPa",
+      "standard": "iso 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-flex-tpu-85a-tds",
+      "source_quote": "tensile stress at break (mpa) 24± 3.0 mpa iso 527 tested on x/y axis",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 13,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-flex-tpu-85a-tds",
+      "source_quote": "young's modulus (mpa) 13 astm d638",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 580,
+      "unit": "%",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-flex-tpu-85a-tds",
+      "source_quote": "elongation at break(%) 580 astm d638 tested on x/y axis",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 76,
+      "unit": "°C",
+      "standard": "iso 306",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-flex-tpu-85a-tds",
+      "source_quote": "vicat softening temperature°c 76 iso 306",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }

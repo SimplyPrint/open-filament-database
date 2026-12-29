@@ -8,5 +8,128 @@
   "max_print_temperature": 280,
   "min_bed_temperature": 100,
   "max_bed_temperature": 110,
-  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds"
+  "min_chamber_temperature": 60,
+  "max_chamber_temperature": 80,
+  "min_print_speed": 30,
+  "max_print_speed": 200,
+  "min_fan_speed": 0,
+  "max_fan_speed": 20,
+  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 49.9,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds",
+      "source_quote": "tensile stress at break (mpa) 49.9 astm d638 tested on x/y axis",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 4810,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds",
+      "source_quote": "young's modulus (mpa) 4810 astm d638 tested on x/y axis",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 1.5,
+      "unit": "%",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds",
+      "source_quote": "elongation at break(%) 1.5 astm d638 tested on x/y axis",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 8.2,
+      "unit": "kJ/m2",
+      "standard": "astm d6110",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds",
+      "source_quote": "charpy impact strength (kj/m^2) 8.2 astm d6110 tested on x/y axis",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 81.1,
+      "unit": "MPa",
+      "standard": "astm d790",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds",
+      "source_quote": "bending strength (mpa) 81.1 astm d790 tested on x/y axis",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 4450,
+      "unit": "MPa",
+      "standard": "astm d790",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds",
+      "source_quote": "bending modulus (mpa) 4450 astm d790 tested on x/y axis",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 99,
+      "unit": "°C",
+      "standard": "iso 306",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds",
+      "source_quote": "vicat softening temperature (°c) 99 iso 306",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 84,
+      "unit": "°C",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds",
+      "source_quote": "hdt (°c) 84 method a 1.80 mpa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 91,
+      "unit": "°C",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds",
+      "source_quote": "hdt (°c) 91 method b 0.45 mpa",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

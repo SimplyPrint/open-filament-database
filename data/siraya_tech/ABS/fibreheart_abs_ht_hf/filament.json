@@ -8,5 +8,66 @@
   "max_print_temperature": 260,
   "min_bed_temperature": 100,
   "max_bed_temperature": 110,
-  "data_sheet_url": "https://siraya.tech/pages/fibreheart-abs-ht-hf-high-temp-filament-tds"
+  "min_chamber_temperature": 50,
+  "max_chamber_temperature": 70,
+  "min_print_speed": 30,
+  "max_print_speed": 200,
+  "data_sheet_url": "https://siraya.tech/pages/fibreheart-abs-ht-hf-high-temp-filament-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 39,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-ht-hf-high-temp-filament-tds",
+      "source_quote": "tens ile s tress a t br eak (mpa ) 39 astm d638",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2400,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-ht-hf-high-temp-filament-tds",
+      "source_quote": "young's modulus (mpa) 2400 astm d638",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 6.5,
+      "unit": "%",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-ht-hf-high-temp-filament-tds",
+      "source_quote": "elongation at break(%) 6.5 astm d638",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 21.5,
+      "unit": "kJ/m2",
+      "standard": "iso 179",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-ht-hf-high-temp-filament-tds",
+      "source_quote": "charpy impact strength (kj/m^2) 21.5 iso 179",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 103,
+      "unit": "°C",
+      "standard": "iso 306",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-ht-hf-high-temp-filament-tds",
+      "source_quote": "vicat softening temperature°c 103 iso 306",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }
