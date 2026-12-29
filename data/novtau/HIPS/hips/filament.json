@@ -3,5 +3,6 @@
   "id": "hips",
   "name": "HIPS",
   "diameter_tolerance": 0.02,
-  "density": 1.06
+  "density": 1.06,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-hips-tds-v1.pdf"
 }

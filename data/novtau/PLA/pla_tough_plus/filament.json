@@ -4,6 +4,7 @@
   "name": "PLA Tough+",
   "diameter_tolerance": 0.02,
   "density": 1.24,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-pla-tough-plus-tds-v1.pdf",
   "slicer_settings": {
     "orcaslicer": {
       "generic_id": "OFDSrzZ8",

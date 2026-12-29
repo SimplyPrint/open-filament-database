@@ -3,5 +3,6 @@
   "id": "pom",
   "name": "POM",
   "diameter_tolerance": 0.02,
-  "density": 1.4
+  "density": 1.4,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-pom-tds-v1.pdf"
 }
