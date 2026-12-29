@@ -9,6 +9,11 @@
   "max_print_temperature": 220,
   "min_bed_temperature": 60,
   "max_bed_temperature": 60,
+  "min_print_speed": 50,
+  "max_print_speed": 200,
+  "min_fan_speed": 50,
+  "max_fan_speed": 100,
+  "dry_temperature": 50,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0685/9168/1815/files/SIDDAMENT_PLA_Carbon_Fiber_Datasheet_849917f7-6227-4b99-8c51-5e98212c774d.pdf?v=1777571314",
   "discontinued": false,
   "slicer_settings": {

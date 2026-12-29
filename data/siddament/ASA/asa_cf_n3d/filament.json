@@ -9,6 +9,27 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 100,
   "max_bed_temperature": 110,
+  "min_print_speed": 40,
+  "max_print_speed": 60,
+  "min_fan_speed": 0,
+  "max_fan_speed": 20,
+  "dry_time": 5,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0685/9168/1815/files/SIDDAMENT_NATURE3D_ASA_CF_TDS.pdf?v=1777573164",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 88,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0685/9168/1815/files/SIDDAMENT_NATURE3D_ASA_CF_TDS.pdf?v=1777573164",
+      "source_quote": "HDT @ 0.455 MPa (66 psi) ISO 75 °C 88",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

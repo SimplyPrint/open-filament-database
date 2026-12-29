@@ -9,6 +9,12 @@
   "max_print_temperature": 250,
   "min_bed_temperature": 70,
   "max_bed_temperature": 70,
+  "min_print_speed": 50,
+  "max_print_speed": 200,
+  "min_fan_speed": 50,
+  "max_fan_speed": 100,
+  "dry_temperature": 50,
+  "min_nozzle_diameter": 0.2,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0685/9168/1815/files/SIDDAMENT_PETG_Datasheet_6d5961c9-850a-4f4f-a603-9268ed02ab7b.pdf?v=1777571362",
   "discontinued": false,
   "slicer_settings": {
