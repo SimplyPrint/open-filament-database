@@ -3,6 +3,7 @@
   "id": "apple_green",
   "name": "Apple Green",
   "color_hex": "#C2E189",
+  "discontinued": false,
   "traits": {
     "matte": true
   }

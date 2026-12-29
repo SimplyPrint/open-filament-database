@@ -2,10 +2,9 @@
   "uuid": "90765063-c0d1-4b70-9c38-efee83bcd699",
   "id": "nardo_grey",
   "name": "Nardo Gray",
-  "color_hex": [
-    "#757575"
-  ],
+  "color_hex": "#757575",
   "hex_variants": [
     "#737375"
-  ]
+  ],
+  "discontinued": false
 }

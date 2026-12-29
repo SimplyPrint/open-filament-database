@@ -6,10 +6,11 @@
     "spool_refill": false,
     "gtin": "6975337032311",
     "article_number": "10300",
+    "discontinued": false,
     "purchase_links": [
       {
         "store_id": "bblstore",
-        "url": "https://us.store.bambulab.com/collections/pla/products/pla-basic-filament?variant=40475106672776"
+        "url": "https://store.bambulab.com/collections/pla/products/pla-basic-filament?variant=40475106672776"
       }
     ]
   },
@@ -19,11 +20,27 @@
     "diameter": 1.75,
     "spool_refill": true,
     "container_material": "refill",
-    "ean": "6975337030898",
+    "gtin": "6975337030898",
+    "article_number": "10300",
+    "discontinued": false,
     "purchase_links": [
       {
         "store_id": "3deksperten",
         "url": "https://3deksperten.dk/products/bambu-lab-pla-basic-orange-1-75mm-1kg-refill"
+      }
+    ]
+  },
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "refill",
+    "gtin": "0850076167660",
+    "article_number": "10300",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "bblstore",
+        "url": "https://store.bambulab.com/products/pla-basic-filament?id=42911327879387"
       }
     ]
   }
