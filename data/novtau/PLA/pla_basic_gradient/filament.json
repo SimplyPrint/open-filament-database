@@ -3,5 +3,6 @@
   "id": "pla_basic_gradient",
   "name": "PLA Basic Gradient",
   "diameter_tolerance": 0.02,
-  "density": 1.24
+  "density": 1.24,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-pla-basic-gradient-tds-v1.pdf"
 }

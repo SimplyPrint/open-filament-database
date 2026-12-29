@@ -3,5 +3,6 @@
   "id": "peba",
   "name": "PEBA",
   "diameter_tolerance": 0.02,
-  "density": 1.15
+  "density": 1.15,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-peba-tds-v1.pdf"
 }

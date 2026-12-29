@@ -4,6 +4,7 @@
   "name": "ABS-GF",
   "diameter_tolerance": 0.02,
   "density": 1.04,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-abs-gf-tds-v1.pdf",
   "slicer_settings": {
     "orcaslicer": {
       "generic_id": "OFY9muEs",

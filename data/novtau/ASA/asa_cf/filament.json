@@ -4,6 +4,7 @@
   "name": "ASA-CF",
   "diameter_tolerance": 0.02,
   "density": 1.04,
+  "data_sheet_url": "https://novtau.com/downloads/novtau-asa-cf-tds-v1.pdf",
   "slicer_settings": {
     "orcaslicer": {
       "generic_id": "OFLPAxz3",
