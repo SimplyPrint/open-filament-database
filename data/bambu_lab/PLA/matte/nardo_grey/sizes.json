@@ -5,7 +5,9 @@
     "diameter": 1.75,
     "spool_refill": true,
     "container_material": "refill",
+    "gtin": "6977252428200",
     "article_number": "11104",
+    "discontinued": false,
     "purchase_links": [
       {
         "store_id": "3deksperten",

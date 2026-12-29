@@ -3,6 +3,15 @@
     "uuid": "d5a2a8c7-e4e1-4ad5-a309-255baa35e496",
     "filament_weight": 1000,
     "diameter": 1.75,
-    "article_number": "11502"
+    "container_material": "refill",
+    "gtin": "6977252427524",
+    "article_number": "11502",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "bblstore",
+        "url": "https://store.bambulab.com/products/pla-matte?id=53926028706140"
+      }
+    ]
   }
 ]
