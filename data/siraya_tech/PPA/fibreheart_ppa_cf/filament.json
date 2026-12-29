@@ -10,6 +10,79 @@
   "max_bed_temperature": 90,
   "min_print_speed": 30,
   "max_print_speed": 120,
+  "min_fan_speed": 0,
+  "max_fan_speed": 0,
   "dry_temperature": 100,
-  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-paht-cf-ppa-based-tds"
+  "min_nozzle_diameter": 0.4,
+  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-paht-cf-ppa-based-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 95,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-paht-cf-ppa-based-tds",
+      "source_quote": "tensile stress at break (mpa) 95 … astm d638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 7800,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-paht-cf-ppa-based-tds",
+      "source_quote": "astm d638 … young's modulus (mpa) 7800",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 2,
+      "unit": "%",
+      "standard": "astm d638",
+      "specimen": {
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-paht-cf-ppa-based-tds",
+      "source_quote": "astm d638 … elongation at break(%) 2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 82.5,
+      "unit": "°C",
+      "specimen": {
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-paht-cf-ppa-based-tds",
+      "source_quote": "hdt (°c) method a 82.5 … @1.80 mpa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 84.5,
+      "unit": "°C",
+      "specimen": {
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-paht-cf-ppa-based-tds",
+      "source_quote": "hdt (°c) method b 84.5 … @0.45 mpa",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

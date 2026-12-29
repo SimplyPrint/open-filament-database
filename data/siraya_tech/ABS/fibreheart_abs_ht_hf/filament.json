@@ -12,7 +12,10 @@
   "max_chamber_temperature": 70,
   "min_print_speed": 30,
   "max_print_speed": 200,
+  "min_fan_speed": 0,
+  "max_fan_speed": 30,
   "enclosure": "required",
+  "min_nozzle_diameter": 0.2,
   "data_sheet_url": "https://siraya.tech/pages/fibreheart-abs-ht-hf-high-temp-filament-tds",
   "mechanical": [
     {

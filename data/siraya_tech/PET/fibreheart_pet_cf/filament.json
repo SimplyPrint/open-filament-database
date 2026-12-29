@@ -10,6 +10,101 @@
   "max_bed_temperature": 80,
   "min_print_speed": 30,
   "max_print_speed": 120,
+  "min_fan_speed": 0,
+  "max_fan_speed": 0,
   "dry_temperature": 90,
-  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-pet-cf-tds"
+  "min_nozzle_diameter": 0.4,
+  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-pet-cf-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 74,
+      "unit": "MPa",
+      "standard": "a stm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-pet-cf-tds",
+      "source_quote": "tensile stress at break x-y 74 mpa … a stm d638",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 35,
+      "unit": "MPa",
+      "standard": "a stm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-pet-cf-tds",
+      "source_quote": "a stm d638 … tensile stress at break z 35 mpa",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 5950,
+      "unit": "MPa",
+      "standard": "a stm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-pet-cf-tds",
+      "source_quote": "a stm d638 … young's modulus x-y 5950 mpa",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 3400,
+      "unit": "MPa",
+      "standard": "a stm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-pet-cf-tds",
+      "source_quote": "a stm d638 … young's modulus z 3400 mpa",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 2.5,
+      "unit": "%",
+      "standard": "a stm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-pet-cf-tds",
+      "source_quote": "a stm d638 … elongation at break x-y 2.5%",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 1.15,
+      "unit": "%",
+      "standard": "a stm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-pet-cf-tds",
+      "source_quote": "a stm d638 … elongation at break z 1.15%",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }

@@ -14,5 +14,6 @@
   "min_fan_speed": 100,
   "max_fan_speed": 100,
   "enclosure": "not_needed",
+  "min_nozzle_diameter": 0.4,
   "data_sheet_url": "https://siraya.tech/pages/roamr-tpu-air-hr-80a-tds"
 }

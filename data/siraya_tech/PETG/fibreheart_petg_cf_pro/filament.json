@@ -11,6 +11,7 @@
   "min_print_speed": 30,
   "max_print_speed": 300,
   "enclosure": "recommended",
+  "min_nozzle_diameter": 0.4,
   "data_sheet_url": "https://siraya.tech/pages/fibreheart-petg-cf-pro-filament-technical-data-tds",
   "mechanical": [
     {
