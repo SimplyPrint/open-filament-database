@@ -12,6 +12,7 @@
   "max_print_speed": 200,
   "dry_temperature": 70,
   "dry_time": 12,
+  "enclosure": "recommended",
   "min_nozzle_diameter": 0.2,
   "data_sheet_url": "https://www.formfutura.com/web/content/266229?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/266235?download=true",
