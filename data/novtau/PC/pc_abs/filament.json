@@ -10,5 +10,6 @@
   "max_bed_temperature": 110,
   "min_print_speed": 40,
   "max_print_speed": 160,
+  "enclosure": "recommended",
   "data_sheet_url": "https://novtau.com/downloads/novtau-pc-abs-tds-v1.pdf"
 }

@@ -12,5 +12,6 @@
   "max_print_speed": 150,
   "dry_temperature": 65,
   "dry_time": 4,
+  "enclosure": "recommended",
   "data_sheet_url": "https://novtau.com/downloads/novtau-hips-tds-v1.pdf"
 }

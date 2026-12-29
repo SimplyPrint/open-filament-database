@@ -11,5 +11,6 @@
   "max_print_speed": 200,
   "dry_temperature": 75,
   "dry_time": 6,
+  "enclosure": "recommended",
   "data_sheet_url": "https://novtau.com/downloads/novtau-pc-tds-v1.pdf"
 }
