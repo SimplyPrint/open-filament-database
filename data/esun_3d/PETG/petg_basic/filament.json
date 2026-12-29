@@ -8,7 +8,150 @@
     "max_print_temperature": 250,
     "min_bed_temperature": 70,
     "max_bed_temperature": 70,
+    "dry_temperature": 60,
     "data_sheet_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Basic/PETG_Basic_TDS.pdf",
+    "mechanical": [
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 68.41,
+            "unit": "MPa",
+            "standard": "GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Basic/PETG_Basic_TDS.pdf",
+            "source_quote": "Tensile Strength (X-Y) GB/T 1040 68.41MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 35.84,
+            "unit": "MPa",
+            "standard": "GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Basic/PETG_Basic_TDS.pdf",
+            "source_quote": "Tensile Strength (Z) GB/T 1040 35.84MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 7.56,
+            "unit": "%",
+            "standard": "GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Basic/PETG_Basic_TDS.pdf",
+            "source_quote": "Elongation at Break (X-Y) GB/T 1040 7.56%",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 3.17,
+            "unit": "%",
+            "standard": "GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Basic/PETG_Basic_TDS.pdf",
+            "source_quote": "Elongation at Break (Z) GB/T 1040 3.17%",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 100.2,
+            "unit": "MPa",
+            "standard": "GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Basic/PETG_Basic_TDS.pdf",
+            "source_quote": "Flexural Strength (X-Y) GB/T 9341 100.2MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "Z",
+            "value": 59.7,
+            "unit": "MPa",
+            "standard": "GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Basic/PETG_Basic_TDS.pdf",
+            "source_quote": "Flexural Strength (Z) GB/T 9341 59.7MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 2636.66,
+            "unit": "MPa",
+            "standard": "GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Basic/PETG_Basic_TDS.pdf",
+            "source_quote": "Flexural Modulus (X-Y) GB/T 9341 2636.66MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "Z",
+            "value": 2207.6,
+            "unit": "MPa",
+            "standard": "GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Basic/PETG_Basic_TDS.pdf",
+            "source_quote": "Flexural Modulus (Z) GB/T 9341 2207.6MPa",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XY",
+            "value": 2.28,
+            "unit": "kJ/m2",
+            "standard": "GB/T 1843",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Basic/PETG_Basic_TDS.pdf",
+            "source_quote": "IZOD Impact Strength (X-Y) GB/T 1843 2.28kJ/m2",
+            "retrieved": "2026-12-26"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "Z",
+            "value": 2.06,
+            "unit": "kJ/m2",
+            "standard": "GB/T 1843",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Basic/PETG_Basic_TDS.pdf",
+            "source_quote": "IZOD Impact Strength (Z) GB/T 1843 2.06kJ/m2",
+            "retrieved": "2026-12-26"
+        }
+    ],
     "slicer_settings": {
         "orcaslicer": {
             "generic_id": "OFYPdQJh",

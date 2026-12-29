@@ -8,5 +8,77 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 45,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-ST/eSUN_PLA-ST_Filament_TDS_V4.0_1.pdf"
+  "data_sheet_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-ST/eSUN_PLA-ST_Filament_TDS_V4.0_1.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 34.3,
+      "unit": "MPa",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-ST/eSUN_PLA-ST_Filament_TDS_V4.0_1.pdf",
+      "source_quote": "Tensile Strength GB/T 1040 34.3 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 90,
+      "unit": "%",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-ST/eSUN_PLA-ST_Filament_TDS_V4.0_1.pdf",
+      "source_quote": "Elongation at Break GB/T 1040 90 %",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 43,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-ST/eSUN_PLA-ST_Filament_TDS_V4.0_1.pdf",
+      "source_quote": "Flexural Strength GB/T 9341 43 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 1477,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-ST/eSUN_PLA-ST_Filament_TDS_V4.0_1.pdf",
+      "source_quote": "Flexural Modulus GB/T 9341 1477 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 63,
+      "unit": "kJ/m2",
+      "standard": "GB/T 1843",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PLA-ST/eSUN_PLA-ST_Filament_TDS_V4.0_1.pdf",
+      "source_quote": "IZOD Impact Strength GB/T 1843 63 kJ/m 2",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

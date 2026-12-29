@@ -8,6 +8,148 @@
   "max_print_temperature": 260,
   "min_bed_temperature": 70,
   "max_bed_temperature": 70,
+  "min_print_speed": 40,
+  "max_print_speed": 250,
+  "dry_temperature": 60,
   "data_sheet_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Matte/PETG-Matte_TDS.pdf",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 71.1,
+      "unit": "°C",
+      "standard": "GB/T 1634",
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Matte/PETG-Matte_TDS.pdf",
+      "source_quote": "Heat Distortion Temperature GB/T 1634 71.1 ℃ (0.45Mpa)",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 19.51,
+      "unit": "MPa",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Matte/PETG-Matte_TDS.pdf",
+      "source_quote": "Tensile Strength (Z) GB/T 1040 19.51 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 13.49,
+      "unit": "%",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Matte/PETG-Matte_TDS.pdf",
+      "source_quote": "Elongation at Break (X-Y) GB/T 1040 13.49 %",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 2.71,
+      "unit": "%",
+      "standard": "GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Matte/PETG-Matte_TDS.pdf",
+      "source_quote": "Elongation at Break (Z) GB/T 1040 2.71 %",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 77.1,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Matte/PETG-Matte_TDS.pdf",
+      "source_quote": "Flexural Strength (X-Y) GB/T 9341 77.1 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "Z",
+      "value": 30.1,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Matte/PETG-Matte_TDS.pdf",
+      "source_quote": "Flexural Strength (Z) GB/T 9341 30.1 Mpa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2405.17,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Matte/PETG-Matte_TDS.pdf",
+      "source_quote": "Flexural Modulus (X-Y) GB/T 9341 2405.17 MPa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "Z",
+      "value": 1757.03,
+      "unit": "MPa",
+      "standard": "GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Matte/PETG-Matte_TDS.pdf",
+      "source_quote": "Flexural Modulus (Z) GB/T 9341 1757.03 Mpa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 2.2,
+      "unit": "kJ/m2",
+      "standard": "GB/T 1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Matte/PETG-Matte_TDS.pdf",
+      "source_quote": "IZOD Impact Strength (X-Y) GB/T 1843 2.2 KJ/m²",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "Z",
+      "value": 2.29,
+      "unit": "kJ/m2",
+      "standard": "GB/T 1843",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.esun3d.com/media/esun/catalog/certification/product/PETG-Matte/PETG-Matte_TDS.pdf",
+      "source_quote": "IZOD Impact Strength (Z) GB/T 1843 2.29 KJ/m²",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }
