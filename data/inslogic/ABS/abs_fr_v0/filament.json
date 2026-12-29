@@ -8,5 +8,77 @@
   "max_print_temperature": 260,
   "min_bed_temperature": 80,
   "max_bed_temperature": 100,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS_FR_V0_Filament_Technical_Data_Sheet_TDS.pdf"
+  "dry_temperature": 50,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS_FR_V0_Filament_Technical_Data_Sheet_TDS.pdf",
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 86,
+      "unit": "°C",
+      "standard": "ISO75",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS_FR_V0_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Heat Deflection Temperature at 0.45 MPa ISO75 86 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 35,
+      "unit": "MPa",
+      "standard": "ISO527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS_FR_V0_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Tensile Strength ISO527/2 35 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 108,
+      "unit": "%",
+      "standard": "ISO527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS_FR_V0_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Elongation at Break ISO527/2 108%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 55,
+      "unit": "MPa",
+      "standard": "ISO178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS_FR_V0_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Flexural Strength ISO178 55 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2460,
+      "unit": "MPa",
+      "standard": "ISO178",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS_FR_V0_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Flexural Modulus ISO178 2460 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 13.2,
+      "unit": "kJ/m2",
+      "standard": "ISO180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_ABS_FR_V0_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Izod Impact, Notched (X - Y, 23 °C) ISO180 13.2 KJ/m²",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

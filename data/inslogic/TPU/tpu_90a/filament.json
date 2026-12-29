@@ -8,5 +8,33 @@
   "max_print_temperature": 240,
   "min_bed_temperature": 30,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU90A_Filament_Technical_Data_Sheet_TDS.pdf"
+  "min_fan_speed": 100,
+  "max_fan_speed": 100,
+  "dry_temperature": 50,
+  "dry_time": 4,
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU90A_Filament_Technical_Data_Sheet_TDS.pdf",
+  "mechanical": [
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 36,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU90A_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Heat Deflection Temperature at 0.45 MPa ISO 75 36 °C",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 30,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_TPU90A_Filament_Technical_Data_Sheet_TDS.pdf",
+      "source_quote": "Tensile Strength ISO 527/2 30 MPa",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }
