@@ -8,6 +8,8 @@
   "max_print_temperature": 280,
   "min_bed_temperature": 100,
   "max_bed_temperature": 115,
+  "min_print_speed": 50,
+  "max_print_speed": 250,
   "min_fan_speed": 0,
   "max_fan_speed": 0,
   "dry_temperature": 75,
