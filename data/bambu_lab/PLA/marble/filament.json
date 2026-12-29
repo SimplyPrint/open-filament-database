@@ -10,11 +10,13 @@
     "max_bed_temperature": 45,
     "min_chamber_temperature": 25,
     "max_chamber_temperature": 45,
+    "max_print_speed": 250,
     "max_volumetric_speed": 12,
     "min_fan_speed": 100,
     "max_fan_speed": 100,
     "dry_temperature": 55,
     "dry_time": 8,
+    "min_nozzle_diameter": 0.4,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Marble_Technical_Data_Sheet.pdf",
     "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Marble_MSDS.pdf",
     "mechanical": [
@@ -237,6 +239,38 @@
             "source_type": "primary",
             "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Marble_Technical_Data_Sheet.pdf",
             "source_quote": "Impact Strength (Z) ISO 179, GB/T 1043 6.5 ± 0.8 kJ/m²",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XY",
+            "value": 24,
+            "plus_minus": 2.5,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Marble_Technical_Data_Sheet.pdf",
+            "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 24.0 ± 2.5 kJ/m² ; 9.5 ± 2.6 kJ/m² (notched)\"",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "XY",
+            "value": 9.5,
+            "plus_minus": 2.6,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0645/5876/0155/files/Bambu_PLA_Marble_Technical_Data_Sheet.pdf",
+            "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 24.0 ± 2.5 kJ/m² ; 9.5 ± 2.6 kJ/m² (notched)\"",
             "retrieved": "2026-12-18"
         }
     ],

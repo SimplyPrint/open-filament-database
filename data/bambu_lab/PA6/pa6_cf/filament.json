@@ -10,10 +10,12 @@
     "max_bed_temperature": 100,
     "min_chamber_temperature": 45,
     "max_chamber_temperature": 60,
+    "max_print_speed": 100,
     "max_volumetric_speed": 8,
     "min_fan_speed": 10,
     "max_fan_speed": 30,
     "dry_temperature": 80,
+    "min_nozzle_diameter": 0.4,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0651/1555/4032/files/Bambu_PA6-CF_Technical_Data_Sheet-v2.pdf",
     "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0651/1555/4032/files/Bambu_PA6-CF_MSDS.pdf",
     "mechanical": [

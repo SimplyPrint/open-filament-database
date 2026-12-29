@@ -11,11 +11,13 @@
     "max_bed_temperature": 35,
     "min_chamber_temperature": 25,
     "max_chamber_temperature": 45,
+    "max_print_speed": 200,
     "max_volumetric_speed": 12,
     "min_fan_speed": 100,
     "max_fan_speed": 100,
     "dry_temperature": 70,
     "dry_time": 8,
+    "min_nozzle_diameter": 0.4,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_TPU_95A_HF_Technical_Data_Sheet.pdf?v=1700101819",
     "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/MSDS_Bambu_TPU_95A_HF.pdf?v=1705372919",
     "mechanical": [
