@@ -15,5 +15,21 @@
   "dry_time": 7,
   "enclosure": "required",
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_ASA_TDS_EN_V5.4.pdf",
-  "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_ASA_SDS_US_EN_V1.pdf?v=1640833042"
+  "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_ASA_SDS_US_EN_V1.pdf?v=1640833042",
+  "mechanical": [
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 100,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/PolyLite_ASA_TDS_EN_V5.4.pdf",
+      "source_quote": "Heat deﬂection temp. ISO 75 1.8MPa 100°C",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

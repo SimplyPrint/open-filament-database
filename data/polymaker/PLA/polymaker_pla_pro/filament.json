@@ -14,5 +14,22 @@
   "enclosure": "not_needed",
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/TDS_Polymaker_PLA_Pro_v6.0_2026-01-26_EN.pdf",
   "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/Polymaker_PLA_Pro-USA-SDS_20260122.pdf",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 51.7,
+      "plus_minus": 4.58,
+      "unit": "kJ/m2",
+      "standard": "ISO 179, GB/T 1043",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/TDS_Polymaker_PLA_Pro_v6.0_2026-01-26_EN.pdf",
+      "source_quote": "Un-notched charpy impact strength (X-Y) Un-notched charpy impact strength (Z) 51.7 ± 4.58 kJ/m/two.sups",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
