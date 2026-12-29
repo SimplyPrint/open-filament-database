@@ -8,7 +8,55 @@
   "max_print_temperature": 255,
   "min_bed_temperature": 80,
   "max_bed_temperature": 90,
+  "min_print_speed": 25,
+  "max_print_speed": 200,
   "min_nozzle_diameter": 0.2,
   "data_sheet_url": "https://www.formfutura.com/web/content/273965?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 50.2,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/273965?download=true",
+      "source_quote": "Tensile strength at yield (23°C, 50mm/min) 50,2 MPa ASTM D638",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 29,
+      "unit": "MPa",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/273965?download=true",
+      "source_quote": "Tensile strength at break (23°C, 50mm/min) 29 MPa ASTM D638",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 66.8,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/273965?download=true",
+      "source_quote": "Flexural strength 66.8 MPa ASTM D790",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 160,
+      "unit": "%",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/273965?download=true",
+      "source_quote": "Elongation at break (23°C, 50mm/min) 160% ASTM D638",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

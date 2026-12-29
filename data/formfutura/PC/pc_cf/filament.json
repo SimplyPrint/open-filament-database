@@ -8,8 +8,36 @@
   "max_print_temperature": 310,
   "min_bed_temperature": 100,
   "max_bed_temperature": 130,
+  "min_print_speed": 25,
+  "max_print_speed": 200,
+  "dry_temperature": 75,
+  "dry_time": 24,
   "min_nozzle_diameter": 0.6,
   "data_sheet_url": "https://www.formfutura.com/web/content/256547?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256548?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 76,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256547?download=true",
+      "source_quote": "Tensile strength at yield (50mm/min) 76 MPa ISO 527",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 150,
+      "unit": "°C",
+      "standard": "ASTM D 1525",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256547?download=true",
+      "source_quote": "Vicat softening temperature 150°C ASTM D 1525",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }

@@ -8,7 +8,48 @@
   "max_print_temperature": 300,
   "min_bed_temperature": 90,
   "max_bed_temperature": 110,
+  "min_print_speed": 30,
+  "max_print_speed": 70,
+  "dry_temperature": 80,
+  "dry_time": 12,
   "data_sheet_url": "https://www.formfutura.com/web/content/256575?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256576?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 55,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256575?download=true",
+      "source_quote": "Tensile strength (dry, @50 mm/min) 55 MPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 6.0,
+      "unit": "GPa",
+      "standard": "ISO 527",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256575?download=true",
+      "source_quote": "Modulus of elasticity (dry, @1 mm/min) 6 GPa ISO 527",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 90,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256575?download=true",
+      "source_quote": "HDT A 90°C ISO 75",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

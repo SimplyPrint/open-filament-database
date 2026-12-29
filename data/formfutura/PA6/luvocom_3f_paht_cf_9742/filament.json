@@ -8,7 +8,35 @@
   "max_print_temperature": 290,
   "min_bed_temperature": 60,
   "max_bed_temperature": 80,
+  "min_print_speed": 40,
+  "max_print_speed": 60,
   "data_sheet_url": "https://www.formfutura.com/web/content/256553?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256554?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 170,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256553?download=true",
+      "source_quote": "Tensile strength dry, @50 mm/min ISO 527 ISO 3167 A MPa 170",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 15.0,
+      "unit": "GPa",
+      "standard": "ISO 527",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256553?download=true",
+      "source_quote": "Tensile modulus dry, @1 mm/min ISO 527 ISO 3167 A GPa 15",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

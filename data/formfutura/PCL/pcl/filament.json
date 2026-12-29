@@ -10,5 +10,62 @@
   "max_bed_temperature": 50,
   "data_sheet_url": "https://www.formfutura.com/web/content/256489?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256490?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 350,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256489?download=true",
+      "source_quote": "Tensile modulus 350 MPa ISO 527",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 45,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256489?download=true",
+      "source_quote": "Tensile strength 45 MPa ISO 527",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 380,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256489?download=true",
+      "source_quote": "Flexural Modulus 380 MPa ISO 178",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 18,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256489?download=true",
+      "source_quote": "Flexural Strength 18 MPa ISO 178",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 8,
+      "unit": "kJ/m2",
+      "standard": "ISO 180-1",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256489?download=true",
+      "source_quote": "Notched Izod Impact Strength 8 kJ/m² ISO 180-1",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

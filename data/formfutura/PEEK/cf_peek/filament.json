@@ -8,7 +8,49 @@
   "max_print_temperature": 450,
   "min_bed_temperature": 120,
   "max_bed_temperature": 160,
+  "min_print_speed": 40,
+  "max_print_speed": 60,
   "data_sheet_url": "https://www.formfutura.com/web/content/256579?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256580?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 145,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256579?download=true",
+      "source_quote": "Tensile strength dry, @50 mm/min ISO 527 MPTS ISO 3167 A MPa 145",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 10.0,
+      "unit": "GPa",
+      "standard": "ISO 527",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256579?download=true",
+      "source_quote": "Modulus of elasticity dry, @1 mm/min ISO 527 MPTS ISO 3167 A GPa 10",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 280,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "moulded"
+      },
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256579?download=true",
+      "source_quote": "Heat distortion temperature HDT A ISO 75 molded sample °C 280",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }

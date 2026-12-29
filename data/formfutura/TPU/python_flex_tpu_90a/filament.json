@@ -9,5 +9,29 @@
   "enclosure": "recommended",
   "data_sheet_url": "https://www.formfutura.com/web/content/256619?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256620?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 35,
+      "unit": "MPa",
+      "standard": "DIN 53504",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256619?download=true",
+      "source_quote": "Tensile strength (MD) 35 MPa DIN 53504",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 500,
+      "unit": "%",
+      "standard": "DIN 53515",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256619?download=true",
+      "source_quote": "Elongation at break (MD) 500% DIN 53515",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

@@ -12,5 +12,94 @@
   "dry_time": 24,
   "data_sheet_url": "https://www.formfutura.com/web/content/256479?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256480?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 44,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256479?download=true",
+      "source_quote": "Tensile strength at yield 44 MPa ISO 527",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 46,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256479?download=true",
+      "source_quote": "Tensile strength at break 46 MPa ISO 527",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 220,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256479?download=true",
+      "source_quote": "Elongation at Break 220% ISO 527",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 60,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256479?download=true",
+      "source_quote": "Flexural Strength (15mm/min) 60 Mpa ISO 178",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 1600,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256479?download=true",
+      "source_quote": "Flexural Modulus (15mm/min) 1600 Mpa ISO 178",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 76,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256479?download=true",
+      "source_quote": "HDT (@0.455MPa) 76°C ISO 75",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 64,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256479?download=true",
+      "source_quote": "HDT (@ 1.820 Mpa) 64°C ISO 75",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 88,
+      "unit": "°C",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256479?download=true",
+      "source_quote": "Vicat softening temperature 88°C DSC",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

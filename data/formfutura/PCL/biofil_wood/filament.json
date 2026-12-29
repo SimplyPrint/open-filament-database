@@ -10,5 +10,39 @@
   "max_bed_temperature": 50,
   "min_nozzle_diameter": 0.8,
   "data_sheet_url": "https://www.formfutura.com/web/content/256491?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 15,
+      "unit": "kJ/m2",
+      "standard": "ISO 179/1",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256491?download=true",
+      "source_quote": "Charpy unnotched impact strength, 23°C 15 kJ/m2 ISO 179/1eU",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 3,
+      "unit": "kJ/m2",
+      "standard": "ISO 179/1",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256491?download=true",
+      "source_quote": "Charpy notched impact strength, 23°C 3 kJ/m2 ISO 179/1eU",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 50,
+      "unit": "°C",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256491?download=true",
+      "source_quote": "Vicat softening temperature 50°C -",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

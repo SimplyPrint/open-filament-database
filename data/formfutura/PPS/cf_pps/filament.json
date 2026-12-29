@@ -8,6 +8,58 @@
   "max_print_temperature": 345,
   "min_bed_temperature": 100,
   "max_bed_temperature": 120,
+  "min_print_speed": 40,
+  "max_print_speed": 60,
   "data_sheet_url": "https://www.formfutura.com/web/content/256586?download=true",
-  "safety_sheet_url": "https://www.formfutura.com/web/content/256587?download=true"
+  "safety_sheet_url": "https://www.formfutura.com/web/content/256587?download=true",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 120,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256586?download=true",
+      "source_quote": "Tensile strength dry, @50 mm/min ISO 527 MPTS ISO 3167 A MPa 120",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 11.0,
+      "unit": "GPa",
+      "standard": "ISO 527",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256586?download=true",
+      "source_quote": "Modulus of elasticity dry, @1 mm/min ISO 527 MPTS ISO 3167 A GPa 11",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 170,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256586?download=true",
+      "source_quote": "Flexural strength dry, @10 mm/min ISO 178 MPTS ISO 3167 A MPa 170",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 9.0,
+      "unit": "GPa",
+      "standard": "ISO 178",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256586?download=true",
+      "source_quote": "Flexural modulus dry, @2 mm/min ISO 178 MPTS ISO 3167 A GPa 9",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

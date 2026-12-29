@@ -11,5 +11,18 @@
   "min_nozzle_diameter": 0.15,
   "data_sheet_url": "https://www.formfutura.com/web/content/256142?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256141?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 18,
+      "unit": "kJ/m2",
+      "standard": "ISO 179",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256142?download=true",
+      "source_quote": "Charpy Notched @23° C (73° F) … Impact strength 18 KJ/m² ISO 179",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

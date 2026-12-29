@@ -13,5 +13,72 @@
   "enclosure": "not_needed",
   "data_sheet_url": "https://www.formfutura.com/web/content/256483?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/256484?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 55,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256483?download=true",
+      "source_quote": "Tensile strength at yield 55 MPa ISO 527",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 25,
+      "unit": "MPa",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256483?download=true",
+      "source_quote": "Tensile strength at break 25 MPa ISO 527",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 8,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256483?download=true",
+      "source_quote": "Elongation at Break 8% ISO 527",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 78,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256483?download=true",
+      "source_quote": "HDT (@0.455MPa) 78°C ISO 75",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 68,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256483?download=true",
+      "source_quote": "HDT (@ 1.820 Mpa) 68°C ISO 75",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 77,
+      "unit": "°C",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256483?download=true",
+      "source_quote": "Vicat softening temperature 77°C DSC",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

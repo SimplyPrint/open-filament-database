@@ -8,5 +8,51 @@
   "max_print_temperature": 390,
   "min_bed_temperature": 120,
   "data_sheet_url": "https://www.formfutura.com/web/content/256601?download=true",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "yield_strength",
+      "direction": "unknown",
+      "value": 84,
+      "unit": "MPa",
+      "standard": "ASTM D738",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256601?download=true",
+      "source_quote": "Tensile stress @ yield (5mm/min) 84 MPa ASTM D738",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3440,
+      "unit": "MPa",
+      "standard": "ASTM D738",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256601?download=true",
+      "source_quote": "Tensile modulus (5mm/min) 3440 MPa ASTM D738",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2920,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256601?download=true",
+      "source_quote": "Flexural modulus (1.3mm/min, 50mm span) 2920 MPa ASTM D790",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 11,
+      "unit": "kJ/m2",
+      "standard": "ISO 179/2C",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256601?download=true",
+      "source_quote": "Charpy notched impact strength, 23°C 11 kJ/m2 ISO 179/2C",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }
