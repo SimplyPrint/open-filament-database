@@ -4,5 +4,11 @@
   "name": "PEBA",
   "diameter_tolerance": 0.02,
   "density": 1.15,
+  "min_print_temperature": 225,
+  "max_print_temperature": 250,
+  "min_bed_temperature": 40,
+  "max_bed_temperature": 65,
+  "min_print_speed": 30,
+  "max_print_speed": 100,
   "data_sheet_url": "https://novtau.com/downloads/novtau-peba-tds-v1.pdf"
 }
