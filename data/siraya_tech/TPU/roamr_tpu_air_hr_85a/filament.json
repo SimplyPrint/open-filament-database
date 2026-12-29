@@ -9,5 +9,10 @@
   "max_print_temperature": 260,
   "min_bed_temperature": 35,
   "max_bed_temperature": 50,
+  "min_print_speed": 30,
+  "max_print_speed": 60,
+  "min_fan_speed": 100,
+  "max_fan_speed": 100,
+  "enclosure": "not_needed",
   "data_sheet_url": "https://siraya.tech/pages/roamr-tpu-air-hr-85a-tds"
 }

@@ -8,5 +8,79 @@
   "max_print_temperature": 270,
   "min_bed_temperature": 100,
   "max_bed_temperature": 110,
-  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-asa-gf-tds"
+  "min_chamber_temperature": 60,
+  "max_chamber_temperature": 80,
+  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-asa-gf-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 47.5,
+      "unit": "MPa",
+      "standard": "iso 527",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-asa-gf-tds",
+      "source_quote": "tensile stress at break (mpa) 47.5 iso 527 tested on x/y axis",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2993,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-asa-gf-tds",
+      "source_quote": "young's modulus (mpa) 2993 astm d638",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 3.1,
+      "unit": "%",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-asa-gf-tds",
+      "source_quote": "elongation at break(%) 3.1 astm d638 tested on x/y axis",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 81,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-asa-gf-tds",
+      "source_quote": "bending strength (mpa) 81",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2810,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-asa-gf-tds",
+      "source_quote": "bending modulus (mpa) 2810",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 105,
+      "unit": "°C",
+      "standard": "iso 306",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-asa-gf-tds",
+      "source_quote": "vicat softening temperature (°c) 105 iso 306",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }

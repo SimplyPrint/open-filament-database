@@ -9,5 +9,56 @@
   "max_print_temperature": 260,
   "min_bed_temperature": 60,
   "max_bed_temperature": 100,
-  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-rebound-peba-95a-tds"
+  "min_print_speed": 30,
+  "max_print_speed": 120,
+  "min_fan_speed": 70,
+  "max_fan_speed": 100,
+  "enclosure": "recommended",
+  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-rebound-peba-95a-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 22,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-rebound-peba-95a-tds",
+      "source_quote": "tensile stress at break 22 mpa astm d638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 85,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-rebound-peba-95a-tds",
+      "source_quote": "young's modulus 85 mpa astm d638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 780,
+      "unit": "%",
+      "standard": "astm d638",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-rebound-peba-95a-tds",
+      "source_quote": "elongation at break 780% astm d638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 92,
+      "unit": "°C",
+      "standard": "iso 306",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-rebound-peba-95a-tds",
+      "source_quote": "vicat softening temperature°c 92°c iso 306",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
