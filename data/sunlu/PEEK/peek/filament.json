@@ -8,5 +8,77 @@
   "max_print_temperature": 420,
   "min_bed_temperature": 110,
   "max_bed_temperature": 120,
-  "data_sheet_url": "https://media.sunlu.com/prod/20260413/ddb6b06d-707f-4226-9c00-cc16ef778873.pdf?filename=TDS"
+  "data_sheet_url": "https://media.sunlu.com/prod/20260413/ddb6b06d-707f-4226-9c00-cc16ef778873.pdf?filename=TDS",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 77,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260413/ddb6b06d-707f-4226-9c00-cc16ef778873.pdf?filename=TDS",
+      "source_quote": "(X-Y) Tensile Strength ISO 527/2 50 mm/min MPa 77",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 21,
+      "unit": "%",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260413/ddb6b06d-707f-4226-9c00-cc16ef778873.pdf?filename=TDS",
+      "source_quote": "(X-Y) Elongation at break ISO 527/2 50 mm/min % 21",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 122,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260413/ddb6b06d-707f-4226-9c00-cc16ef778873.pdf?filename=TDS",
+      "source_quote": "(X-Y) Flexural Strength ISO 178 2 mm/min MPa 122",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 3163,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260413/ddb6b06d-707f-4226-9c00-cc16ef778873.pdf?filename=TDS",
+      "source_quote": "(X-Y) Flexural Modulus ISO 178 2 mm/min MPa 3163",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "XY",
+      "value": 147,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260413/ddb6b06d-707f-4226-9c00-cc16ef778873.pdf?filename=TDS",
+      "source_quote": "(X-Y) Heat Distortion (HDT) ISO 75 0.45 MPa ℃ 147",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

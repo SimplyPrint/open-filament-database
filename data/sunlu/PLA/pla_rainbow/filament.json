@@ -8,5 +8,129 @@
   "max_print_temperature": 225,
   "min_bed_temperature": 50,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://media.sunlu.com/prod/20260330/bbd3e778-b424-49b7-b203-058327f2f6fc.pdf?filename=TDS"
+  "min_print_speed": 50,
+  "max_print_speed": 200,
+  "dry_temperature": 50,
+  "data_sheet_url": "https://media.sunlu.com/prod/20260330/bbd3e778-b424-49b7-b203-058327f2f6fc.pdf?filename=TDS",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 50,
+      "plus_minus": 5,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/bbd3e778-b424-49b7-b203-058327f2f6fc.pdf?filename=TDS",
+      "source_quote": "(X-Y) Tensile Strength ISO 527/2 50 mm/min MPa 50±5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 10,
+      "plus_minus": 3,
+      "unit": "%",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/bbd3e778-b424-49b7-b203-058327f2f6fc.pdf?filename=TDS",
+      "source_quote": "(X-Y) Elongation at break ISO 527/2 50 mm/min % 10±3",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 85,
+      "plus_minus": 6,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/bbd3e778-b424-49b7-b203-058327f2f6fc.pdf?filename=TDS",
+      "source_quote": "(X-Y) Flexural Strength ISO 178 2 mm/min MPa 85±6",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 2900,
+      "plus_minus": 300,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/bbd3e778-b424-49b7-b203-058327f2f6fc.pdf?filename=TDS",
+      "source_quote": "(X-Y) Flexural Modulus ISO 178 2 mm/min MPa 2900±300",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 6.5,
+      "plus_minus": 2.5,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/bbd3e778-b424-49b7-b203-058327f2f6fc.pdf?filename=TDS",
+      "source_quote": "(X-Y) Izod Impact Strength of Notched Specimen ISO 180 23℃ KJ/m2 6.5±2.5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "Z",
+      "value": 8,
+      "plus_minus": 3,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/bbd3e778-b424-49b7-b203-058327f2f6fc.pdf?filename=TDS",
+      "source_quote": "(Z-X) Izod Impact Strength of Unnotched Specimen ISO 180 23℃ KJ/m2 8±3",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "XY",
+      "value": 57,
+      "plus_minus": 3,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/bbd3e778-b424-49b7-b203-058327f2f6fc.pdf?filename=TDS",
+      "source_quote": "(X-Y) Heat Distortion (HDT) ISO 75 0.45 MPa ℃ 57±3",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 54,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/bbd3e778-b424-49b7-b203-058327f2f6fc.pdf?filename=TDS",
+      "source_quote": "Vicat Softening Temp. ISO 306 5kg, 50℃/h ℃ 54",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

@@ -8,5 +8,114 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 50,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://media.sunlu.com/prod/20260327/cc96ba09-b739-4afb-851f-bcdd5f02dc2b.pdf?filename=TDS"
+  "max_print_speed": 250,
+  "dry_temperature": 50,
+  "data_sheet_url": "https://media.sunlu.com/prod/20260327/cc96ba09-b739-4afb-851f-bcdd5f02dc2b.pdf?filename=TDS",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 43.3,
+      "plus_minus": 6,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/cc96ba09-b739-4afb-851f-bcdd5f02dc2b.pdf?filename=TDS",
+      "source_quote": "(X-Y) Tensile Strength ISO 527/2 50 mm/min MPa 43.3±6",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 16.3,
+      "plus_minus": 5,
+      "unit": "%",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/cc96ba09-b739-4afb-851f-bcdd5f02dc2b.pdf?filename=TDS",
+      "source_quote": "(X-Y) Elongation at break ISO 527/2 50 mm/min % 16.3±5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 80.3,
+      "plus_minus": 10,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/cc96ba09-b739-4afb-851f-bcdd5f02dc2b.pdf?filename=TDS",
+      "source_quote": "(X-Y) Flexural Strength ISO 178 2 mm/min MPa 80.3±10",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 3273,
+      "plus_minus": 300,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/cc96ba09-b739-4afb-851f-bcdd5f02dc2b.pdf?filename=TDS",
+      "source_quote": "(X-Y) Flexural Modulus ISO 178 2 mm/min MPa 3273±300",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 3.8,
+      "plus_minus": 2,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/cc96ba09-b739-4afb-851f-bcdd5f02dc2b.pdf?filename=TDS",
+      "source_quote": "(X-Y) Izod Impact Strength of Notched Specimen ISO 180 23℃ KJ/m2 3.8±2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "Z",
+      "value": 15,
+      "plus_minus": 5,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/cc96ba09-b739-4afb-851f-bcdd5f02dc2b.pdf?filename=TDS",
+      "source_quote": "(Z-X) Izod Impact Strength of Unnotched Specimen ISO 180 23℃ KJ/m2 15±5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "XY",
+      "value": 54.6,
+      "plus_minus": 3,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260327/cc96ba09-b739-4afb-851f-bcdd5f02dc2b.pdf?filename=TDS",
+      "source_quote": "(X-Y) Heat Distortion (HDT) ISO 75 0.45 MPa ℃ 54.6±3",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

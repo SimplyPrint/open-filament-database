@@ -6,5 +6,21 @@
   "density": 1.13,
   "min_print_temperature": 75,
   "max_print_temperature": 85,
-  "data_sheet_url": "https://media.sunlu.com/prod/20260414/9c709eea-12c7-4a05-b5cd-227c63c700b8.pdf?filename=TDS"
+  "data_sheet_url": "https://media.sunlu.com/prod/20260414/9c709eea-12c7-4a05-b5cd-227c63c700b8.pdf?filename=TDS",
+  "mechanical": [
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 800,
+      "unit": "%",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260414/9c709eea-12c7-4a05-b5cd-227c63c700b8.pdf?filename=TDS",
+      "source_quote": "(X-Y) Elongation at break ISO 527/2 50 mm/min % 800",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
