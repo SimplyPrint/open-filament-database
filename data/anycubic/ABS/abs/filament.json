@@ -10,6 +10,8 @@
     "max_bed_temperature": 100,
     "min_print_speed": 50,
     "max_print_speed": 150,
+    "min_fan_speed": 80,
+    "max_fan_speed": 80,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_ABS_V3.0.pdf?v=1757562279",
     "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/EN_SDS_ABS_Filament_CANEC25014249401_SZP25-029821_-Final.pdf?v=1757562195",
     "mechanical": [
@@ -108,6 +110,34 @@
             "source_type": "primary",
             "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_ABS_V3.0.pdf?v=1757562279",
             "source_quote": "Izod Impact Strength (kJ/m²) (X-Y) ISO 179 kJ/m2 40",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 95,
+            "unit": "°C",
+            "standard": "ISO 306",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_ABS_V3.0.pdf?v=1757562279",
+            "source_quote": "Vicat Softening Temperature (VST) ISO 306, 10N ℃ 95",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 85,
+            "unit": "°C",
+            "standard": "ISO 75-2",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_ABS_V3.0.pdf?v=1757562279",
+            "source_quote": "Heat Deflection Temperature (HDT) ISO 75-2, 0.45MPa ℃ 85",
             "retrieved": "2026-12-18"
         }
     ],

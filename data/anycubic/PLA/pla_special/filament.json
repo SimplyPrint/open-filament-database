@@ -11,6 +11,8 @@
   "max_bed_temperature": 65,
   "min_print_speed": 50,
   "max_print_speed": 200,
+  "min_fan_speed": 100,
+  "max_fan_speed": 100,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_V3.0_d5a11606-9321-44e9-b3a0-270fcf13fc35.pdf?v=1757560320",
   "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/EN_SDS_ANYCUBIC_PLA_Filament__SDS_SGS_GHS_ANNEXII_CLP_2024516_SGS-SHENZHEN-34_Shenzhen_Anycubic_Technology_Co._Ltd_a5f516a4-bde7-4477-97f0-337c4b20e4ec.pdf?v=1757560265",
   "mechanical": [
@@ -116,6 +118,34 @@
       "source_type": "primary",
       "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_V3.0_d5a11606-9321-44e9-b3a0-270fcf13fc35.pdf?v=1757560320",
       "source_quote": "Izod Impact Strength (kJ/m²) (X-Y) ISO 179 kJ/m2 22±1",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 55,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_V3.0_d5a11606-9321-44e9-b3a0-270fcf13fc35.pdf?v=1757560320",
+      "source_quote": "Vicat Softening Temperature (VST) ISO 306, 10N ℃ 55",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 54,
+      "unit": "°C",
+      "standard": "ISO 75-2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_PLA_V3.0_d5a11606-9321-44e9-b3a0-270fcf13fc35.pdf?v=1757560320",
+      "source_quote": "Heat Deflection Temperature (HDT) ISO 75-2, 0.45MPa ℃ 54",
       "retrieved": "2026-12-20"
     }
   ]

@@ -11,6 +11,8 @@
     "max_bed_temperature": 60,
     "min_print_speed": 50,
     "max_print_speed": 150,
+    "min_fan_speed": 100,
+    "max_fan_speed": 100,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_TPU_V3.0.pdf?v=1757560611",
     "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/EN_SDS_TPU_Filament_CANEC25014246601_SZP25-029821_-Final.pdf?v=1757560593",
     "mechanical": [
@@ -95,6 +97,20 @@
             "source_type": "primary",
             "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_TPU_V3.0.pdf?v=1757560611",
             "source_quote": "Bending Modulus / MPa (X-Y) ISO 178 MPa 87.6",
+            "retrieved": "2026-12-25"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 52,
+            "unit": "°C",
+            "standard": "ISO 75-2",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0685/7578/9245/files/ANYCUBIC_TDS_TPU_V3.0.pdf?v=1757560611",
+            "source_quote": "Heat Deflection Temperature (HDT) ISO 75-2, 0.45MPa ℃ 52",
             "retrieved": "2026-12-25"
         }
     ],
