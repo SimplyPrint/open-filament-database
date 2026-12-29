@@ -12,5 +12,6 @@
   "max_print_speed": 120,
   "dry_temperature": 80,
   "dry_time": 6,
+  "enclosure": "recommended",
   "data_sheet_url": "https://novtau.com/downloads/novtau-pa6-tds-v1.pdf"
 }

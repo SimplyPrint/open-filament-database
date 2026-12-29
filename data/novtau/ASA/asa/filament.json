@@ -11,5 +11,6 @@
   "max_print_speed": 200,
   "dry_temperature": 70,
   "dry_time": 7,
+  "enclosure": "recommended",
   "data_sheet_url": "https://novtau.com/downloads/novtau-asa-tds-v1.pdf"
 }

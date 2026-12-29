@@ -10,5 +10,6 @@
   "max_bed_temperature": 110,
   "min_print_speed": 40,
   "max_print_speed": 150,
+  "enclosure": "recommended",
   "data_sheet_url": "https://novtau.com/downloads/novtau-abs-esd-tds-v1.pdf"
 }
