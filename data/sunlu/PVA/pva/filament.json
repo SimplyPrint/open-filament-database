@@ -6,5 +6,65 @@
   "density": 1.19,
   "min_print_temperature": 200,
   "max_print_temperature": 230,
-  "data_sheet_url": "https://media.sunlu.com/prod/20260330/6f3c0e89-fa56-46b2-ab3d-601ee6b70cf9.pdf?filename=TDS"
+  "min_print_speed": 50,
+  "max_print_speed": 200,
+  "data_sheet_url": "https://media.sunlu.com/prod/20260330/6f3c0e89-fa56-46b2-ab3d-601ee6b70cf9.pdf?filename=TDS",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 23,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/6f3c0e89-fa56-46b2-ab3d-601ee6b70cf9.pdf?filename=TDS",
+      "source_quote": "(X-Y) Tensile Strength ISO 527/2 50 mm/min MPa 23",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 215,
+      "unit": "%",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/6f3c0e89-fa56-46b2-ab3d-601ee6b70cf9.pdf?filename=TDS",
+      "source_quote": "(X-Y) Elongation at break ISO 527/2 50 mm/min % 215",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "XY",
+      "value": 55,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/6f3c0e89-fa56-46b2-ab3d-601ee6b70cf9.pdf?filename=TDS",
+      "source_quote": "(X-Y) Heat Distortion (HDT) ISO 75 0.45 MPa ℃ 55",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 65,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/6f3c0e89-fa56-46b2-ab3d-601ee6b70cf9.pdf?filename=TDS",
+      "source_quote": "Vicat Softening Temp. ISO 306 5kg, 50℃/h ℃ 65",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

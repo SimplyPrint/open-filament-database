@@ -8,5 +8,54 @@
   "max_print_temperature": 230,
   "min_bed_temperature": 50,
   "max_bed_temperature": 60,
-  "data_sheet_url": "https://media.sunlu.com/prod/20260330/e8b9c06a-4b93-46cb-9532-d9deb185a7c8.pdf?filename=TDS"
+  "min_print_speed": 50,
+  "max_print_speed": 120,
+  "data_sheet_url": "https://media.sunlu.com/prod/20260330/e8b9c06a-4b93-46cb-9532-d9deb185a7c8.pdf?filename=TDS",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 31,
+      "plus_minus": 3,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/e8b9c06a-4b93-46cb-9532-d9deb185a7c8.pdf?filename=TDS",
+      "source_quote": "(X-Y) Tensile Strength ISO 527/2 50 mm/min MPa 31±3",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 47,
+      "plus_minus": 5,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/e8b9c06a-4b93-46cb-9532-d9deb185a7c8.pdf?filename=TDS",
+      "source_quote": "(X-Y) Izod Impact Strength of Notched Specimen ISO 180 23℃ KJ/m2 47±5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "Z",
+      "value": 38,
+      "plus_minus": 5,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260330/e8b9c06a-4b93-46cb-9532-d9deb185a7c8.pdf?filename=TDS",
+      "source_quote": "(Z-X) Izod Impact Strength of Unnotched Specimen ISO 180 23℃ KJ/m2 38±5",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

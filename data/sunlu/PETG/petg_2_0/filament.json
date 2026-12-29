@@ -13,8 +13,223 @@
   "max_bed_temperature": 80,
   "min_chamber_temperature": 0,
   "max_chamber_temperature": 59,
+  "min_print_speed": 50,
+  "max_print_speed": 200,
+  "dry_temperature": 65,
   "chamber_temperature": 0,
   "min_nozzle_diameter": 0.4,
   "data_sheet_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 500,
+      "plus_minus": 50,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "拉伸模量(X-Y) Tensile Modulus ISO 527/2 50 mm/min MPa 500±50",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 300,
+      "plus_minus": 50,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "拉伸模量(Z-X) Tensile Modulus ISO 527/2 50 mm/min MPa 300±50",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 43,
+      "plus_minus": 10,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "拉伸强度(X-Y) Tensile Strength ISO 527/2 50 mm/min MPa 43±10",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 20,
+      "plus_minus": 5,
+      "unit": "MPa",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "拉伸强度(Z-X) Tensile Strength ISO 527/2 50 mm/min MPa 20±5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 12,
+      "plus_minus": 5,
+      "unit": "%",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "断裂伸长率(X-Y) Elongation at break ISO 527/2 50 mm/min % 12±5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 8,
+      "plus_minus": 3,
+      "unit": "%",
+      "standard": "ISO 527/2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "断裂伸长率(Z-X) Elongation at break ISO 527/2 50 mm/min % 8±3",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 1900,
+      "plus_minus": 300,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "弯曲模量(X-Y) Flexural Modulus ISO 178 2 mm/min MPa 1900±300",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "Z",
+      "value": 1650,
+      "plus_minus": 300,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "弯曲模量(Z-X) Flexural Modulus ISO 178 2 mm/min MPa 1650±300",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "XY",
+      "value": 70,
+      "plus_minus": 10,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "弯曲强度(X-Y) Flexural Strength ISO 178 2 mm/min MPa 70±10",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "Z",
+      "value": 35,
+      "plus_minus": 10,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "弯曲强度(Z-X) Flexural Strength ISO 178 2 mm/min MPa 35±10",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 38,
+      "plus_minus": 8,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "悬臂梁无缺口冲击强度(X-Y) Izod Impact Strength of Unnotched Specimen ISO 180 23℃ KJ/m2 38±8",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "Z",
+      "value": 4.5,
+      "plus_minus": 2.5,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "悬臂梁无缺口冲击强度(Z-X) Izod Impact Strength of Unnotched Specimen ISO 180 23℃ KJ/m2 4.5±2.5",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 4,
+      "plus_minus": 2,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "悬臂梁缺口冲击强度 (X-Y) Izod Impact Strength of Notched Specimen ISO 180 23℃ KJ/m2 4±2",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "XY",
+      "value": 71,
+      "plus_minus": 4,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://media.sunlu.com/prod/20260916/30522971789539747056.pdf?filename=TDS",
+      "source_quote": "热变形温度(X-Y) Heat Distortion (HDT) ISO 75 0.45 MPa ℃ 71±4",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
