@@ -43,6 +43,39 @@
       "source_url": "https://www.formfutura.com/web/content/256491?download=true",
       "source_quote": "Vicat softening temperature 50°C -",
       "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 3195,
+      "unit": "MPa",
+      "standard": "ISO 527-1/-2",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256491?download=true",
+      "source_quote": "Tensile modulus (23°C, 1mm/min) 3195 MPa ISO 527-1/-2",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 34,
+      "unit": "MPa",
+      "standard": "ISO 527-1/-2",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256491?download=true",
+      "source_quote": "Tensile strength at break (23°C, 5mm/min) 34 MPa ISO 527-1/-2",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 3,
+      "unit": "%",
+      "standard": "ISO 527-1/-2",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256491?download=true",
+      "source_quote": "Elongation at break (23°C, 5mm/min) 3% ISO 527-1/-2",
+      "retrieved": "2026-12-25"
     }
   ]
 }

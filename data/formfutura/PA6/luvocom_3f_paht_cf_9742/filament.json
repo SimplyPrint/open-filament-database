@@ -37,6 +37,29 @@
       "source_url": "https://www.formfutura.com/web/content/256553?download=true",
       "source_quote": "Tensile modulus dry, @1 mm/min ISO 527 ISO 3167 A GPa 15",
       "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 47,
+      "unit": "kJ/m2",
+      "standard": "ISO 179 1eU 80x10x4mm",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256553?download=true",
+      "source_quote": "Impact strength dry ISO 179 1eU 80x10x4mm kJ/m² 47",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 200,
+      "unit": "°C",
+      "standard": "ISO 75 80x10x4mm",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256553?download=true",
+      "source_quote": "Heat distortion temp. HDT A ISO 75 80x10x4mm °C 200",
+      "retrieved": "2026-12-25"
     }
   ]
 }

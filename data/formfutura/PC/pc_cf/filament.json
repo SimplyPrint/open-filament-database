@@ -10,6 +10,8 @@
   "max_bed_temperature": 130,
   "min_print_speed": 25,
   "max_print_speed": 200,
+  "min_fan_speed": 0,
+  "max_fan_speed": 25,
   "dry_temperature": 75,
   "dry_time": 24,
   "min_nozzle_diameter": 0.6,
@@ -37,6 +39,17 @@
       "source_type": "primary",
       "source_url": "https://www.formfutura.com/web/content/256547?download=true",
       "source_quote": "Vicat softening temperature 150°C ASTM D 1525",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 140,
+      "unit": "°C",
+      "standard": "ASTM D 648",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256547?download=true",
+      "source_quote": "HDT B (0.45mn/m2) 140°C ASTM D 648",
       "retrieved": "2026-12-26"
     }
   ]
