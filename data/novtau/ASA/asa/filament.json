@@ -4,5 +4,12 @@
   "name": "ASA",
   "diameter_tolerance": 0.02,
   "density": 1.04,
+  "min_print_temperature": 230,
+  "max_print_temperature": 260,
+  "min_bed_temperature": 75,
+  "max_bed_temperature": 95,
+  "max_print_speed": 200,
+  "dry_temperature": 70,
+  "dry_time": 7,
   "data_sheet_url": "https://novtau.com/downloads/novtau-asa-tds-v1.pdf"
 }
