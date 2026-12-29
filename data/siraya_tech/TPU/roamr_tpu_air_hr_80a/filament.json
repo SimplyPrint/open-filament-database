@@ -13,5 +13,6 @@
   "max_print_speed": 60,
   "min_fan_speed": 100,
   "max_fan_speed": 100,
+  "enclosure": "not_needed",
   "data_sheet_url": "https://siraya.tech/pages/roamr-tpu-air-hr-80a-tds"
 }

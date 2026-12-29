@@ -14,6 +14,7 @@
   "max_print_speed": 200,
   "min_fan_speed": 0,
   "max_fan_speed": 20,
+  "enclosure": "recommended",
   "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-abs-cf-core-tds",
   "mechanical": [
     {

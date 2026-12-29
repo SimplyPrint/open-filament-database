@@ -13,6 +13,7 @@
   "max_print_speed": 120,
   "min_fan_speed": 70,
   "max_fan_speed": 100,
+  "enclosure": "recommended",
   "data_sheet_url": "https://siraya.tech/pages/siraya-tech-rebound-peba-95a-tds",
   "mechanical": [
     {
