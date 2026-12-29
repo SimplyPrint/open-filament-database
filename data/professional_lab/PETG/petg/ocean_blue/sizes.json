@@ -1,0 +1,11 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "mixed",
+    "empty_spool_weight": 250,
+    "spool_core_diameter": 100,
+    "article_number": "FG-P202-E1",
+    "discontinued": false
+  }
+]
