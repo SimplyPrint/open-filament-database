@@ -44,6 +44,7 @@
     ]
   },
   {
+    "uuid": "c289f83c-c2e3-488c-8bf8-3cbd61272ccc",
     "filament_weight": 1000,
     "diameter": 1.75,
     "container_material": "refill",
