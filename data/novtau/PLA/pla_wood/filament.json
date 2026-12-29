@@ -3,5 +3,12 @@
   "id": "pla_wood",
   "name": "PLA Wood",
   "diameter_tolerance": 0.02,
-  "density": 1.24
+  "density": 1.24,
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFDSrzZ8",
+      "id": "OFytbEcY",
+      "profile_name": "NOVTAU PLA Wood"
+    }
+  }
 }

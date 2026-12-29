@@ -3,5 +3,11 @@
   "id": "pet_cf",
   "name": "PET-CF",
   "diameter_tolerance": 0.02,
-  "density": 1.25
+  "density": 1.25,
+  "slicer_settings": {
+    "orcaslicer": {
+      "id": "OF0GsNzD",
+      "profile_name": "NOVTAU PET-CF"
+    }
+  }
 }

@@ -3,5 +3,12 @@
   "id": "asa_cf",
   "name": "ASA-CF",
   "diameter_tolerance": 0.02,
-  "density": 1.04
+  "density": 1.04,
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFLPAxz3",
+      "id": "OFU61hr3",
+      "profile_name": "NOVTAU ASA-CF"
+    }
+  }
 }

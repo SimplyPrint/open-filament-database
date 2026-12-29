@@ -3,5 +3,12 @@
   "id": "petg_metal",
   "name": "PETG Metallic",
   "diameter_tolerance": 0.02,
-  "density": 1.27
+  "density": 1.27,
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFYPdQJh",
+      "id": "OFD38ydZ",
+      "profile_name": "NOVTAU PETG Metallic"
+    }
+  }
 }

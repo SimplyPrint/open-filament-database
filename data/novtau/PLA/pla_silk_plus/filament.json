@@ -4,5 +4,12 @@
   "name": "PLA Silk+",
   "diameter_tolerance": 0.02,
   "density": 1.24,
-  "data_sheet_url": "https://novtau.com/downloads/novtau-pla-silk-plus-tds-v1.pdf"
+  "data_sheet_url": "https://novtau.com/downloads/novtau-pla-silk-plus-tds-v1.pdf",
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFesA6rF",
+      "id": "OFpoAoWu",
+      "profile_name": "NOVTAU PLA Silk+"
+    }
+  }
 }

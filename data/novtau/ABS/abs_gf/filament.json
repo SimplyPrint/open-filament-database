@@ -3,5 +3,12 @@
   "id": "abs_gf",
   "name": "ABS-GF",
   "diameter_tolerance": 0.02,
-  "density": 1.04
+  "density": 1.04,
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFY9muEs",
+      "id": "OFmO3bCK",
+      "profile_name": "NOVTAU ABS-GF"
+    }
+  }
 }

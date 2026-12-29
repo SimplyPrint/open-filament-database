@@ -3,5 +3,12 @@
   "id": "petg_cf",
   "name": "PETG-CF",
   "diameter_tolerance": 0.02,
-  "density": 1.25
+  "density": 1.25,
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFYPdQJh",
+      "id": "OFG2fExI",
+      "profile_name": "NOVTAU PETG-CF"
+    }
+  }
 }

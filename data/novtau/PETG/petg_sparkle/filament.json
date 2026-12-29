@@ -3,5 +3,12 @@
   "id": "petg_sparkle",
   "name": "PETG Sparkle",
   "diameter_tolerance": 0.02,
-  "density": 1.27
+  "density": 1.27,
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFYPdQJh",
+      "id": "OFqs04K5",
+      "profile_name": "NOVTAU PETG Sparkle"
+    }
+  }
 }

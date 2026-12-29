@@ -3,5 +3,12 @@
   "id": "pla_translucent",
   "name": "PLA Translucent",
   "diameter_tolerance": 0.02,
-  "density": 1.24
+  "density": 1.24,
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFDSrzZ8",
+      "id": "OFY5XD3C",
+      "profile_name": "NOVTAU PLA Translucent"
+    }
+  }
 }

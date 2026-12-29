@@ -3,5 +3,12 @@
   "id": "petg_basic",
   "name": "PETG Basic",
   "diameter_tolerance": 0.02,
-  "density": 1.27
+  "density": 1.27,
+  "slicer_settings": {
+    "orcaslicer": {
+      "generic_id": "OFYPdQJh",
+      "id": "OFp1OLDh",
+      "profile_name": "NOVTAU PETG Basic"
+    }
+  }
 }
