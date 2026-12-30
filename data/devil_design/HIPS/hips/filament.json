@@ -8,5 +8,18 @@
   "max_print_temperature": 240,
   "min_bed_temperature": 90,
   "max_bed_temperature": 100,
-  "data_sheet_url": "https://devildesign.com/download/HIPS_-_product_card.pdf"
+  "data_sheet_url": "https://devildesign.com/download/HIPS_-_product_card.pdf",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 96,
+      "unit": "°C",
+      "standard": "ISO 306/A120",
+      "source_type": "primary",
+      "source_url": "https://devildesign.com/download/HIPS_-_product_card.pdf",
+      "source_quote": "Vicat Softening Temperature 96°C ISO 306/A120",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }
