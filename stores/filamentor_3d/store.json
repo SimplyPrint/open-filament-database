@@ -1,0 +1,14 @@
+{
+  "uuid": "f16ce540-751e-42f2-8126-2b9d35d922a3",
+  "id": "filamentor_3d",
+  "name": "Filamentor 3D",
+  "storefront_url": "https://filamentor3d.nl",
+  "logo": "logo.png",
+  "ships_from": [
+    "CZ"
+  ],
+  "ships_to": [
+    "NL",
+    "DE"
+  ]
+}

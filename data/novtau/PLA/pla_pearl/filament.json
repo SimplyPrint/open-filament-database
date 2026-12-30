@@ -1,22 +1,22 @@
 {
-  "uuid": "f935f367-0593-4320-a6df-cda4c16e9481",
-  "id": "pla_pearl",
-  "name": "PLA Pearl",
-  "diameter_tolerance": 0.02,
-  "density": 1.24,
-  "min_print_temperature": 190,
-  "max_print_temperature": 230,
-  "min_bed_temperature": 25,
-  "max_bed_temperature": 60,
-  "max_print_speed": 200,
-  "dry_temperature": 55,
-  "dry_time": 6,
-  "data_sheet_url": "https://novtau.com/downloads/novtau-pla-pearl-tds-v1.pdf",
-  "slicer_settings": {
-    "orcaslicer": {
-      "generic_id": "OFDSrzZ8",
-      "id": "OFjsRP7r",
-      "profile_name": "NOVTAU PLA Pearl"
+    "uuid": "f935f367-0593-4320-a6df-cda4c16e9481",
+    "id": "pla_pearl",
+    "name": "PLA Pearl",
+    "diameter_tolerance": 0.02,
+    "density": 1.24,
+    "min_print_temperature": 190,
+    "max_print_temperature": 230,
+    "min_bed_temperature": 25,
+    "max_bed_temperature": 60,
+    "max_print_speed": 200,
+    "dry_temperature": 55,
+    "dry_time": 6,
+    "data_sheet_url": "https://novtau.com/downloads/novtau-pla-pearl-tds-v1.pdf",
+    "slicer_settings": {
+        "orcaslicer": {
+            "generic_id": "OFDSrzZ8",
+            "id": "OFjsRP7r",
+            "profile_name": "NOVTAU PLA Pearl"
+        }
     }
-  }
 }

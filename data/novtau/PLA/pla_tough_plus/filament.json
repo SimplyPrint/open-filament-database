@@ -1,22 +1,22 @@
 {
-  "uuid": "324d4b0b-8727-41d1-af61-3cf7b4d9e6bc",
-  "id": "pla_tough_plus",
-  "name": "PLA Tough+",
-  "diameter_tolerance": 0.02,
-  "density": 1.24,
-  "min_print_temperature": 190,
-  "max_print_temperature": 230,
-  "min_bed_temperature": 30,
-  "max_bed_temperature": 60,
-  "max_print_speed": 200,
-  "dry_temperature": 55,
-  "dry_time": 6,
-  "data_sheet_url": "https://novtau.com/downloads/novtau-pla-tough-plus-tds-v1.pdf",
-  "slicer_settings": {
-    "orcaslicer": {
-      "generic_id": "OFDSrzZ8",
-      "id": "OFbb89xD",
-      "profile_name": "NOVTAU PLA Tough+"
+    "uuid": "324d4b0b-8727-41d1-af61-3cf7b4d9e6bc",
+    "id": "pla_tough_plus",
+    "name": "PLA Tough+",
+    "diameter_tolerance": 0.02,
+    "density": 1.24,
+    "min_print_temperature": 190,
+    "max_print_temperature": 230,
+    "min_bed_temperature": 30,
+    "max_bed_temperature": 60,
+    "max_print_speed": 200,
+    "dry_temperature": 55,
+    "dry_time": 6,
+    "data_sheet_url": "https://novtau.com/downloads/novtau-pla-tough-plus-tds-v1.pdf",
+    "slicer_settings": {
+        "orcaslicer": {
+            "generic_id": "OFDSrzZ8",
+            "id": "OFbb89xD",
+            "profile_name": "NOVTAU PLA Tough+"
+        }
     }
-  }
 }
