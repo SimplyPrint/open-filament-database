@@ -4,6 +4,7 @@
   "name": "Glow PETG",
   "diameter_tolerance": 0.02,
   "density": 1.27,
+  "max_dry_temperature": 60,
   "min_print_temperature": 225,
   "max_print_temperature": 245,
   "min_bed_temperature": 65,

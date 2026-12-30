@@ -4,6 +4,7 @@
   "name": "X Astro ABS",
   "diameter_tolerance": 0.02,
   "density": 1.08,
+  "max_dry_temperature": 70,
   "min_print_temperature": 250,
   "max_print_temperature": 270,
   "min_bed_temperature": 90,
