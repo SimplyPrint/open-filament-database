@@ -13,5 +13,37 @@
   "dry_temperature": 100,
   "dry_time": 10,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/TDS_FIBERON_PET-GF15_Compressed-compressed.pdf",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 87.3,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed at 120 °C for 16 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/TDS_FIBERON_PET-GF15_Compressed-compressed.pdf",
+      "source_quote": "Heat deflection temp. ISO 75 1.8MPa … 87.3°C (annealed)",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 133.7,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed at 120 °C for 16 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/TDS_FIBERON_PET-GF15_Compressed-compressed.pdf",
+      "source_quote": "Heat deflection temp. ISO 75 0.45MPa … 133.7°C (annealed)",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }
