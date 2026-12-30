@@ -11,6 +11,7 @@
   "max_bed_temperature": 100,
   "min_print_speed": 50,
   "max_print_speed": 200,
+  "max_volumetric_speed": 16,
   "min_fan_speed": 0,
   "max_fan_speed": 0,
   "dry_temperature": 70,
