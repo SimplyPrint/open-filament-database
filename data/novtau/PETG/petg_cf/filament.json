@@ -1,15 +1,15 @@
 {
-  "uuid": "7c05e3e7-cd1c-4c7c-a021-c3cf0acffad5",
-  "id": "petg_cf",
-  "name": "PETG-CF",
-  "diameter_tolerance": 0.02,
-  "density": 1.25,
-  "data_sheet_url": "https://novtau.com/downloads/novtau-petg-cf-tds-v1.pdf",
-  "slicer_settings": {
-    "orcaslicer": {
-      "generic_id": "OFYPdQJh",
-      "id": "OFG2fExI",
-      "profile_name": "NOVTAU PETG-CF"
+    "uuid": "7c05e3e7-cd1c-4c7c-a021-c3cf0acffad5",
+    "id": "petg_cf",
+    "name": "PETG-CF",
+    "diameter_tolerance": 0.02,
+    "density": 1.25,
+    "data_sheet_url": "https://novtau.com/downloads/novtau-petg-cf-tds-v1.pdf",
+    "slicer_settings": {
+        "orcaslicer": {
+            "generic_id": "OFYPdQJh",
+            "id": "OFG2fExI",
+            "profile_name": "NOVTAU PETG-CF"
+        }
     }
-  }
 }

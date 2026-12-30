@@ -1,22 +1,22 @@
 {
-  "uuid": "92931c40-d0bc-48bf-b769-7582a7a66645",
-  "id": "pla_thermochromic",
-  "name": "PLA Thermochromic",
-  "diameter_tolerance": 0.02,
-  "density": 1.24,
-  "min_print_temperature": 190,
-  "max_print_temperature": 230,
-  "min_bed_temperature": 25,
-  "max_bed_temperature": 60,
-  "max_print_speed": 200,
-  "dry_temperature": 55,
-  "dry_time": 6,
-  "data_sheet_url": "https://novtau.com/downloads/novtau-pla-thermochromic-tds-v1.pdf",
-  "slicer_settings": {
-    "orcaslicer": {
-      "generic_id": "OFDSrzZ8",
-      "id": "OFeNFfts",
-      "profile_name": "NOVTAU PLA Thermochromic"
+    "uuid": "92931c40-d0bc-48bf-b769-7582a7a66645",
+    "id": "pla_thermochromic",
+    "name": "PLA Thermochromic",
+    "diameter_tolerance": 0.02,
+    "density": 1.24,
+    "min_print_temperature": 190,
+    "max_print_temperature": 230,
+    "min_bed_temperature": 25,
+    "max_bed_temperature": 60,
+    "max_print_speed": 200,
+    "dry_temperature": 55,
+    "dry_time": 6,
+    "data_sheet_url": "https://novtau.com/downloads/novtau-pla-thermochromic-tds-v1.pdf",
+    "slicer_settings": {
+        "orcaslicer": {
+            "generic_id": "OFDSrzZ8",
+            "id": "OFeNFfts",
+            "profile_name": "NOVTAU PLA Thermochromic"
+        }
     }
-  }
 }

@@ -1,15 +1,15 @@
 {
-  "uuid": "6112e172-f948-44ec-82f9-2fbfbe50768b",
-  "id": "pla_basic",
-  "name": "PLA Basic",
-  "diameter_tolerance": 0.02,
-  "density": 1.24,
-  "data_sheet_url": "https://novtau.com/downloads/novtau-pla-basic-tds-v1.pdf",
-  "slicer_settings": {
-    "orcaslicer": {
-      "generic_id": "OFDSrzZ8",
-      "id": "OFg0oES7",
-      "profile_name": "NOVTAU PLA Basic"
+    "uuid": "6112e172-f948-44ec-82f9-2fbfbe50768b",
+    "id": "pla_basic",
+    "name": "PLA Basic",
+    "diameter_tolerance": 0.02,
+    "density": 1.24,
+    "data_sheet_url": "https://novtau.com/downloads/novtau-pla-basic-tds-v1.pdf",
+    "slicer_settings": {
+        "orcaslicer": {
+            "generic_id": "OFDSrzZ8",
+            "id": "OFg0oES7",
+            "profile_name": "NOVTAU PLA Basic"
+        }
     }
-  }
 }

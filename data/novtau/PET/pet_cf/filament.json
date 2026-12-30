@@ -1,14 +1,14 @@
 {
-  "uuid": "87339c45-2b40-40b3-bd23-e35e2eefa0d1",
-  "id": "pet_cf",
-  "name": "PET-CF",
-  "diameter_tolerance": 0.02,
-  "density": 1.25,
-  "data_sheet_url": "https://novtau.com/downloads/novtau-pet-cf-tds-v1.pdf",
-  "slicer_settings": {
-    "orcaslicer": {
-      "id": "OF0GsNzD",
-      "profile_name": "NOVTAU PET-CF"
+    "uuid": "87339c45-2b40-40b3-bd23-e35e2eefa0d1",
+    "id": "pet_cf",
+    "name": "PET-CF",
+    "diameter_tolerance": 0.02,
+    "density": 1.25,
+    "data_sheet_url": "https://novtau.com/downloads/novtau-pet-cf-tds-v1.pdf",
+    "slicer_settings": {
+        "orcaslicer": {
+            "id": "OF0GsNzD",
+            "profile_name": "NOVTAU PET-CF"
+        }
     }
-  }
 }

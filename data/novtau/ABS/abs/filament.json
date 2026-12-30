@@ -1,15 +1,15 @@
 {
-  "uuid": "4eb9e653-3948-402b-9207-dccf54a96c43",
-  "id": "abs",
-  "name": "ABS",
-  "diameter_tolerance": 0.02,
-  "density": 1.04,
-  "data_sheet_url": "https://novtau.com/downloads/novtau-abs-tds-v1.pdf",
-  "slicer_settings": {
-    "orcaslicer": {
-      "generic_id": "OFY9muEs",
-      "id": "OFYgIjiF",
-      "profile_name": "NOVTAU ABS"
+    "uuid": "4eb9e653-3948-402b-9207-dccf54a96c43",
+    "id": "abs",
+    "name": "ABS",
+    "diameter_tolerance": 0.02,
+    "density": 1.04,
+    "data_sheet_url": "https://novtau.com/downloads/novtau-abs-tds-v1.pdf",
+    "slicer_settings": {
+        "orcaslicer": {
+            "generic_id": "OFY9muEs",
+            "id": "OFYgIjiF",
+            "profile_name": "NOVTAU ABS"
+        }
     }
-  }
 }

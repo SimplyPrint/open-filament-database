@@ -1,15 +1,15 @@
 {
-  "uuid": "8ee72a9e-cf1a-43f6-ac16-c797f0d06409",
-  "id": "petg_sparkle",
-  "name": "PETG Sparkle",
-  "diameter_tolerance": 0.02,
-  "density": 1.27,
-  "data_sheet_url": "https://novtau.com/downloads/novtau-petg-sparkle-tds-v1.pdf",
-  "slicer_settings": {
-    "orcaslicer": {
-      "generic_id": "OFYPdQJh",
-      "id": "OFqs04K5",
-      "profile_name": "NOVTAU PETG Sparkle"
+    "uuid": "8ee72a9e-cf1a-43f6-ac16-c797f0d06409",
+    "id": "petg_sparkle",
+    "name": "PETG Sparkle",
+    "diameter_tolerance": 0.02,
+    "density": 1.27,
+    "data_sheet_url": "https://novtau.com/downloads/novtau-petg-sparkle-tds-v1.pdf",
+    "slicer_settings": {
+        "orcaslicer": {
+            "generic_id": "OFYPdQJh",
+            "id": "OFqs04K5",
+            "profile_name": "NOVTAU PETG Sparkle"
+        }
     }
-  }
 }
