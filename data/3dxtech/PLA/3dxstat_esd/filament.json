@@ -107,6 +107,20 @@
       "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXTECH_TDS_-_ESD-PLA_v1.0.pdf?v=1761064896",
       "source_quote": "Izod Impact, Unnotched ASTM D256 Flat KJ/m² 8.21",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 55,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0625/4185/6821/files/3DXTECH_TDS_-_ESD-PLA_v1.0.pdf?v=1761064896",
+      "source_quote": "Deflection Temperature at 0.45 MPa (66psi) ISO 75 °C 55",
+      "retrieved": "2026-12-18"
     }
   ]
 }
