@@ -9,7 +9,7 @@
   "max_print_temperature": 260,
   "min_bed_temperature": 90,
   "max_bed_temperature": 110,
-  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0685/9168/1815/files/SIDDAMENT_V2_ABS_Low-Odour_High-Toughness_TDS.pdf?v=1779204045",
+  "data_sheet_url": "https://cdn.shopify.com/s/files/1/0685/9168/1815/files/SIDDAMENT_V2_ABS_TDS_Rev2.pdf?v=1793354004",
   "discontinued": false,
   "slicer_settings": {
     "bambustudio": {
