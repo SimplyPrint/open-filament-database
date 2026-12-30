@@ -68,7 +68,7 @@
       },
       "source_type": "primary",
       "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-paht-cf-ppa-based-tds",
-      "source_quote": "hdt (°c) method a 82.5 … @1.80 mpa",
+      "source_quote": "hdt (℃) method a 82.5 … @1.80 mpa",
       "retrieved": "2026-12-18"
     },
     {
@@ -81,7 +81,7 @@
       },
       "source_type": "primary",
       "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-paht-cf-ppa-based-tds",
-      "source_quote": "hdt (°c) method b 84.5 … @0.45 mpa",
+      "source_quote": "hdt (℃) method b 84.5 … @0.45 mpa",
       "retrieved": "2026-12-18"
     }
   ]
