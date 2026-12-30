@@ -8,6 +8,7 @@
     "max_print_temperature": 280,
     "min_bed_temperature": 100,
     "max_bed_temperature": 110,
+    "max_volumetric_speed": 10,
     "data_sheet_url": "https://www.esun3d.com/media/esun/catalog/certification/product/ASA/ASA__TDS_V1_.pdf",
     "slicer_settings": {
         "orcaslicer": {
