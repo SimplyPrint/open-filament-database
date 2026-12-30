@@ -75,6 +75,28 @@
       "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ASA-Extrafill_03012019.pdf",
       "source_quote": "Vicat softening temperature 94 °C ASTM D1525 50 °C/h, 5 kg",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 35,
+      "unit": "%",
+      "standard": "ASTM D638",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ASA-Extrafill_03012019.pdf",
+      "source_quote": "Elongation at break 35 % ASTM D638 50 mm/min",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 62,
+      "unit": "MPa",
+      "standard": "ASTM D790",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_ASA-Extrafill_03012019.pdf",
+      "source_quote": "Flexural strength 62 MPa ASTM D790 at yield, 15 mm/min",
+      "retrieved": "2026-12-25"
     }
   ]
 }
