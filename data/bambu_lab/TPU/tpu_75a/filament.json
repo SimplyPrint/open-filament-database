@@ -1,4 +1,5 @@
 {
+  "uuid": "46fc62b0-f0a3-492f-af63-a9bdade0cfcc",
   "id": "tpu_75a",
   "name": "TPU 75A",
   "diameter_tolerance": 0.05,
@@ -22,16 +23,16 @@
   },
   "mechanical": [
     {
-      "direction": "XY",
-      "plus_minus": 0.5,
       "property": "tensile_strength",
-      "retrieved": "2026-12-30",
-      "source_quote": "Tensile Strength (X-Y) ISO 527, GB/T 1040 11.50 ± 0.50 MPa",
+      "direction": "XY",
+      "value": 11.5,
+      "plus_minus": 0.5,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
       "source_type": "primary",
       "source_url": "https://store.bblcdn.eu/s8/default/6c98f7913de24007b54cb75052cd39b5/Bambu_TPU_75A-TDS.pdf",
-      "standard": "ISO 527, GB/T 1040",
-      "unit": "MPa",
-      "value": 11.5
+      "source_quote": "Tensile Strength (X-Y) ISO 527, GB/T 1040 11.50 ± 0.50 MPa",
+      "retrieved": "2026-12-30"
     }
   ]
 }
