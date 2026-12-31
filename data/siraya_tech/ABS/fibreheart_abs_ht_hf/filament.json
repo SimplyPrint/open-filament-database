@@ -72,6 +72,28 @@
       "source_url": "https://siraya.tech/pages/fibreheart-abs-ht-hf-high-temp-filament-tds",
       "source_quote": "vicat softening temperature°c 103 iso 306",
       "retrieved": "2026-12-26"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 68,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-ht-hf-high-temp-filament-tds",
+      "source_quote": "Bending Strength (MPa) 68 ISO 179",
+      "retrieved": "2026-12-31",
+      "notes": "The sheet gives ISO 179 as its method, an impact test: likely a misprint, so no standard is entered."
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2490,
+      "unit": "MPa",
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-abs-ht-hf-high-temp-filament-tds",
+      "source_quote": "Bending Modulus (MPa) 2490 ISO 179",
+      "retrieved": "2026-12-31",
+      "notes": "The sheet gives ISO 179 as its method, an impact test: likely a misprint, so no standard is entered."
     }
   ]
 }
