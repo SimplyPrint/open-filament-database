@@ -44,6 +44,28 @@
       "source_url": "https://www.formfutura.com/web/content/281451?download=true",
       "source_quote": "Charpy notched impact strength, 23°C 6,8 kJ/m2 ISO 179/1eU",
       "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 2900,
+      "unit": "MPa",
+      "standard": "ISO 527-1/-2",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/281451?download=true",
+      "source_quote": "Tensile modulus (23°C, 1mm/min) 2900 MPa ISO 527-1/-2",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 50,
+      "unit": "MPa",
+      "standard": "ISO 527-1/-2",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/281451?download=true",
+      "source_quote": "Tensile strength (23°C, 50mm/min) 50 MPa ISO 527-1/-2",
+      "retrieved": "2026-12-25"
     }
   ]
 }

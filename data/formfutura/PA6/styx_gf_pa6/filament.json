@@ -66,6 +66,39 @@
       "source_url": "https://www.formfutura.com/web/content/256639?download=true",
       "source_quote": "Heat deflection temperature (HDT) @ 0.45MPa 180°C ISO 75",
       "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 5500,
+      "unit": "MPa",
+      "standard": "ISO 527-1",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256639?download=true",
+      "source_quote": "Tensile modulus (23 ºC, 50 mm/min) 5500 MPa ISO 527-1",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 4500,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256639?download=true",
+      "source_quote": "Flexural Modulus (23 ºC, 2 mm/min) 4500 MPa ISO 178",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 125,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256639?download=true",
+      "source_quote": "Flexural Strength (23 ºC, 2 mm/min) 125 MPa ISO 178",
+      "retrieved": "2026-12-25"
     }
   ]
 }

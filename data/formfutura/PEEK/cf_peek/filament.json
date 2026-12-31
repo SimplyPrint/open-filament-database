@@ -51,6 +51,30 @@
       "source_url": "https://www.formfutura.com/web/content/256579?download=true",
       "source_quote": "Heat distortion temperature HDT A ISO 75 molded sample °C 280",
       "retrieved": "2026-12-26"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "unknown",
+      "value": 90,
+      "unit": "kJ/m2",
+      "standard": "ISO 179 1eU 80x10x4mm",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256579?download=true",
+      "source_quote": "Charpy impact strength dry ISO 179 1eU 80x10x4mm kJ/m² 90",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 12,
+      "unit": "kJ/m2",
+      "standard": "ISO 179 1eA 80x10x4mm",
+      "condition": "dry",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/256579?download=true",
+      "source_quote": "Charpy impact strength, notched dry ISO 179 1eA 80x10x4mm kJ/m² 12",
+      "retrieved": "2026-12-26"
     }
   ]
 }
