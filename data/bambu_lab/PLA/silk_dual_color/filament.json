@@ -10,11 +10,13 @@
   "max_bed_temperature": 45,
   "min_chamber_temperature": 25,
   "max_chamber_temperature": 45,
+  "max_print_speed": 250,
   "max_volumetric_speed": 12,
   "min_fan_speed": 100,
   "max_fan_speed": 100,
   "dry_temperature": 55,
   "dry_time": 8,
+  "min_nozzle_diameter": 0.2,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Silk_Dual_Color_Technical_Data_Sheet.pdf?v=1709276099",
   "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Silk_MSDS.pdf",
   "mechanical": [
@@ -192,6 +194,83 @@
       "source_type": "primary",
       "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Silk_Dual_Color_Technical_Data_Sheet.pdf?v=1709276099",
       "source_quote": "Impact Strength (Z) ISO 179，GB/T 1043 4.6 ± 1.1 kJ/m²",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 56,
+      "unit": "°C",
+      "standard": "ISO 306, GB/T 1633",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Silk_Dual_Color_Technical_Data_Sheet.pdf?v=1709276099",
+      "source_quote": "Vicar Softening Temperature ISO 306, GB/T 1633 56 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_18",
+      "direction": "unknown",
+      "value": 50,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Silk_Dual_Color_Technical_Data_Sheet.pdf?v=1709276099",
+      "source_quote": "Heat Deflection Temperature ISO 75 1.8 MPa 50 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 53,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Silk_Dual_Color_Technical_Data_Sheet.pdf?v=1709276099",
+      "source_quote": "Heat Deflection Temperature ISO 75 0.45 MPa 53 °C",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 24.5,
+      "plus_minus": 1.7,
+      "unit": "kJ/m2",
+      "standard": "ISO 179, GB/T 1043",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Silk_Dual_Color_Technical_Data_Sheet.pdf?v=1709276099",
+      "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 24.5 ± 1.7 kJ/m²； 8.2 ± 0.5 kJ/m² (notched)",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 8.2,
+      "plus_minus": 0.5,
+      "unit": "kJ/m2",
+      "standard": "ISO 179, GB/T 1043",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Silk_Dual_Color_Technical_Data_Sheet.pdf?v=1709276099",
+      "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 24.5 ± 1.7 kJ/m²； 8.2 ± 0.5 kJ/m² (notched)",
       "retrieved": "2026-12-18"
     }
   ],

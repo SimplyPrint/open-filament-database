@@ -10,8 +10,11 @@
   "max_bed_temperature": 80,
   "min_print_speed": 25,
   "max_print_speed": 100,
+  "min_fan_speed": 75,
+  "max_fan_speed": 100,
   "dry_temperature": 65,
   "dry_time": 12,
+  "min_nozzle_diameter": 0.15,
   "data_sheet_url": "https://www.formfutura.com/web/content/263077?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/263073?download=true",
   "discontinued": false,
@@ -80,6 +83,17 @@
       "source_type": "primary",
       "source_url": "https://www.formfutura.com/web/content/263077?download=true",
       "source_quote": "Vicat softening temperature 70°C ISO 306",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 63,
+      "unit": "°C",
+      "standard": "ISO 75",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/263077?download=true",
+      "source_quote": "HDT B (0.45mn/m2) 63°C ISO 75",
       "retrieved": "2026-12-26"
     }
   ]

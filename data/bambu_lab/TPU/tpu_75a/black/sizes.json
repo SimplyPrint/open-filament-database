@@ -1,0 +1,15 @@
+[
+  {
+    "uuid": "07cc6684-ea69-4a2e-890e-c08de705fac8",
+    "filament_weight": 1000,
+    "diameter": 2.85,
+    "article_number": "56100",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "bblstore",
+        "url": "https://eu.store.bambulab.com/products/tpu-75a-2-85mm?id=788659415745044543"
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "uuid": "46fc62b0-f0a3-492f-af63-a9bdade0cfcc",
+  "id": "tpu_75a",
+  "name": "TPU 75A",
+  "diameter_tolerance": 0.05,
+  "density": 1.17,
+  "shore_hardness_a": 75,
+  "min_print_temperature": 200,
+  "max_print_temperature": 250,
+  "min_bed_temperature": 30,
+  "max_bed_temperature": 35,
+  "min_chamber_temperature": 25,
+  "max_chamber_temperature": 45,
+  "max_print_speed": 200,
+  "dry_temperature": 70,
+  "dry_time": 8,
+  "min_nozzle_diameter": 0.4,
+  "data_sheet_url": "https://store.bblcdn.eu/s8/default/6c98f7913de24007b54cb75052cd39b5/Bambu_TPU_75A-TDS.pdf",
+  "safety_sheet_url": "https://store.bblcdn.com/s7/default/7ba9e597efa14448b0756ee4883edc33/Bambu_TPU_75A__2.85mm__-_msds.pdf",
+  "discontinued": false,
+  "traits": {
+    "matte": true
+  },
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 11.5,
+      "plus_minus": 0.5,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "source_type": "primary",
+      "source_url": "https://store.bblcdn.eu/s8/default/6c98f7913de24007b54cb75052cd39b5/Bambu_TPU_75A-TDS.pdf",
+      "source_quote": "Tensile Strength (X-Y) ISO 527, GB/T 1040 11.50 ± 0.50 MPa",
+      "retrieved": "2026-12-30"
+    }
+  ]
+}

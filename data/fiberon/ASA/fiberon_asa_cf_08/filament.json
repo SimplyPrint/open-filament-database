@@ -16,5 +16,37 @@
   "dry_temperature": 90,
   "dry_time": 6,
   "data_sheet_url": "https://fiberon.polymaker.com/wp-content/uploads/TDS_FIBERON-ASA-CF08_V1.0_EN.pdf",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 3611.7,
+      "plus_minus": 181.1,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberon.polymaker.com/wp-content/uploads/TDS_FIBERON-ASA-CF08_V1.0_EN.pdf",
+      "source_quote": "Young’s modulus (X-Y) … ISO 527, GB/T 1040 … 3611.7 ± 181.1 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "Z",
+      "value": 1903.8,
+      "plus_minus": 71,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://fiberon.polymaker.com/wp-content/uploads/TDS_FIBERON-ASA-CF08_V1.0_EN.pdf",
+      "source_quote": "Young’s modulus (Z) … ISO 527, GB/T 1040 … 1903.8 ± 71.0 MPa",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

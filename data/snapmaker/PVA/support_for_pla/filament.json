@@ -13,7 +13,21 @@
   "max_print_speed": 200,
   "dry_temperature": 50,
   "dry_time": 6,
+  "min_nozzle_diameter": 0.2,
   "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+Support+for+PLA+Filament+Technical+Data+Sheet+V1.0.1.pdf",
+  "mechanical": [
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 65.5,
+      "unit": "°C",
+      "standard": "ISO 306, GB/T 1633",
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+Support+for+PLA+Filament+Technical+Data+Sheet+V1.0.1.pdf",
+      "source_quote": "Vicat Softening Temperature ISO 306, GB/T 1633 65.5℃",
+      "retrieved": "2026-12-21"
+    }
+  ],
   "slicer_settings": {
     "orcaslicer": {
       "profile_name": "Snapmaker Support For PLA"

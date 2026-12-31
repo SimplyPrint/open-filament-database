@@ -15,6 +15,9 @@
   "max_bed_temperature": 100,
   "min_print_speed": 50,
   "max_print_speed": 150,
+  "min_fan_speed": 0,
+  "max_fan_speed": 25,
+  "min_nozzle_diameter": 0.15,
   "data_sheet_url": "https://www.formfutura.com/web/content/306558?download=true",
   "safety_sheet_url": "https://www.formfutura.com/web/content/306588?download=true",
   "discontinued": false,
@@ -72,6 +75,17 @@
       "source_type": "primary",
       "source_url": "https://www.formfutura.com/web/content/306558?download=true",
       "source_quote": "Vicat softening temperature 96°C ISO 306",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "unknown",
+      "value": 14,
+      "unit": "kJ/m2",
+      "standard": "ISO 180",
+      "source_type": "primary",
+      "source_url": "https://www.formfutura.com/web/content/306558?download=true",
+      "source_quote": "Izod notched impact strength (at 23°C) 14 KJ/m2 ISO 180",
       "retrieved": "2026-12-25"
     }
   ]

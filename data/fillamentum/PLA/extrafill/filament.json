@@ -87,6 +87,28 @@
       "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Extrafill_03012019.pdf",
       "source_quote": "Izod impact strength 16 J/m ASTM D256 23 °C, notched",
       "retrieved": "2026-12-24"
+    },
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 53,
+      "unit": "MPa",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Extrafill_03012019.pdf",
+      "source_quote": "Tensile strength … 53 MPa ASTM D882 at break",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 6,
+      "unit": "%",
+      "standard": "ASTM D882",
+      "source_type": "primary",
+      "source_url": "https://fillamentum.com/wp-content/uploads/2020/10/Technical-Data-Sheet_PLA-Extrafill_03012019.pdf",
+      "source_quote": "Elongation at break 6 % ASTM D882",
+      "retrieved": "2026-12-26"
     }
   ]
 }

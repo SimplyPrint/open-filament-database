@@ -13,5 +13,6 @@
   "max_print_speed": 60,
   "min_fan_speed": 100,
   "max_fan_speed": 100,
+  "min_nozzle_diameter": 0.4,
   "data_sheet_url": "https://siraya.tech/pages/siraya-tech-flex-tpu-air-tds"
 }

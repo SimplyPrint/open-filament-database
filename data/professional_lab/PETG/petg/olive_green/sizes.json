@@ -1,0 +1,17 @@
+[
+  {
+    "uuid": "182462f7-d247-45f8-8d69-a9160b32b143",
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "mixed",
+    "empty_spool_weight": 250,
+    "spool_core_diameter": 100,
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "filamentor_3d",
+        "url": "https://filamentor3d.nl/en/products/filament-petg-olive-green-prof-lab-3d-printing"
+      }
+    ]
+  }
+]

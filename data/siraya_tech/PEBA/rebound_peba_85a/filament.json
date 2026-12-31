@@ -14,5 +14,67 @@
   "min_fan_speed": 50,
   "max_fan_speed": 100,
   "enclosure": "recommended",
-  "data_sheet_url": "https://siraya.tech/pages/rebound-peba-85a-filament-tds"
+  "min_nozzle_diameter": 0.2,
+  "data_sheet_url": "https://siraya.tech/pages/rebound-peba-85a-filament-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 30,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/rebound-peba-85a-filament-tds",
+      "source_quote": "tensile stress at break (x-y) 30 mpa astm d638",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 90,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/rebound-peba-85a-filament-tds",
+      "source_quote": "young's modulus (x-y) 90 mpa astm d638",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 905,
+      "unit": "%",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/rebound-peba-85a-filament-tds",
+      "source_quote": "elongation at break (x-y) 905% astm d638",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 91.5,
+      "unit": "°C",
+      "standard": "iso 306",
+      "specimen": {
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/rebound-peba-85a-filament-tds",
+      "source_quote": "vicat softening temperature 91.5 ℃ iso 306",
+      "retrieved": "2026-12-26"
+    }
+  ]
 }

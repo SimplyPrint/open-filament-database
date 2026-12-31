@@ -16,6 +16,50 @@
   "dry_time": 8,
   "min_nozzle_diameter": 0.4,
   "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PEBA+90A+Technical+Data+Sheet-V1.0.0.pdf",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "Z",
+      "value": 7,
+      "unit": "MPa",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PEBA+90A+Technical+Data+Sheet-V1.0.0.pdf",
+      "source_quote": "Tensile Strength (Z) ISO 527, GB/T 1040 7.0 MPa",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "Z",
+      "value": 140,
+      "unit": "%",
+      "standard": "ISO 527, GB/T 1040",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PEBA+90A+Technical+Data+Sheet-V1.0.0.pdf",
+      "source_quote": "Breaking Elongation Rate (Z) ISO 527, GB/T 1040 140%",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "XY",
+      "value": 80,
+      "unit": "MPa",
+      "standard": "ISO 178, GB/T 9341",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+PEBA+90A+Technical+Data+Sheet-V1.0.0.pdf",
+      "source_quote": "Bending Modulus (X-Y) ISO 178, GB/T 9341 80 MPa",
+      "retrieved": "2026-12-26"
+    }
+  ],
   "slicer_settings": {
     "orcaslicer": {
       "profile_name": "Snapmaker PEBA 90A"

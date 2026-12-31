@@ -11,6 +11,7 @@
     "max_bed_temperature": 70,
     "min_print_speed": 50,
     "max_print_speed": 250,
+    "max_volumetric_speed": 12,
     "min_fan_speed": 90,
     "max_fan_speed": 90,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PETG_V3.0.pdf?v=1757584046",

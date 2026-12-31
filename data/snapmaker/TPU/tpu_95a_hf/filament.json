@@ -60,6 +60,21 @@
             "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+TPU+95A+HF+Technical+Data+Sheet+V1.0.2.pdf",
             "source_quote": "Bending Modulus (X-Y) ISO 178, GB/T 9341 64.19 ± 3.17 MPa",
             "retrieved": "2026-12-18"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 3.2,
+            "plus_minus": 0.07,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+TPU+95A+HF+Technical+Data+Sheet+V1.0.2.pdf",
+            "source_quote": "Bending Strength (X-Y) ISO 178, GB/T 9341 3.20 ± 0.07 MPa",
+            "retrieved": "2026-12-18"
         }
     ],
     "slicer_settings": {

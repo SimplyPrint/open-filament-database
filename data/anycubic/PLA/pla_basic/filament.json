@@ -11,6 +11,7 @@
   "max_bed_temperature": 65,
   "min_print_speed": 50,
   "max_print_speed": 200,
+  "max_volumetric_speed": 12,
   "min_fan_speed": 100,
   "max_fan_speed": 100,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PLA_V3.0.pdf?v=1757585748",
