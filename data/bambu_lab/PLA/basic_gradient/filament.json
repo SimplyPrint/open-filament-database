@@ -222,6 +222,40 @@
       "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
       "source_quote": "Bending Strength (Z) ISO 178, GB/T 9341 68 ± 5 MPa",
       "retrieved": "2026-12-18"
+    },
+    {
+      "property": "impact_strength",
+      "direction": "XY",
+      "value": 61.2,
+      "plus_minus": 2.8,
+      "unit": "kJ/m2",
+      "standard": "ISO 179, GB/T 1043",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 61.2 ± 2.8 kJ/m² *; 20.3 ± 1.2 kJ/m² (notched)",
+      "retrieved": "2026-12-31",
+      "notes": "The sheet's footnote: \"As new color options in the PLA Basic series, the gradient filament retains similar performance to PLA Basic while providing even stronger toughness and Z-layer strength.\""
+    },
+    {
+      "property": "impact_strength_notched",
+      "direction": "XY",
+      "value": 20.3,
+      "plus_minus": 1.2,
+      "unit": "kJ/m2",
+      "standard": "ISO 179, GB/T 1043",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "annealed and dried at 55 °C for 8 h"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Basic_Gradient_Technical_Data_Sheet.pdf",
+      "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 61.2 ± 2.8 kJ/m² *; 20.3 ± 1.2 kJ/m² (notched)",
+      "retrieved": "2026-12-31",
+      "notes": "The sheet's footnote: \"As new color options in the PLA Basic series, the gradient filament retains similar performance to PLA Basic while providing even stronger toughness and Z-layer strength.\""
     }
   ]
 }
