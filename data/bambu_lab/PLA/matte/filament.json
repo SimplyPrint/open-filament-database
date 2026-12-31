@@ -10,11 +10,13 @@
     "max_bed_temperature": 45,
     "min_chamber_temperature": 25,
     "max_chamber_temperature": 45,
+    "max_print_speed": 300,
     "max_volumetric_speed": 22,
     "min_fan_speed": 100,
     "max_fan_speed": 100,
     "dry_temperature": 50,
     "dry_time": 8,
+    "min_nozzle_diameter": 0.2,
     "data_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Matte_Technical_Data_Sheet_60a941f9-8495-48ec-b1b0-52e07ff0f4c2.pdf?v=1734060943",
     "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Matte_MSDS.pdf",
     "mechanical": [
@@ -237,6 +239,38 @@
             "source_type": "primary",
             "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Matte_Technical_Data_Sheet_60a941f9-8495-48ec-b1b0-52e07ff0f4c2.pdf?v=1734060943",
             "source_quote": "Impact Strength (Z) ISO 179, GB/T 1043 6.6 ± 1.1 kJ/m²",
+            "retrieved": "2026-12-25"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XY",
+            "value": 19.2,
+            "plus_minus": 3.7,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Matte_Technical_Data_Sheet_60a941f9-8495-48ec-b1b0-52e07ff0f4c2.pdf?v=1734060943",
+            "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 19.2 ± 3.7 kJ/m²; 6.3 ± 1.5 (notched)",
+            "retrieved": "2026-12-25"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "XY",
+            "value": 6.3,
+            "plus_minus": 1.5,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 55 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://cdn.shopify.com/s/files/1/0584/7236/6216/files/Bambu_PLA_Matte_Technical_Data_Sheet_60a941f9-8495-48ec-b1b0-52e07ff0f4c2.pdf?v=1734060943",
+            "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 19.2 ± 3.7 kJ/m²; 6.3 ± 1.5 (notched)",
             "retrieved": "2026-12-25"
         }
     ],

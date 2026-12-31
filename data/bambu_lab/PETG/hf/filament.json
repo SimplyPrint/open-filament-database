@@ -10,11 +10,13 @@
     "max_bed_temperature": 75,
     "min_chamber_temperature": 35,
     "max_chamber_temperature": 50,
+    "max_print_speed": 300,
     "max_volumetric_speed": 21,
     "min_fan_speed": 20,
     "max_fan_speed": 40,
     "dry_temperature": 65,
     "dry_time": 8,
+    "min_nozzle_diameter": 0.2,
     "data_sheet_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
     "safety_sheet_url": "https://store.bblcdn.com/84de0227cd6c44389be1dfccb5280dcb.pdf",
     "mechanical": [
@@ -237,6 +239,38 @@
             "source_type": "primary",
             "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
             "source_quote": "Impact Strength (Z) ISO 179，GB/T 1043 10.6 ± 1.2 kJ/m²",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength",
+            "direction": "XY",
+            "value": 31.5,
+            "plus_minus": 2.2,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 31.5 ± 2.2 kJ/m²; 6.2 ± 1.8 kJ/m² (notched)",
+            "retrieved": "2026-12-18"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "XY",
+            "value": 6.2,
+            "plus_minus": 1.8,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed",
+                "conditioning": "annealed and dried at 75 °C for 8 h"
+            },
+            "source_type": "primary",
+            "source_url": "https://store.bblcdn.com/ce12d65176a94f1086e6aefa238e62e2.pdf",
+            "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 31.5 ± 2.2 kJ/m²; 6.2 ± 1.8 kJ/m² (notched)",
             "retrieved": "2026-12-18"
         }
     ],
