@@ -14,6 +14,7 @@
   "max_fan_speed": 100,
   "dry_temperature": 80,
   "dry_time": 48,
+  "min_nozzle_diameter": 0.2,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0822/8611/7163/files/Inslogic_Nylon_PA6_66_Filament_Technical_Data_Sheet_TDS.pdf",
   "mechanical": [
     {
