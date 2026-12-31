@@ -4,7 +4,7 @@
   "name": "PLA",
   "diameter_tolerance": 0.02,
   "density": 1.24,
-  "min_print_temperature": 190,
+  "min_print_temperature": 195,
   "max_print_temperature": 220,
   "min_bed_temperature": 60,
   "max_bed_temperature": 60,
