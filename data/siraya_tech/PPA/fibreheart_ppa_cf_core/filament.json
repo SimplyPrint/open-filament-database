@@ -10,5 +10,50 @@
   "max_bed_temperature": 80,
   "min_print_speed": 30,
   "max_print_speed": 120,
-  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-ppa-cf-core-tds"
+  "min_nozzle_diameter": 0.4,
+  "data_sheet_url": "https://siraya.tech/pages/siraya-tech-fibreheart-ppa-cf-core-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "unknown",
+      "value": 112,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-ppa-cf-core-tds",
+      "source_quote": "tensile stress at break (mpa) 112 … astm d638",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "unknown",
+      "value": 9300,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-ppa-cf-core-tds",
+      "source_quote": "astm d638 … young's modulus (mpa) 9300",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 2.25,
+      "unit": "%",
+      "standard": "astm d638",
+      "specimen": {
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/siraya-tech-fibreheart-ppa-cf-core-tds",
+      "source_quote": "astm d638 … elongation at break(%) 2.25",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }

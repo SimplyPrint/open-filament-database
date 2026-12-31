@@ -10,5 +10,55 @@
   "max_bed_temperature": 80,
   "min_print_speed": 30,
   "max_print_speed": 120,
-  "data_sheet_url": "https://siraya.tech/pages/fibreheart-pet-gf-tds"
+  "min_fan_speed": 0,
+  "max_fan_speed": 0,
+  "min_nozzle_diameter": 0.4,
+  "data_sheet_url": "https://siraya.tech/pages/fibreheart-pet-gf-tds",
+  "mechanical": [
+    {
+      "property": "tensile_strength",
+      "direction": "XY",
+      "value": 67,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-pet-gf-tds",
+      "source_quote": "tensile stress at break (x-y ) 67 mpa … astm d638",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "tensile_modulus",
+      "direction": "XY",
+      "value": 4300,
+      "unit": "MPa",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-pet-gf-tds",
+      "source_quote": "astm d638 … young's modulus (x-y) 4300 mpa",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "property": "elongation_at_break",
+      "direction": "XY",
+      "value": 2.95,
+      "unit": "%",
+      "standard": "astm d638",
+      "specimen": {
+        "process": "printed",
+        "conditioning": "not annealed"
+      },
+      "source_type": "primary",
+      "source_url": "https://siraya.tech/pages/fibreheart-pet-gf-tds",
+      "source_quote": "astm d638 … elongation at break (x-y) 2.95%",
+      "retrieved": "2026-12-25"
+    }
+  ]
 }
