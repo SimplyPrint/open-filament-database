@@ -15,7 +15,178 @@
     "dry_temperature": 80,
     "dry_time": 6,
     "enclosure": "required",
+    "min_nozzle_diameter": 0.2,
     "data_sheet_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+    "mechanical": [
+        {
+            "property": "vicat_softening",
+            "direction": "unknown",
+            "value": 105,
+            "unit": "°C",
+            "standard": "ISO 306, GB/T 1633",
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Vicat Softening Temperature ISO 306, GB/T 1633 105°C",
+            "retrieved": "2026-12-21"
+        },
+        {
+            "property": "heat_deflection_18",
+            "direction": "unknown",
+            "value": 100,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Heat Deflection Temperature ISO 75, 1.8 MPa 100°C",
+            "retrieved": "2026-12-21"
+        },
+        {
+            "property": "heat_deflection_045",
+            "direction": "unknown",
+            "value": 103,
+            "unit": "°C",
+            "standard": "ISO 75",
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Heat Deflection Temperature ISO 75, 0.45 MPa 103°C",
+            "retrieved": "2026-12-21"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "XY",
+            "value": 2379,
+            "plus_minus": 157,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Young's Modulus (X-Y) ISO 527, GB/T 1040 2379 ± 157 MPa",
+            "retrieved": "2026-12-21"
+        },
+        {
+            "property": "tensile_modulus",
+            "direction": "Z",
+            "value": 1965,
+            "plus_minus": 136,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Young's Modulus (Z) ISO 527, GB/T 1040 1965 ± 136 MPa",
+            "retrieved": "2026-12-21"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "XY",
+            "value": 43.8,
+            "plus_minus": 0.8,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Tensile Strength (X-Y) ISO 527, GB/T 1040 43.8 ± 0.8 MPa",
+            "retrieved": "2026-12-21"
+        },
+        {
+            "property": "tensile_strength",
+            "direction": "Z",
+            "value": 32,
+            "plus_minus": 1.8,
+            "unit": "MPa",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Tensile Strength (Z) ISO 527, GB/T 1040 32 ± 1.8 MPa",
+            "retrieved": "2026-12-21"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "XY",
+            "value": 6.7,
+            "plus_minus": 0.6,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Breaking Elongation Rate (X-Y) ISO 527, GB/T 1040 6.7 ± 0.6%",
+            "retrieved": "2026-12-21"
+        },
+        {
+            "property": "elongation_at_break",
+            "direction": "Z",
+            "value": 1.65,
+            "plus_minus": 0.2,
+            "unit": "%",
+            "standard": "ISO 527, GB/T 1040",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Breaking Elongation Rate (Z) ISO 527, GB/T 1040 1.65 ± 0.2%",
+            "retrieved": "2026-12-21"
+        },
+        {
+            "property": "flexural_modulus",
+            "direction": "XY",
+            "value": 3206,
+            "plus_minus": 108,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Bending Modulus (X-Y) ISO 178, GB/T 9341 3206 ± 108 MPa",
+            "retrieved": "2026-12-21"
+        },
+        {
+            "property": "flexural_strength",
+            "direction": "XY",
+            "value": 73.4,
+            "plus_minus": 2.1,
+            "unit": "MPa",
+            "standard": "ISO 178, GB/T 9341",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Bending Strength (X-Y) ISO 178, GB/T 9341 73.4 ± 2.1 MPa",
+            "retrieved": "2026-12-21"
+        },
+        {
+            "property": "impact_strength_notched",
+            "direction": "XY",
+            "value": 10.3,
+            "plus_minus": 0.4,
+            "unit": "kJ/m2",
+            "standard": "ISO 179, GB/T 1043",
+            "specimen": {
+                "process": "printed"
+            },
+            "source_type": "primary",
+            "source_url": "https://s3.us-west-2.amazonaws.com/snapmaker.com/download/manual/Snapmaker+ASA+Technical+Data+Sheet+V1.0.1.pdf",
+            "source_quote": "Impact Strength (X-Y) ISO 179, GB/T 1043 10.3 ± 0.4 kJ/m² (Notched)",
+            "retrieved": "2026-12-21"
+        }
+    ],
     "slicer_settings": {
         "prusaslicer": {
             "profile_name": "Snapmaker ASA"
