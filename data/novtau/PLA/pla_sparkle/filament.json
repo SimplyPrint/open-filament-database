@@ -4,5 +4,12 @@
   "name": "PLA Sparkle",
   "diameter_tolerance": 0.02,
   "density": 1.24,
+  "min_print_temperature": 190,
+  "max_print_temperature": 230,
+  "min_bed_temperature": 25,
+  "max_bed_temperature": 60,
+  "max_print_speed": 200,
+  "dry_temperature": 55,
+  "dry_time": 6,
   "data_sheet_url": "https://novtau.com/downloads/novtau-pla-sparkle-tds-v1.pdf"
 }
