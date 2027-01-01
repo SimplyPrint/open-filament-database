@@ -12,6 +12,8 @@
   "min_print_speed": 50,
   "max_print_speed": 200,
   "max_volumetric_speed": 12,
+  "min_fan_speed": 100,
+  "max_fan_speed": 100,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PLA__V3.0.pdf?v=1757589534",
   "safety_sheet_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/EN_SDS_PLA_Filament_CANEC25014242601_SZP25-029821_-Final.pdf?v=1757589493",
   "mechanical": [
@@ -117,6 +119,34 @@
       "source_type": "primary",
       "source_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PLA__V3.0.pdf?v=1757589534",
       "source_quote": "Izod Impact Strength (kJ/m²) (X-Y) ISO 179 kJ/m2 28±1",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "vicat_softening",
+      "direction": "unknown",
+      "value": 52,
+      "unit": "°C",
+      "standard": "ISO 306",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PLA__V3.0.pdf?v=1757589534",
+      "source_quote": "Vicat Softening Temperature (VST) ISO 306, 10N ℃ 52",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "heat_deflection_045",
+      "direction": "unknown",
+      "value": 50,
+      "unit": "°C",
+      "standard": "ISO 75-2",
+      "specimen": {
+        "process": "printed"
+      },
+      "source_type": "primary",
+      "source_url": "https://cdn.shopify.com/s/files/1/0698/1235/5357/files/ANYCUBIC_TDS_PLA__V3.0.pdf?v=1757589534",
+      "source_quote": "Heat Deflection Temperature (HDT) ISO 75-2, 0.45MPa ℃ 50",
       "retrieved": "2026-12-18"
     }
   ]
