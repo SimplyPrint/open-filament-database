@@ -4,8 +4,7 @@
   "name": "Wood PLA",
   "diameter_tolerance": 0.02,
   "density": 1.24,
-  "max_dry_temperature": 45,
-  "min_print_temperature": 190,
+  "min_print_temperature": 195,
   "max_print_temperature": 220,
   "min_bed_temperature": 60,
   "max_bed_temperature": 60,
@@ -13,6 +12,7 @@
   "max_print_speed": 200,
   "min_fan_speed": 50,
   "max_fan_speed": 100,
+  "dry_temperature": 50,
   "data_sheet_url": "https://cdn.shopify.com/s/files/1/0685/9168/1815/files/SIDDAMENT_PLA_Wood_Datasheet_66dcd053-793d-4dec-9843-5d66b2e654f9.pdf?v=1777571371",
   "discontinued": false,
   "slicer_settings": {
