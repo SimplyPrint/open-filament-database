@@ -1,0 +1,17 @@
+[
+  {
+    "filament_weight": 1100,
+    "diameter": 1.75,
+    "container_material": "plastic",
+    "empty_spool_weight": 126,
+    "spool_core_diameter": 76,
+    "article_number": "03160211A",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "jayo",
+        "url": "https://store.jayo3d.com/products/reusable-spooljayo-1-1kg-pla-pla-plus-3d-printer-filament-1-75mm-high-strengt-0-02mm"
+      }
+    ]
+  }
+]
