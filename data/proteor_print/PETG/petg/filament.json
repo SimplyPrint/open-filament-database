@@ -11,5 +11,40 @@
   "max_bed_temperature": 95,
   "data_sheet_url": "https://b751bece-b164-4862-900b-7e8dc06531e5.usrfiles.com/ugd/b751be_5e549e5d328946e2bd2cee246af7773d.pdf",
   "safety_sheet_url": "https://b751bece-b164-4862-900b-7e8dc06531e5.usrfiles.com/ugd/b751be_2567036910614bb9ae1cbabf53699855.pdf",
-  "discontinued": false
+  "discontinued": false,
+  "mechanical": [
+    {
+      "property": "elongation_at_break",
+      "direction": "unknown",
+      "value": 23,
+      "unit": "%",
+      "standard": "ISO 527",
+      "source_type": "primary",
+      "source_url": "https://b751bece-b164-4862-900b-7e8dc06531e5.usrfiles.com/ugd/b751be_5e549e5d328946e2bd2cee246af7773d.pdf",
+      "source_quote": "Elongation Strain at Break ISO 527 23%",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_modulus",
+      "direction": "unknown",
+      "value": 2050,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://b751bece-b164-4862-900b-7e8dc06531e5.usrfiles.com/ugd/b751be_5e549e5d328946e2bd2cee246af7773d.pdf",
+      "source_quote": "Flexural Modulus ISO 178 2050 MPa",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "property": "flexural_strength",
+      "direction": "unknown",
+      "value": 69,
+      "unit": "MPa",
+      "standard": "ISO 178",
+      "source_type": "primary",
+      "source_url": "https://b751bece-b164-4862-900b-7e8dc06531e5.usrfiles.com/ugd/b751be_5e549e5d328946e2bd2cee246af7773d.pdf",
+      "source_quote": "Flexural Strength ISO 178 69 MPa",
+      "retrieved": "2026-12-18"
+    }
+  ]
 }
