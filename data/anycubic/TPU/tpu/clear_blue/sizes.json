@@ -1,0 +1,17 @@
+[
+  {
+    "filament_weight": 1000,
+    "diameter": 1.75,
+    "container_material": "plastic",
+    "empty_spool_weight": 250,
+    "spool_core_diameter": 100,
+    "gtin": "00840432412244",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "anycubic",
+        "url": "https://us.anycubic3d.com/products/tpu-filament?variant=52972475154751"
+      }
+    ]
+  }
+]
