@@ -1,0 +1,17 @@
+[
+  {
+    "filament_weight": 1100,
+    "diameter": 1.75,
+    "container_material": "plastic",
+    "empty_spool_weight": 126,
+    "spool_core_diameter": 100,
+    "article_number": "04060807AJ",
+    "discontinued": false,
+    "purchase_links": [
+      {
+        "store_id": "jayo",
+        "url": "https://store.jayo3d.com/products/new-colors-jayo-petg-1-1kg-3d-printing-filament-reusable-spool"
+      }
+    ]
+  }
+]
